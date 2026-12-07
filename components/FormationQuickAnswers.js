@@ -91,7 +91,7 @@ export default function FormationQuickAnswers({
 function buildItems({ briefId, variant, slug }) {
   if (variant === 'hub') {
     return [
-      { question: 'Quelle formation ?', answer: '7 formations courtes professionnalisantes (11 h à 21 h).' },
+      { question: 'Quelle formation ?', answer: '8 formations courtes professionnalisantes (11 h à 21 h).' },
       { question: 'Pour quel public ?', answer: "Acteurs de l'accompagnement, de l'insertion et du recrutement." },
       { question: 'Quels prérequis ?', answer: 'Aucun diplôme requis — formation continue professionnelle.' },
       { question: 'Quelle durée ?', answer: '11 h, 14 h ou 21 h selon la fiche.' },

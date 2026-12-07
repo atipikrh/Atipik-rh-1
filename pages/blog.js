@@ -12,6 +12,7 @@ import InstagramArticles from '../components/blog/InstagramArticles';
 import { getFormationContactHref } from '../lib/seo/professionnalisantesConfig';
 import { articlesCaOctobreListing } from '../lib/seo/campagnesCaOctobre2026';
 import { articlesCipCourtesNovListing } from '../lib/seo/articlesCipCourtesNov2026';
+import { articlePssmJan2027Listing } from '../lib/blog/articlePssmJan2027';
 
 export default function Blog() {
   const [selectedCategory, setSelectedCategory] = useState("Tous");
@@ -22,6 +23,7 @@ export default function Blog() {
   const articles = [
     ...instagramArticlesListing,
     ...articlesCipCourtesNovListing,
+    articlePssmJan2027Listing,
     ...articlesCaOctobreListing,
     {
       id: 50,

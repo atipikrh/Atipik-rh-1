@@ -103,6 +103,7 @@ import FacebookVideoEmbed from '../../components/FacebookVideoEmbed';
 import { VISITE_CENTRE_VIDEO } from '../../lib/seo/visiteCentreVideo';
 import { articlesCaOctobre2026 } from '../../lib/blog/articlesCaOctobre2026';
 import { articlesCipCourtesNov2026 } from '../../lib/blog/articlesCipCourtesNov2026';
+import { articlePssmJan2027 } from '../../lib/blog/articlePssmJan2027';
 import { instagramArticles } from '../../lib/blog/instagramArticles';
 import ArticleConversionHero, { ArticleConversionFooter } from '../../components/blog/ArticleConversionHero';
 import RecaptchaV3Script from '../../components/RecaptchaV3Script';
@@ -117,6 +118,7 @@ import {
 const BLOG_ARTICLES = [
     ...instagramArticles,
     ...articlesCipCourtesNov2026,
+    articlePssmJan2027,
     ...articlesCaOctobre2026,
     {
       id: 50,

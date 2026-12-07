@@ -12,7 +12,7 @@ import {
   formationCipBordeauxSessionSeptembre2026FaqItems,
 } from '../lib/blog/formationCipBordeauxSessionSeptembre2026Content.js'
 import { FINANCEMENT_DISCLAIMER } from '../lib/tarifs/tarifsCopy.js'
-import { DATES_CIP } from '../lib/reunions/dates.js'
+import { DATES_CIP, getUpcomingReunions } from '../lib/reunions/dates.js'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -64,9 +64,13 @@ describe('articles CIP et formations courtes nov. 2026', () => {
     const reunion = articlesCipCourtesNov2026.find(
       (item) => item.slug === 'reunion-information-formation-cip-lormont'
     )
-    assert.ok(reunion.content.includes('26 Novembre 2026') || reunion.content.includes('26 novembre'))
+    const upcoming = getUpcomingReunions(DATES_CIP, 8)
+    assert.ok(upcoming.length > 0)
+    for (const d of upcoming) {
+      assert.ok(reunion.content.includes(d.jour), d.jour)
+    }
     for (const iso of ['2026-11-26', '2026-12-05', '2026-12-17', '2027-01-09']) {
-      assert.ok(DATES_CIP.some((d) => d.date === iso))
+      assert.ok(DATES_CIP.some((item) => item.date === iso))
     }
   })
 

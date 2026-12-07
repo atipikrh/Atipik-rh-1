@@ -10,6 +10,7 @@ import type { RegistryEntry } from './types'
 export const BLOG_SLUGS = [
   ...INSTAGRAM_ARTICLE_SLUGS,
   ...SLUGS_CIP_COURTES_NOV,
+  'formation-premiers-secours-sante-mentale-lormont',
   ...SLUGS_CA_OCTOBRE_2026,
   'neurodiversite-inclusion-recrutement',
   'experience-professionnelle-non-reconnue-vae',

@@ -91,6 +91,12 @@ describe('isScheduledBlogSlugLive', () => {
     assert.equal(isScheduledBlogSlugLive(slug, new Date('2026-10-29T07:00:00Z')), true)
   })
 
+  it('publie l’article PSSM le 14 janvier 2027 à 6 h Paris', () => {
+    const slug = 'formation-premiers-secours-sante-mentale-lormont'
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-14T04:59:00Z')), false)
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-14T05:00:00Z')), true)
+  })
+
   it('garde masqués les articles du parcours jusqu’à leur jour J', () => {
     const beforeParisMidnight = new Date('2026-09-14T21:59:00Z')
     assert.equal(isScheduledBlogSlugLive('recrutement-sans-discrimination-points-controle', beforeParisMidnight), false)

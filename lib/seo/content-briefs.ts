@@ -820,9 +820,9 @@ const BRIEFS: ContentBrief[] = [
     serpSnapshotId: 'serp-professionnalisantes',
     pageType: 'pilier',
     h1: 'Formations courtes professionnalisantes à Bordeaux',
-    metaTitle: 'Formations courtes à Bordeaux | 715 à 1 365 €',
+    metaTitle: 'Formations courtes à Bordeaux | 250 à 1 365 €',
     metaDescription:
-      'Sept formations courtes à Lormont, de 11 à 21 h, de 715 € à 1 365 €. Pour accompagner vers l’emploi ou recruter. Atipik RH.',
+      'Huit formations courtes à Lormont, de 11 à 21 h, de 250 € à 1 365 €. Pour accompagner vers l’emploi, recruter ou former à la santé mentale. Atipik RH.',
     recommendedSlug: '/formations/courtes-professionnalisantes',
     primaryKeywords: ['formation professionnalisante insertion', 'formation courte Bordeaux insertion'],
     longTailKeywords: [],
@@ -1167,7 +1167,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Financer une formation courte à Lormont',
     metaTitle: 'Financement formation courte Bordeaux | Atipik RH',
     metaDescription:
-      'Formations courtes à Lormont, de 715 € à 1 365 € TTC. OPCO ou plan de développement des compétences, en inter ou en intra.',
+      'Formations courtes à Lormont, de 250 € à 1 365 € TTC. OPCO ou plan de développement des compétences, en inter ou en intra.',
     recommendedSlug: '/formations/courtes-professionnalisantes/financement',
     primaryKeywords: ['financement formation courte Bordeaux', 'formation intra OPCO'],
     longTailKeywords: ['tarif formation courte Lormont', 'plan de développement des compétences formation'],
@@ -1176,7 +1176,7 @@ const BRIEFS: ContentBrief[] = [
     faq: [
       {
         question: 'Quelle est la fourchette de tarifs ?',
-        answer: 'De 715 € à 1 365 € TTC par stagiaire en inter-entreprises, selon le module (11 h à 21 h).',
+        answer: 'De 250 € à 1 365 € TTC par stagiaire en inter-entreprises, selon le module (11 h à 21 h).',
       },
       {
         question: 'Une session intra est-elle possible ?',

@@ -65,8 +65,10 @@ export default function FormationsCourtesProfessionnalisantes() {
     tarifLabel: formatPrixStagiaire(c.price),
   }))
 
+  const minTarif = formatPrixStagiaire(String(Math.min(...FORMATION_PRO_LIST.map((c) => parseInt(c.price, 10)))))
+  const maxTarif = formatPrixStagiaire(String(Math.max(...FORMATION_PRO_LIST.map((c) => parseInt(c.price, 10)))))
   const metaDescription =
-    'Sept formations courtes à Lormont, de 11 à 21 h. Pour accompagner vers l’emploi ou recruter. Atipik RH, près de Bordeaux.'
+    'Huit formations courtes à Lormont, de 11 à 21 h. Pour accompagner vers l’emploi, recruter ou former aux premiers secours en santé mentale. Atipik RH, près de Bordeaux.'
   const metaTitle = 'Formations courtes professionnalisantes | Atipik RH'
   const jsonLdHub = buildJsonLdFormationProHub({
     title: metaTitle,
@@ -200,7 +202,7 @@ export default function FormationsCourtesProfessionnalisantes() {
               <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-12">
                   <h2 className="text-3xl lg:text-4xl font-bold text-[#013F63] mb-4 leading-tight">
-                    Nos <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">7 formations</span>
+                    Nos <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">8 formations</span>
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                     Chaque formation peut être suivie indépendamment. Le détail du programme figure sur la fiche dédiée.
@@ -282,7 +284,7 @@ export default function FormationsCourtesProfessionnalisantes() {
                     <Euro className="w-12 h-12 text-[#013F63] mx-auto mb-4" />
                     <h3 className="font-bold text-gray-800 mb-2">Tarifs</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">
-                      {TARIF_INTER_LABEL} : de {formatPrixStagiaire('715')} à {formatPrixStagiaire('1365')} TTC / stagiaire selon la formation.
+                      {TARIF_INTER_LABEL} : de {minTarif} à {maxTarif} TTC / stagiaire selon la formation.
                       Détail sur chaque fiche programme.
                     </p>
                     <p className="text-sm text-gray-600 leading-relaxed mt-2">

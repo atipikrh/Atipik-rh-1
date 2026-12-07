@@ -70,6 +70,7 @@ describe('CTA landings formations courtes', () => {
       'renforcer-relation-entreprise',
       'renforcer-pratique-recrutement-inclusif',
       'renforcer-pratique-recrutement-diversite',
+      'premiers-secours-sante-mentale',
     ]
     for (const slug of slugs) {
       const href = getFormationContactHref(slug)
