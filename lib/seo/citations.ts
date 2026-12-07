@@ -131,7 +131,7 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'formation-fpa': {
     includeLead: true,
     definition:
-      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (934 h : 616 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC. La date de la prochaine session est en cours de finalisation. Candidatures ouvertes depuis septembre 2026.',
+      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC. Prochaine session du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
     facts: geoFacts('formation-fpa'),
     sources: [
       OFFICIAL_SOURCES.rncpFpa,

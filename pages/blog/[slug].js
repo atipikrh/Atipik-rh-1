@@ -587,7 +587,7 @@ const BLOG_ARTICLES = [
         },
         {
           question: "Combien de temps dure la formation FPA ?",
-          answer: "La formation FPA chez Atipik RH dure 7 mois, en format mixte présentiel et distanciel. Elle accueille des groupes de 8 à 15 personnes pour garantir un accompagnement de qualité et des échanges de pratiques enrichissants.",
+          answer: "La formation FPA chez Atipik RH dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Prochaine session du 4 mai au 26 novembre 2027. Groupes de 8 à 15 personnes.",
         },
         {
           question: "La formation FPA est-elle finançable par le CPF ?",

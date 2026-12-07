@@ -764,9 +764,9 @@ export default function FormationFPA() {
                     {openModules['deroulement'] && (
                       <div className="p-3 border-t border-muted-blue-200">
                         <div className="space-y-2 text-[#013F63] text-sm">
-                          <p>• <strong>Durée : 934 heures</strong></p>
+                          <p>• <strong>Durée : 850 heures</strong></p>
                           <ul className="list-none ml-4 space-y-1">
-                            <li>◦ 616 heures en centre</li>
+                            <li>◦ 532 heures en centre</li>
                             <li>◦ 315 heures en entreprise</li>
                             <li>◦ 3 heures de session de certification</li>
                           </ul>
@@ -1424,7 +1424,7 @@ export default function FormationFPA() {
                   <div className="bg-white rounded-3xl p-6 shadow-xl border border-gray-100 text-center">
                     <div className="bg-orange-100 text-[#013F63] rounded-t-2xl -mx-6 -mt-6 p-4 mb-4">
                       <h3 className="text-2xl font-bold mb-2 text-orange-500">Prochaine session</h3>
-                      <p className="text-orange-600">Date en cours de finalisation</p>
+                      <p className="text-orange-600">du 4 mai au 26 novembre 2027</p>
                     </div>
                     
                     <div className="mb-4">

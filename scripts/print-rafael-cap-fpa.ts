@@ -90,7 +90,7 @@ function main(): void {
 
   console.log(
     'Fiche Rafael Cap FPA — à créer dans CMaFormation.\n' +
-      'Aucune date de session : le calendrier est en cours de finalisation.\n' +
+      'Session : du 4 mai 2027 au 26 novembre 2027.\n' +
       'Copie : npm run seo:rafael-fpa -- --copy resume\n'
   )
   for (const name of Object.keys(FIELDS)) printBlock(name)

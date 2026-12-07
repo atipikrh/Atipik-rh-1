@@ -18,7 +18,8 @@ describe('alignement Rafael', () => {
 
   it('garde le tarif public FPA et refuse 6 500 €', () => {
     assert.equal(FPA_A_PUBLIER.tarif, '8 950 € TTC')
-    assert.equal(FPA_A_PUBLIER.session.includes('en cours'), true)
+    assert.equal(FPA_A_PUBLIER.session.includes('4 mai 2027'), true)
+    assert.equal(FPA_A_PUBLIER.duree, '850 heures')
     assert.equal(JSON.stringify(RAFAEL_ACTIONS).includes('6 500'), false)
     assert.equal(JSON.stringify(RAFAEL_ACTIONS).includes('patenariat'), false)
   })

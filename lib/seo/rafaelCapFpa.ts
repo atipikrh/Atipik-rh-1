@@ -1,7 +1,6 @@
 /**
  * Textes à coller dans Rafael Cap / CMaFormation pour la fiche FPA.
  * Pas d’URL publique : la fiche n’est pas encore en ligne.
- * Pas de date de session : le calendrier est en cours de finalisation.
  */
 
 export const RAFAEL_CAP_FPA_MOTS_CLES = [
@@ -27,7 +26,7 @@ export const RAFAEL_CAP_FPA_MOTS_CLES = [
 ] as const
 
 export const FPA_SESSION_LIBELLE =
-  'Prochaine session : date en cours de finalisation. Candidatures ouvertes depuis septembre 2026. Ne pas saisir de date de début ni de fin tant que le calendrier n’est pas arrêté.'
+  'Prochaine session : du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.'
 
 export const RAFAEL_CAP_FPA = {
   /** Action back-office. La page publique n’existe pas encore : ne pas lier. */
@@ -41,13 +40,13 @@ export const RAFAEL_CAP_FPA = {
   titreCourt: 'Formation FPA Lormont — Formateur professionnel d’adultes — Titre niveau 5',
 
   lePlus:
-    'Parcours au plus près du réel : 934 heures à Lormont, avec mises en situation, stage en organisme et accompagnement jusqu’au jury. Tarif public 8 950 € TTC.',
+    'Parcours au plus près du réel : 850 heures à Lormont, avec mises en situation, stage en organisme et accompagnement jusqu’au jury. Tarif public 8 950 € TTC.',
 
-  resume: `ATIPIK RH prépare le titre professionnel Formateur professionnel d’adultes (FPA) à Lormont (33310), rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Niveau 5, RNCP 37275. Durée : 934 heures (616 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC.
+  resume: `ATIPIK RH prépare le titre professionnel Formateur professionnel d’adultes (FPA) à Lormont (33310), rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Niveau 5, RNCP 37275. Durée : 850 heures (532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC.
 
 Quatre blocs capitalisables : concevoir et préparer une formation, animer et évaluer les acquis, accompagner les apprenants, inscrire sa pratique dans une démarche qualité et de responsabilité. Organisme certifié Qualiopi.
 
-Financement selon profil : CPF, employeur, France Travail. La date de la prochaine session est en cours de finalisation. Les candidatures sont ouvertes depuis septembre 2026. Réunion d’information recommandée.`,
+Financement selon profil : CPF, employeur, France Travail. Prochaine session : du 4 mai au 26 novembre 2027. Les candidatures sont ouvertes depuis septembre 2026. Réunion d’information recommandée.`,
 
   objectifs: `À l’issue du parcours, le ou la certifié·e peut exercer le métier de formateur·rice professionnel·le d’adultes (RNCP 37275) :
 
@@ -90,7 +89,7 @@ Poursuite chez ATIPIK RH : modules CCP, VAE du titre FPA, bilan de compétences.
   motsCles: RAFAEL_CAP_FPA_MOTS_CLES.join(', '),
 
   modalitesEnseignement:
-    'Présentiel — 8 rue du Courant, 33310 Lormont. 934 h : 616 h en centre, 315 h en entreprise, 3 h de certification. Tarif public 8 950 € TTC.',
+    'Présentiel — 8 rue du Courant, 33310 Lormont. 850 h : 532 h en centre, 315 h en entreprise, 3 h de certification. Tarif public 8 950 € TTC.',
 
   conditionsAdmissionIntro:
     'Expertise métier, projet validé par deux enquêtes ou une immersion, aisance informatique et rédactionnelle. Réunion d’information recommandée avant le dossier.',
@@ -99,18 +98,18 @@ Poursuite chez ATIPIK RH : modules CCP, VAE du titre FPA, bilan de compétences.
 
 CONDITIONS D’ADMISSION : projet validé par au minimum deux enquêtes métiers et/ou une immersion ; dossier de candidature ; entretien. Participation recommandée à une réunion d’information.
 
-La date de la prochaine session n’est pas à saisir : elle est en cours de finalisation.`,
+Prochaine session : du 4 mai 2027 au 26 novembre 2027.`,
 
   session: {
-    statut: 'date-en-cours',
+    statut: 'dates-saisies',
     libelle: FPA_SESSION_LIBELLE,
     adresse: '8 rue du Courant, 33310 Lormont',
     candidatures: 'Ouvertes depuis septembre 2026',
   },
 
   facts: {
-    duree: '934 heures',
-    heuresCentre: 616,
+    duree: '850 heures',
+    heuresCentre: 532,
     heuresEntreprise: 315,
     heuresCertification: 3,
     rncp: '37275',

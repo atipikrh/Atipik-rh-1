@@ -26,7 +26,7 @@ function FpaCcpCrossLinks({ currentId }) {
     <p className="mt-4 text-center text-sm text-[#013F63]/80 max-w-2xl mx-auto">
       Vous visez le titre FPA complet ?{' '}
       <Link href="/formations/fpa" className="font-semibold text-orange-500 hover:underline">
-        Voir le parcours FPA (7 mois, 934 h)
+        Voir le parcours FPA (7 mois, 850 h)
       </Link>
       {autresModules.map((m) => (
         <span key={m.id}>
@@ -45,18 +45,18 @@ function FpaCcpCrossLinks({ currentId }) {
  * @param {{ moduleId: 1 | 2 | 3 | 4 }} props
  */
 export default function FpaCcpPage({ moduleId }) {
-  const module = getFpaCcpModule(moduleId)
+  const ccpModule = getFpaCcpModule(moduleId)
 
-  if (!module) {
+  if (!ccpModule) {
     return null
   }
 
-  const contactHref = getCertifianteContactHref(module.briefId)
-  const reunionHref = getCertifianteReunionHref(module.briefId)
+  const contactHref = getCertifianteContactHref(ccpModule.briefId)
+  const reunionHref = getCertifianteReunionHref(ccpModule.briefId)
 
   return (
     <>
-      <ServicePageSeoHead briefId={module.briefId} />
+      <ServicePageSeoHead briefId={ccpModule.briefId} />
 
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-orange-50 relative overflow-hidden">
         {/* Arrière-plan animé */}
@@ -76,18 +76,18 @@ export default function FpaCcpPage({ moduleId }) {
                 <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] mb-3 leading-tight tracking-tight text-balance">
                   Formateur Professionnel d&apos;Adultes —{' '}
                   <span className="block mt-1 mb-2 text-accent-500 font-brittany text-3xl md:text-4xl lg:text-5xl">
-                    {module.heroAccent} (C.C.P {module.id})
+                    {ccpModule.heroAccent} (C.C.P {ccpModule.id})
                   </span>
                   <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
                 </h1>
                 <BrandSignals showLeadH2={false} />
                 <p className="text-lg text-[#013F63] leading-relaxed font-light">
-                  {module.accroche}
+                  {ccpModule.accroche}
                 </p>
               </div>
-              <FormationQuickAnswers briefId={module.briefId} />
-              <FormationLandingCtas briefId={module.briefId} />
-              <FpaCcpCrossLinks currentId={module.id} />
+              <FormationQuickAnswers briefId={ccpModule.briefId} />
+              <FormationLandingCtas briefId={ccpModule.briefId} />
+              <FpaCcpCrossLinks currentId={ccpModule.id} />
             </div>
           </section>
 
@@ -97,7 +97,7 @@ export default function FpaCcpPage({ moduleId }) {
               <div className="max-w-5xl mx-auto">
                 <div className="bg-white rounded-3xl p-8 shadow-xl border-2 border-[#013F63]">
                   <div className="space-y-4 text-[#013F63] text-lg leading-relaxed text-center">
-                    {module.contexte.map((paragraphe) => (
+                    {ccpModule.contexte.map((paragraphe) => (
                       <p key={paragraphe.slice(0, 40)}>{paragraphe}</p>
                     ))}
                   </div>
@@ -108,7 +108,7 @@ export default function FpaCcpPage({ moduleId }) {
                   </div>
 
                   <div className="text-accent-500 font-bold text-xl leading-relaxed text-center">
-                    <p>{module.ctaCapitalisation}</p>
+                    <p>{ccpModule.ctaCapitalisation}</p>
                   </div>
                 </div>
               </div>
@@ -125,13 +125,13 @@ export default function FpaCcpPage({ moduleId }) {
                   </div>
                   <div className="text-center sm:text-left">
                     <p className="text-sm font-semibold text-orange-500 uppercase tracking-wide mb-1">
-                      Durée du {module.labelCourt} FPA
+                      Durée du {ccpModule.labelCourt} FPA
                     </p>
                     <p className="text-xl font-bold text-[#013F63]">
-                      {module.heuresTotal}&nbsp;h
+                      {ccpModule.heuresTotal}&nbsp;h
                     </p>
                     <p className="text-sm text-[#013F63]/80 mt-1">
-                      {module.heuresCentre}&nbsp;h en centre + {module.heuresStage}&nbsp;h de stage
+                      {ccpModule.heuresCentre}&nbsp;h en centre + {ccpModule.heuresStage}&nbsp;h de stage
                     </p>
                   </div>
                 </div>
@@ -149,24 +149,24 @@ export default function FpaCcpPage({ moduleId }) {
                     <span className="text-orange-500 font-brittany text-3xl lg:text-4xl">
                       compétences
                     </span>{' '}
-                    du {module.labelCourt}
+                    du {ccpModule.labelCourt}
                   </h2>
                   <p className="text-lg text-[#013F63] leading-relaxed font-light">
-                    {module.titreOfficiel} — bloc{' '}
+                    {ccpModule.titreOfficiel} — bloc{' '}
                     <a
                       href={RNCP_FPA_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="font-semibold text-orange-500 hover:underline"
                     >
-                      {module.codeRncp}
+                      {ccpModule.codeRncp}
                     </a>{' '}
                     du titre FPA niveau 5 (RNCP37275)
                   </p>
                 </div>
 
                 <div className="space-y-3">
-                  {module.competences.map((competence) => (
+                  {ccpModule.competences.map((competence) => (
                     <div
                       key={competence}
                       className="flex items-start gap-3 bg-white rounded-xl p-4 shadow-md border border-gray-200"
@@ -193,12 +193,12 @@ export default function FpaCcpPage({ moduleId }) {
           </section>
 
           <FormationTarifSection
-            publicPrice={module.tarifTtc}
+            publicPrice={ccpModule.tarifTtc}
             variant="certifiante"
             contactHref={contactHref}
           />
 
-          <FormationAdequation briefId={module.briefId} />
+          <FormationAdequation briefId={ccpModule.briefId} />
 
           {/* CTA candidature */}
           <section id="dates" className="pt-2 pb-8 scroll-mt-24">
@@ -211,7 +211,7 @@ export default function FpaCcpPage({ moduleId }) {
                       <span className="text-orange-500 font-brittany text-3xl">candidater</span> ?
                     </h3>
                     <p className="text-[#013F63] leading-relaxed mb-6 max-w-2xl mx-auto">
-                      Participez à une réunion d&apos;information pour découvrir le {module.labelCourt}{' '}
+                      Participez à une réunion d&apos;information pour découvrir le {ccpModule.labelCourt}{' '}
                       FPA et échanger sur votre projet de devenir formateur d&apos;adultes.
                     </p>
 
@@ -238,7 +238,7 @@ export default function FpaCcpPage({ moduleId }) {
                         href="/formations/fpa"
                         className="font-semibold text-orange-500 hover:underline"
                       >
-                        Découvrir le parcours FPA complet (7 mois, 934 h)
+                        Découvrir le parcours FPA complet (7 mois, 850 h)
                       </Link>
                     </p>
                   </div>
@@ -248,7 +248,7 @@ export default function FpaCcpPage({ moduleId }) {
           </section>
         </div>
 
-        <FormationFaqSection briefId={module.briefId} />
+        <FormationFaqSection briefId={ccpModule.briefId} />
         <FormationStickyCta href={reunionHref} label="Participer à une réunion d'information" />
 
         <Footer />

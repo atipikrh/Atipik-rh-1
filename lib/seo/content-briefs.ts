@@ -140,7 +140,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Formation FPA à Lormont — Formateur Professionnel pour Adultes',
     metaTitle: 'Formation FPA Bordeaux | 8 950 €, titre niveau 5',
     metaDescription:
-      'Devenez formateur d’adultes à Lormont : 934 h, titre RNCP 37275, 8 950 € TTC. Candidatures ouvertes. CPF selon votre profil.',
+      'Devenez formateur d’adultes à Lormont : 850 h, titre RNCP 37275, 8 950 € TTC. Session du 4 mai au 26 novembre 2027. CPF selon votre profil.',
     recommendedSlug: '/formations/fpa',
     primaryKeywords: [
       'formation FPA Aquitaine',
@@ -199,7 +199,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre le CCP1 FPA et le parcours FPA complet ?',
         answer:
-          'Le CCP1 FPA dure 350 h (245 h centre + 105 h stage) et porte sur la conception et la préparation de formation. Le parcours FPA complet (934 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP1 FPA dure 350 h (245 h centre + 105 h stage) et porte sur la conception et la préparation de formation. Le parcours FPA complet (850 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'Quel est le tarif du CCP1 FPA ?',
@@ -243,7 +243,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre le CCP2 FPA et le parcours FPA complet ?',
         answer:
-          'Le CCP2 FPA dure 280 h (175 h centre + 105 h stage) et porte sur l’animation et l’évaluation des acquis. Le parcours FPA complet (934 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP2 FPA dure 280 h (175 h centre + 105 h stage) et porte sur l’animation et l’évaluation des acquis. Le parcours FPA complet (850 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'Quel est le tarif du CCP2 FPA ?',
@@ -287,7 +287,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre le CCP3 FPA et le parcours FPA complet ?',
         answer:
-          'Le CCP3 FPA dure 210 h (105 h centre + 105 h stage) et porte sur l’accompagnement des apprenants. Le parcours FPA complet (934 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP3 FPA dure 210 h (105 h centre + 105 h stage) et porte sur l’accompagnement des apprenants. Le parcours FPA complet (850 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'Quel est le tarif du CCP3 FPA ?',
@@ -331,7 +331,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre le CCP4 FPA et le parcours FPA complet ?',
         answer:
-          'Le CCP4 FPA dure 161 h (91 h centre + 70 h stage) et porte sur la qualité, la réglementation et la RSE. Le parcours FPA complet (934 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP4 FPA dure 161 h (91 h centre + 70 h stage) et porte sur la qualité, la réglementation et la RSE. Le parcours FPA complet (850 h, 7 mois) couvre les quatre blocs CCP. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'Quel est le tarif du CCP4 FPA ?',
@@ -1025,7 +1025,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Financer la formation FPA à Bordeaux et Lormont',
     metaTitle: 'Financement formation FPA Bordeaux | Atipik RH',
     metaDescription:
-      'Formation FPA à Lormont : 8 950 € TTC, 934 h. CPF, employeur ou France Travail. Date de session en cours.',
+      'Formation FPA à Lormont : 8 950 € TTC, 850 h. CPF, employeur ou France Travail. Session du 4 mai au 26 novembre 2027.',
     recommendedSlug: '/formations/fpa/financement',
     primaryKeywords: ['financement formation FPA Bordeaux', 'formation FPA CPF'],
     longTailKeywords: ['prix formation FPA Lormont', 'financement France Travail formation FPA'],
@@ -1035,7 +1035,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quel est le tarif public de la formation FPA ?',
         answer:
-          '8 950 € TTC pour le parcours de 934 h. La date de la prochaine session est en cours de finalisation. Candidatures ouvertes depuis septembre 2026.',
+          '8 950 € TTC pour le parcours de 850 h. Prochaine session du 4 mai au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
       },
       {
         question: 'Comment financer la formation FPA ?',
