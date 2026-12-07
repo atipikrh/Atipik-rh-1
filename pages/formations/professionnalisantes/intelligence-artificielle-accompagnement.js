@@ -97,11 +97,11 @@ export default function IntelligenceArtificielleAccompagnement() {
       "Aucun prérequis technique avancé.",
       "Avoir une pratique d'accompagnement ou d'animation en cours."
     ],
-    duree: "14 heures en présentiel",
+    duree: "14 heures (présentiel ou distanciel)",
     dureeDetails: [
       "14h en présentiel sur 2 journées - J1 et J2"
     ],
-    modalite: "Présentiel",
+    modalite: "Présentiel ou distanciel",
     lieu: "8 rue du Courant, 33310 Lormont",
     horaires: "Du lundi au vendredi : 9h00–12h30 / 13h30–17h00",
     effectif: "4 à 12 participants",

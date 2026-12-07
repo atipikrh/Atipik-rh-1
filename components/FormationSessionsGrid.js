@@ -1,6 +1,6 @@
 /**
  * Grille des sessions inter-entreprises (formations courtes).
- * @param {{ sessions: Array<{ titre: string, dates: string, modalite?: string }> }} props
+ * @param {{ sessions: Array<{ titre: string, dates: string, modalite?: string, lignes?: string[] }> }} props
  */
 export default function FormationSessionsGrid({ sessions }) {
   if (!sessions?.length) return null
@@ -16,12 +16,27 @@ export default function FormationSessionsGrid({ sessions }) {
             <h3 className="text-2xl font-bold mb-2 text-accent-500">{session.titre}</h3>
           </div>
           <div className="mb-6">
-            <div className="flex flex-wrap items-center justify-center gap-2">
-              <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
-                <span className="text-[#013F63] font-bold text-sm">{session.modalite || 'Présentiel'}</span>
+            {session.lignes?.length ? (
+              <div className="mx-auto max-w-sm space-y-3">
+                <div className="flex justify-center">
+                  <div className="h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
+                    <span className="text-[#013F63] font-bold text-sm">{session.modalite || 'Présentiel'}</span>
+                  </div>
+                </div>
+                {session.lignes.map((ligne) => (
+                  <p key={ligne} className="text-[#013F63] font-medium leading-snug">
+                    {ligne}
+                  </p>
+                ))}
               </div>
-              <span className="text-[#013F63] font-medium min-w-0">{session.dates}</span>
-            </div>
+            ) : (
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
+                  <span className="text-[#013F63] font-bold text-sm">{session.modalite || 'Présentiel'}</span>
+                </div>
+                <span className="text-[#013F63] font-medium min-w-0">{session.dates}</span>
+              </div>
+            )}
           </div>
         </div>
       ))}
