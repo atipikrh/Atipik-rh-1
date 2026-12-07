@@ -43,7 +43,7 @@
     "node-releases": "^2.0.27",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
-    "zod": "^3.24.2"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
@@ -62,5 +62,8 @@
   },
   "optionalDependencies": {
     "@next/swc-win32-x64-msvc": "^16.1.6"
+  },
+  "overrides": {
+    "postcss-selector-parser": "6.1.6"
   }
 }
