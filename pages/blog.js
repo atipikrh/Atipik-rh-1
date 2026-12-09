@@ -819,7 +819,7 @@ export default function Blog() {
       id: 34,
       slug: "formation-cip-bordeaux-conseiller-insertion-professionnelle",
       title: "Devenir conseiller en insertion professionnelle à Bordeaux : formation CIP, débouchés et financement",
-      excerpt: "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 948 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
+      excerpt: "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 906 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
       image: "/images/hero/formations.jpg",
       date: "12 mai 2026",
       readTime: "12 min",
@@ -829,7 +829,7 @@ export default function Blog() {
       seo: {
         metaTitle: "Formation CIP à Bordeaux : parcours, débouchés & financement | Atipik RH",
         metaDescription:
-          "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 948 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
+          "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 906 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
         canonicalPath: "/blog/formation-cip-bordeaux-conseiller-insertion-professionnelle",
         secondaryKeywords: [
           "formation CIP Lormont",
@@ -1144,8 +1144,8 @@ export default function Blog() {
     {
       id: 9,
       slug: "centre-formation-lormont-rive-droite-bordeaux",
-      title: "Centre de formation professionnelle à Lormont : pourquoi choisir la rive droite de Bordeaux ?",
-      excerpt: "Découvrez pourquoi notre centre de formation à Lormont offre tous les avantages d'une proximité avec Bordeaux, tout en bénéficiant des atouts spécifiques de la rive droite.",
+      title: "Pourquoi choisir la rive droite de Bordeaux pour se former ?",
+      excerpt: "Découvrez pourquoi la rive droite de Bordeaux, à Lormont, offre un cadre calme, accessible en tram, pour se former près de la métropole.",
       image: "/images/hero/formations.jpg",
       date: "10 janvier 2025",
       readTime: "10 min",

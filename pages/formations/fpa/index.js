@@ -447,7 +447,7 @@ export default function FormationFPA() {
                   <span className="block mt-1 mb-2 text-accent-500 font-brittany text-3xl md:text-4xl lg:text-5xl">
                     Formateur Professionnel d&apos;Adultes
                   </span>
-                <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
+                <span className="block text-xl lg:text-2xl font-semibold mt-1">Formation FPA Nouvelle-Aquitaine</span>
 </h1>
 <BrandSignals showLeadH2={false} />
                 <p className="text-lg lg:text-xl text-[#013F63] leading-relaxed font-light">

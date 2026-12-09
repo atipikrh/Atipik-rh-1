@@ -402,7 +402,7 @@ export default function FormationCCP3() {
                 <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] mb-3 leading-tight tracking-tight">
                   Conseiller en{' '}
                   <span className="block mt-1 mb-2 text-accent-500 font-brittany text-3xl md:text-4xl lg:text-5xl">
-                    Insertion Professionnelle (C.C.P 3)
+                    Insertion Professionnelle — CCP3 CIP
                   </span>
                 <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
@@ -416,7 +416,7 @@ export default function FormationCCP3() {
               <p className="mt-4 text-center text-sm text-[#013F63]/80 max-w-2xl mx-auto">
                 Vous visez le titre CIP complet ?{' '}
                 <Link href="/formations/cip" className="font-semibold text-orange-500 hover:underline">
-                  Voir le parcours CIP (948 h)
+                  Voir le parcours CIP (906 h)
                 </Link>
                 {' · '}
                 <Link href="/formations/ccp1" className="font-semibold text-orange-500 hover:underline">

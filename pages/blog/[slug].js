@@ -859,7 +859,7 @@ const BLOG_ARTICLES = [
       id: 34,
       slug: "formation-cip-bordeaux-conseiller-insertion-professionnelle",
       title: "Devenir conseiller en insertion professionnelle à Bordeaux : formation CIP, débouchés et financement",
-      excerpt: "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 948 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
+      excerpt: "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 906 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
       image: "/images/hero/formations.jpg",
       date: "12 mai 2026",
       readTime: "12 min",
@@ -869,7 +869,7 @@ const BLOG_ARTICLES = [
       seo: {
         metaTitle: "Formation CIP à Bordeaux : parcours, débouchés & financement | Atipik RH",
         metaDescription:
-          "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 948 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
+          "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 906 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
         canonicalPath: "/blog/formation-cip-bordeaux-conseiller-insertion-professionnelle",
         secondaryKeywords: [
           "formation CIP Lormont",
@@ -886,7 +886,7 @@ const BLOG_ARTICLES = [
         },
         {
           question: "Combien de temps dure la formation CIP ?",
-          answer: "La formation CIP chez Atipik RH dure 948 heures (563 h en centre, 385 h de stage), en format mixte présentiel et distanciel. Elle accueille des groupes de 8 à 15 personnes pour garantir un accompagnement de qualité.",
+          answer: "La formation CIP chez Atipik RH dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en format mixte présentiel et distanciel. Elle accueille des groupes de 8 à 15 personnes pour garantir un accompagnement de qualité.",
         },
         {
           question: "La formation CIP est-elle finançable par le CPF ?",
@@ -905,7 +905,7 @@ const BLOG_ARTICLES = [
       ],
       content: `
         <p>Vous envisagez une reconversion professionnelle dans l'accompagnement à l'emploi ? Le métier de <strong>conseiller en insertion professionnelle (CIP)</strong> fait partie des profils les plus recherchés du secteur social en Nouvelle-Aquitaine. À Bordeaux et en Gironde, associations, missions locales et opérateurs de l'emploi recrutent régulièrement des professionnels formés.</p>
-        <p>Atipik RH, organisme certifié Qualiopi basé à Lormont, propose une formation CIP de <strong>948 heures</strong> (563 h en centre, 385 h de stage) menant à un <strong>titre professionnel niveau 5 (Bac+2)</strong>. Voici l'essentiel pour passer à l'action.</p>
+        <p>Atipik RH, organisme certifié Qualiopi basé à Lormont, propose une formation CIP de <strong>906 heures</strong> (518 h en centre, 3 h de certification et 385 h en entreprise) menant à un <strong>titre professionnel niveau 5 (Bac+2)</strong>. Voici l'essentiel pour passer à l'action.</p>
 
         <h2>Qu'est-ce qu'un conseiller en insertion professionnelle ?</h2>
         <p>Le CIP accompagne des publics en difficulté d'accès à l'emploi : demandeurs d'emploi, jeunes sans qualification, personnes en situation de handicap, ou encore publics éloignés du marché du travail. Son rôle combine diagnostic, accompagnement humain et activation de dispositifs adaptés.</p>
@@ -949,7 +949,7 @@ const BLOG_ARTICLES = [
         </ul>
         <p>La pédagogie alterne théorie, cas réels, mises en situation et supervision de pratiques pour une montée en compétences opérationnelle.</p>
         <h3>Format et durée</h3>
-        <p>La formation dure 948 heures (563 h en centre, 385 h de stage), en format mixte présentiel/distanciel, avec des groupes de 8 à 15 participants.</p>
+        <p>La formation dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en format mixte présentiel/distanciel, avec des groupes de 8 à 15 participants.</p>
         <h3>Public et prérequis</h3>
         <p>La formation est ouverte aux reconvertis, professionnels du social/RH/éducation, demandeurs d'emploi et salariés en transition. Aucun diplôme spécifique n'est exigé à l'entrée ; un entretien permet de valider la cohérence du projet.</p>
 
@@ -3694,8 +3694,8 @@ const BLOG_ARTICLES = [
     {
       id: 9,
       slug: "centre-formation-lormont-rive-droite-bordeaux",
-      title: "Centre de formation professionnelle à Lormont : pourquoi choisir la rive droite de Bordeaux ?",
-      excerpt: "Atipik RH à Lormont (8 rue du Courant) : CIP, FPA, bilan de compétences et VAE, à 10 minutes de Bordeaux, tram A, parking. Un centre de la rive droite, pas un campus anonyme.",
+      title: "Pourquoi choisir la rive droite de Bordeaux pour se former ?",
+      excerpt: "Atipik RH à Lormont (8 rue du Courant) : CIP, FPA, bilan de compétences et VAE, à 10 minutes de Bordeaux, tram A, parking. Un lieu de la rive droite, pas un campus anonyme.",
       image: "/images/hero/formations.jpg",
       date: "10 janvier 2025",
       readTime: "10 min",
@@ -3703,9 +3703,9 @@ const BLOG_ARTICLES = [
       category: "Formations",
       keywords: "centre formation Lormont, rive droite Bordeaux, formation professionnelle Gironde, organisme formation Lormont, accès tram A Lormont",
       seo: {
-        metaTitle: "Centre de formation à Lormont, rive droite | Atipik RH",
+        metaTitle: "Pourquoi se former sur la rive droite de Bordeaux | Atipik RH",
         metaDescription:
-          "Organisme Qualiopi à Lormont (8 rue du Courant) : CIP, FPA, bilan et VAE. Rive droite de Bordeaux, tram A, parking. Distinct de la fiche formations.",
+          "Pourquoi se former à Lormont, rive droite de Bordeaux : tram A, parking, titres CIP et FPA, bilan et VAE au 8 rue du Courant.",
         canonicalPath: "/blog/centre-formation-lormont-rive-droite-bordeaux",
         secondaryKeywords: [
           "formation professionnelle Lormont",

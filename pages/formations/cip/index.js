@@ -790,10 +790,11 @@ export default function FormationCIP() {
                     {openModules['deroulement'] && (
                       <div className="p-3 border-t border-muted-blue-200">
                         <div className="space-y-3 text-[#013F63] text-sm">
-                          <p>• <strong>Durée : 948 heures</strong></p>
+                          <p>• <strong>Durée : 906 heures</strong></p>
                           <div className="ml-4 space-y-1">
-                            <p>◦ <strong>563 heures en centre</strong></p>
-                            <p>◦ <strong>385 heures de stage</strong></p>
+                            <p>◦ <strong>518 heures en centre</strong></p>
+                            <p>◦ <strong>3 heures de certification</strong></p>
+                            <p>◦ <strong>385 heures en entreprise</strong></p>
                           </div>
                         </div>
                       </div>

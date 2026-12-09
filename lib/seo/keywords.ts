@@ -25,6 +25,10 @@ const CLUSTERS: KeywordCluster[] = [
       'où faire formation CIP près de Bordeaux',
       'formation CIP Qualiopi Nouvelle-Aquitaine',
       'formation CIP Aquitaine',
+      'formation CIP à distance',
+      'date de formation CIP Bordeaux',
+      'CCP3 CIP',
+      'CCP1 CIP',
     ],
     secondaryKeywords: [
       'conseiller insertion professionnelle',
@@ -118,6 +122,8 @@ const CLUSTERS: KeywordCluster[] = [
       'organisme certifié Qualiopi insertion Lormont',
       'parcours insertion reconversion Atipik RH',
       'organisme formation Qualiopi Aquitaine',
+      'centre de formation Lormont',
+      'formation Lormont',
     ],
     secondaryKeywords: [
       'insertion professionnelle',
@@ -150,6 +156,10 @@ const CLUSTERS: KeywordCluster[] = [
       'signes besoin bilan compétences reconversion',
       'bilan compétences Atipik RH Lormont avis',
       'durée bilan compétences Bordeaux métropole',
+      'bilan de compétences Bordeaux Métropole',
+      'cabinet bilan de compétences Bordeaux',
+      'où faire un bilan de compétences Bordeaux',
+      'bilan de compétences Bordeaux rive droite',
     ],
     secondaryKeywords: [
       'bilan de compétences',
@@ -295,6 +305,8 @@ const CLUSTERS: KeywordCluster[] = [
       'formation RH recrutement sans discrimination',
       'formation professionnalisante Qualiopi Lormont',
       'catalogue formations courtes insertion Bordeaux',
+      'développement des compétences Bordeaux',
+      'plan de développement des compétences Bordeaux',
     ],
     secondaryKeywords: [
       'formation professionnalisante',

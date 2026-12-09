@@ -68,8 +68,8 @@ export default function FormationsCourtesProfessionnalisantes() {
   const minTarif = formatPrixStagiaire(String(Math.min(...FORMATION_PRO_LIST.map((c) => parseInt(c.price, 10)))))
   const maxTarif = formatPrixStagiaire(String(Math.max(...FORMATION_PRO_LIST.map((c) => parseInt(c.price, 10)))))
   const metaDescription =
-    'Huit formations courtes à Lormont, de 11 à 21 h. Pour accompagner vers l’emploi, recruter ou former aux premiers secours en santé mentale. Atipik RH, près de Bordeaux.'
-  const metaTitle = 'Formations courtes professionnalisantes | Atipik RH'
+    'Formations courtes à Lormont, de 250 € à 1 365 €, de 11 à 21 h. Plan de développement des compétences à Bordeaux : employeur ou OPCO. Atipik RH.'
+  const metaTitle = 'Développement des compétences à Bordeaux | Atipik RH'
   const jsonLdHub = buildJsonLdFormationProHub({
     title: metaTitle,
     description: metaDescription,
@@ -102,18 +102,27 @@ export default function FormationsCourtesProfessionnalisantes() {
             <div className="container mx-auto px-4">
               <div className="text-center max-w-4xl mx-auto">
                 <h1 className="text-3xl lg:text-5xl font-bold text-[#013F63] mb-6 leading-tight tracking-tight">
-                  Formations courtes
+                  Développement des compétences
                   <br />
-                  <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">professionnalisantes</span>
-                  <br />
-                  <span className="text-2xl lg:text-3xl font-semibold">à Bordeaux</span>
+                  <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">à Bordeaux</span>
                 <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
 <BrandSignals published="2026-05-13" showLeadH2={false} />
+                <h2 className="text-xl lg:text-2xl font-semibold text-[#013F63] mb-4">
+                  Formations courtes, de 250 € à 1 365 €
+                </h2>
                 <p className="text-lg lg:text-xl text-gray-600 leading-relaxed font-light">
                   Ces formations sont pour les personnes qui accompagnent vers l&apos;emploi,
                   et pour les équipes qui recrutent.
                   Elles durent de 11 à 21 heures, à Lormont.
+                </p>
+                <p className="mt-4 text-base text-[#013F63]">
+                  <Link
+                    href="/blog/recruter-par-les-competences-penurie-talents"
+                    className="font-semibold text-orange-500 hover:underline"
+                  >
+                    Recruter malgré la pénurie de compétences
+                  </Link>
                 </p>
                 <p className="mt-6 text-sm text-[#013F63]">
                   Pour un diplôme plus long :{' '}

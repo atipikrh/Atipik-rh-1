@@ -25,12 +25,12 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'organisme-insertion',
     serpSnapshotId: 'serp-organisme-insertion',
     pageType: 'pilier',
-    h1: 'Atipik RH — organisme de formation à Lormont',
+    h1: 'Atipik RH, centre de formation à Lormont',
     metaTitle: 'Atipik RH | Centre de formation à Lormont',
     metaDescription:
-      'Atipik RH, centre de formation à Lormont, certifié Qualiopi : CIP, FPA, bilan de compétences, VAE et formations courtes.',
+      'Atipik RH, centre de formation à Lormont : formation Lormont, titres CIP et FPA, bilan de compétences et VAE. Organisme certifié Qualiopi.',
     recommendedSlug: '/',
-    primaryKeywords: ['Atipik RH', 'organisme formation Lormont', 'formation Bordeaux Qualiopi'],
+    primaryKeywords: ['Atipik RH', 'centre de formation Lormont', 'formation Lormont'],
     longTailKeywords: [],
     intent: 'commercial',
     personas: ['demandeur-emploi', 'reconversion-40plus', 'rh-entreprise'],
@@ -103,7 +103,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle durée pour devenir conseiller en insertion professionnelle ?',
         answer:
-          'Le parcours CIP chez Atipik RH dure 948 heures (563 h en centre, 385 h de stage), en présentiel et distanciel. Les détails du référentiel sont présentés en réunion d’information.',
+          'Le parcours CIP chez Atipik RH dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en présentiel et distanciel. Les détails du référentiel sont présentés en réunion d’information.',
       },
       {
         question: 'Quels débouchés après le titre CIP ?',
@@ -119,6 +119,16 @@ const BRIEFS: ContentBrief[] = [
         question: 'Les prescripteurs (France Travail, Mission Locale) peuvent-ils orienter un candidat ?',
         answer:
           'Oui. Réunion d’information recommandée ; ATIPIK RH accompagne la constitution du dossier (enquêtes métiers, immersion, entretien). Financement AIF possible pour les demandeurs d’emploi.',
+      },
+      {
+        question: 'La formation CIP se fait-elle à distance ?',
+        answer:
+          'Non : ce n’est pas une formation 100 % à distance. Le parcours se suit à Lormont, en présentiel, avec des temps en distanciel selon les modules. Le détail est présenté en réunion d’information.',
+      },
+      {
+        question: 'Quelles sont les dates de la formation CIP ?',
+        answer:
+          'La prochaine session se déroule du 22 mars 2027 au 22 octobre 2027, à Lormont. Les réunions d’information sont annoncées sur la page S’inscrire.',
       },
     ],
     internalLinks: [
@@ -137,10 +147,10 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'formation-fpa-nouvelle-aquitaine',
     serpSnapshotId: 'serp-fpa-na',
     pageType: 'pilier',
-    h1: 'Formation FPA à Lormont — Formateur Professionnel pour Adultes',
-    metaTitle: 'Formation FPA Bordeaux | 8 950 €, titre niveau 5',
+    h1: 'Formation FPA à Lormont — Formateur professionnel d’adultes, Nouvelle-Aquitaine',
+    metaTitle: 'Formation FPA Nouvelle-Aquitaine | Atipik RH',
     metaDescription:
-      'Devenez formateur d’adultes à Lormont : 850 h, titre RNCP 37275, 8 950 € TTC. Session du 4 mai au 26 novembre 2027. CPF selon votre profil.',
+      'Formation FPA Nouvelle-Aquitaine à Lormont : 850 h, titre RNCP 37275, 8 950 € TTC. Session du 4 mai au 26 novembre 2027.',
     recommendedSlug: '/formations/fpa',
     primaryKeywords: [
       'formation FPA Aquitaine',
@@ -168,6 +178,11 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Comment financer la formation FPA ?',
         answer: faqFinancement('CPF, employeur, France Travail selon situation — voir la page financement.'),
+      },
+      {
+        question: 'Quelles sont les dates de la formation FPA ?',
+        answer:
+          'La prochaine session se déroule du 4 mai 2027 au 26 novembre 2027, au centre Atipik RH à Lormont (Nouvelle-Aquitaine). Les réunions d’information sont annoncées sur la page S’inscrire.',
       },
     ],
     internalLinks: [
@@ -362,12 +377,12 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'formation-cip-bordeaux',
     serpSnapshotId: 'serp-formation-cip-bordeaux',
     pageType: 'cluster',
-    h1: 'Formation CCP1 — Conseiller en Insertion Professionnelle',
-    metaTitle: 'Formation CCP1 — accueil et diagnostic CIP | Atipik RH Lormont',
+    h1: 'CCP1 CIP — accueil et diagnostic',
+    metaTitle: 'CCP1 CIP — accueil et diagnostic | Atipik RH',
     metaDescription:
-      'Module certifiant CCP1 (220 h) : accueil, analyse de la demande et diagnostic partagé, titre CIP niveau 5. Atipik RH à Lormont. Financement CPF possible.',
+      'Module certifiant CCP1 CIP (220 h) : accueil, analyse de la demande et diagnostic partagé, titre CIP niveau 5. Atipik RH à Lormont. Financement CPF possible.',
     recommendedSlug: '/formations/ccp1',
-    primaryKeywords: ['formation CCP1', 'conseiller insertion professionnelle certifiant'],
+    primaryKeywords: ['CCP1 CIP', 'formation CCP1', 'conseiller insertion professionnelle certifiant'],
     longTailKeywords: [],
     intent: 'commercial',
     personas: ['professionnel-insertion', 'demandeur-emploi'],
@@ -375,7 +390,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP1 et le parcours CIP complet ?',
         answer:
-          'Le CCP1 est un module de 220 h (150 h centre + 70 h stage) orienté accueil et diagnostic partagé. Le parcours CIP complet (948 h : 563 h en centre, 385 h de stage) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP1 est un module de 220 h (150 h centre + 70 h stage) orienté accueil et diagnostic partagé. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',
@@ -418,7 +433,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP2 et le parcours CIP complet ?',
         answer:
-          'Le CCP2 est un module de 435 h (175 h centre + 260 h stage) orienté accompagnement de parcours. Le parcours CIP complet (948 h : 563 h en centre, 385 h de stage) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP2 est un module de 435 h (175 h centre + 260 h stage) orienté accompagnement de parcours. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',
@@ -448,12 +463,12 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'formation-cip-bordeaux',
     serpSnapshotId: 'serp-formation-cip-bordeaux',
     pageType: 'cluster',
-    h1: 'Formation CCP3 — Conseiller en Insertion Professionnelle',
-    metaTitle: 'Formation CCP3 — module employeurs CIP | Atipik RH Lormont',
+    h1: 'CCP3 CIP — relation entreprise',
+    metaTitle: 'CCP3 CIP — module employeurs | Atipik RH',
     metaDescription:
-      'Module certifiant CCP3 (371 h) : relation entreprise et recrutement, titre CIP niveau 5. Atipik RH à Lormont, près de Bordeaux. Financement CPF possible.',
+      'Module certifiant CCP3 CIP (371 h) : relation entreprise et recrutement, titre CIP niveau 5. Atipik RH à Lormont, près de Bordeaux. Financement CPF possible.',
     recommendedSlug: '/formations/ccp3',
-    primaryKeywords: ['formation CCP3', 'conseiller insertion professionnelle certifiant'],
+    primaryKeywords: ['CCP3 CIP', 'formation CCP3', 'conseiller insertion professionnelle certifiant'],
     longTailKeywords: [],
     intent: 'commercial',
     personas: ['professionnel-insertion', 'demandeur-emploi'],
@@ -461,7 +476,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP3 et le parcours CIP complet ?',
         answer:
-          'Le CCP3 est un module de 371 h orienté relation entreprise et recrutement. Le parcours CIP complet (948 h : 563 h en centre, 385 h de stage) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP3 est un module de 371 h orienté relation entreprise et recrutement. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',
@@ -534,12 +549,16 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'bilan-competences-lormont',
     serpSnapshotId: 'serp-bilan-lormont',
     pageType: 'local',
-    h1: 'Bilan de compétences à Lormont, proche de Bordeaux',
-    metaTitle: 'Bilan de compétences Bordeaux | Lormont, dès 1 600 €',
+    h1: 'Bilan de compétences à Lormont, Bordeaux Métropole',
+    metaTitle: 'Bilan de compétences Bordeaux Métropole | Atipik RH',
     metaDescription:
-      'Bordeaux : bilan de compétences à Lormont, dès 1 600 €. Présentiel ou visio, CPF selon éligibilité.',
+      'Cabinet de bilan de compétences à Lormont, rive droite de Bordeaux Métropole (8 rue du Courant). Présentiel ou visio, dès 1 600 €.',
     recommendedSlug: '/bilan-de-competences',
-    primaryKeywords: ['bilan de compétences Lormont', 'bilan compétences Bordeaux'],
+    primaryKeywords: [
+      'bilan de compétences Bordeaux Métropole',
+      'cabinet bilan de compétences Bordeaux',
+      'bilan de compétences Lormont',
+    ],
     longTailKeywords: [],
     intent: 'transactional',
     personas: ['reconversion-40plus', 'salarie-evolution', 'demandeur-emploi'],
@@ -560,6 +579,11 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Où se déroulent les entretiens ?',
         answer: BILAN_ACCES_REGION,
+      },
+      {
+        question: 'Où faire un bilan de compétences à Bordeaux Métropole ?',
+        answer:
+          'Au cabinet Atipik RH, 8 rue du Courant, 33310 Lormont, sur la rive droite de Bordeaux Métropole. Les entretiens se font en présentiel ou en visio.',
       },
     ],
     internalLinks: [
@@ -819,12 +843,16 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'formations-professionnalisantes',
     serpSnapshotId: 'serp-professionnalisantes',
     pageType: 'pilier',
-    h1: 'Formations courtes professionnalisantes à Bordeaux',
-    metaTitle: 'Formations courtes à Bordeaux | 250 à 1 365 €',
+    h1: 'Développement des compétences à Bordeaux',
+    metaTitle: 'Développement des compétences à Bordeaux | Atipik RH',
     metaDescription:
-      'Huit formations courtes à Lormont, de 11 à 21 h, de 250 € à 1 365 €. Pour accompagner vers l’emploi, recruter ou former à la santé mentale. Atipik RH.',
+      'Formations courtes à Lormont, de 250 € à 1 365 €, de 11 à 21 h. Plan de développement des compétences à Bordeaux : employeur ou OPCO. Atipik RH.',
     recommendedSlug: '/formations/courtes-professionnalisantes',
-    primaryKeywords: ['formation professionnalisante insertion', 'formation courte Bordeaux insertion'],
+    primaryKeywords: [
+      'développement des compétences Bordeaux',
+      'plan de développement des compétences',
+      'formation courte Bordeaux',
+    ],
     longTailKeywords: [],
     intent: 'commercial',
     personas: ['professionnel-insertion', 'rh-entreprise'],
@@ -849,10 +877,21 @@ const BRIEFS: ContentBrief[] = [
         answer:
           'Au centre Atipik RH, à Lormont, près de Bordeaux. Certaines formations se font en partie à distance : c’est indiqué sur la fiche.',
       },
+      {
+        question: 'Comment financer le développement des compétences à Bordeaux ?',
+        answer: faqFinancement(
+          'Pour un salarié, le plan de développement des compétences de l’employeur ou un OPCO peut prendre en charge la formation. Les sessions ont lieu à Lormont, dans Bordeaux Métropole.',
+        ),
+      },
     ],
     internalLinks: [
       { label: 'Développer la relation entreprise', href: '/formations/professionnalisantes/developper-relation-entreprise', anchorIntent: 'fiche' },
       { label: 'Recrutement inclusif', href: '/formations/professionnalisantes/renforcer-pratique-recrutement-inclusif', anchorIntent: 'fiche' },
+      {
+        label: 'Recruter malgré la pénurie de compétences',
+        href: '/blog/recruter-par-les-competences-penurie-talents',
+        anchorIntent: 'pénurie de compétences',
+      },
     ],
     schemaTypes: ['Course', 'FAQPage'],
     eeatSignals: SHARED_EEAT,

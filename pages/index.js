@@ -451,7 +451,7 @@ export default function HomePage() {
         <section className="pt-12 pb-4">
           <div className="container mx-auto px-4">
             <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] text-center mb-3 leading-tight">
-              Atipik RH — organisme de formation à Lormont
+              Atipik RH, centre de formation à Lormont
             </h1>
 <BrandSignals showLeadH2={false} />
             <p className="text-center mb-6">

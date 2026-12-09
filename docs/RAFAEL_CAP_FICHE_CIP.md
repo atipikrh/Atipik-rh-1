@@ -64,7 +64,7 @@ Après modification d’une session dans Rafael, mettre à jour `sessions` dans 
 
 | Élément | Valeur |
 |---------|--------|
-| Durée | 948 h (563 h centre, 385 h stage) |
+| Durée | 906 h (518 h centre, 3 h certification, 385 h entreprise) |
 | RNCP | 37274, niveau 5 |
 | Financements | CPF, AIF, transition pro, OPCO — pas de tarifs inventés |
 

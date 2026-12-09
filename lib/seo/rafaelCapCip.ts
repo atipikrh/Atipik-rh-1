@@ -51,7 +51,7 @@ export const RAFAEL_CAP_CIP = {
   lePlus:
     "Méthodologie au plus près du réel : projets collaboratifs et mises en situation avec structures locales de l'insertion et de l'emploi ; intervenants spécialisés (insertion professionnelle, théâtre, droit des étrangers).",
 
-  resume: `ATIPIK RH forme aux métiers de l'accompagnement emploi et de l'insertion professionnelle à Lormont (33310), sur la rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Le titre professionnel Conseiller en insertion professionnelle (CIP) — niveau 5 (BAC+2), RNCP 37274 — se prépare en temps plein sur 948 heures (563 h en centre, 385 h de stage en structure d'insertion ou d'emploi).
+  resume: `ATIPIK RH forme aux métiers de l'accompagnement emploi et de l'insertion professionnelle à Lormont (33310), sur la rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Le titre professionnel Conseiller en insertion professionnelle (CIP) — niveau 5 (BAC+2), RNCP 37274 — se prépare en temps plein sur 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise).
 
 Parcours formation-action et accompagnement socioprofessionnel : accueil, diagnostic partagé, contractualisation de parcours, ateliers d'insertion, médiation emploi et relation entreprise (prospection, recrutement, maintien en poste). Mises en situation réelles avec partenaires locaux ; pédagogie active (projets territoriaux, ateliers, intervenants experts).
 
@@ -119,7 +119,7 @@ Poursuites chez ATIPIK RH : module CCP3, VAE, bilan de compétences (Qualiopi).`
 
   motsCles: RAFAEL_CAP_CIP_MOTS_CLES.join(', '),
 
-  modalitesEnseignement: `Présentiel — 8 rue du Courant, Lormont. Temps plein. Formation-action : apports théoriques, ateliers, projets réels avec partenaires insertion/emploi, outils de théâtre et thématiques d'actualité. Durée : 948 h (563 h en centre, 385 h de stage).`,
+  modalitesEnseignement: `Présentiel — 8 rue du Courant, Lormont. Temps plein. Formation-action : apports théoriques, ateliers, projets réels avec partenaires insertion/emploi, outils de théâtre et thématiques d'actualité. Durée : 906 h (518 h en centre, 3 h de certification et 385 h en entreprise).`,
 
   conditionsAdmissionIntro: `Parcours d'orientation projet : réunion d'information collective fortement recommandée, dossier de candidature, entretien de motivation, test d'évaluation des connaissances rédactionnelles, enquêtes métiers (minimum 2 professionnels en poste — France Travail, Mission Locale, SIAE, organisme de formation…) et/ou immersion en entreprise. ATIPIK RH accompagne les candidats et les prescripteurs dans la constitution du dossier.`,
 
@@ -147,8 +147,8 @@ Critères d'admission : dossier, tests, entretien.`,
   ],
 
   facts: {
-    duree: '948 heures',
-    heuresCentre: 563,
+    duree: '906 heures',
+    heuresCentre: 518,
     heuresStage: 385,
     rncp: '37274',
     niveau: 5,

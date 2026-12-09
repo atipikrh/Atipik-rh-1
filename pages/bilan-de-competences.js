@@ -86,8 +86,8 @@ export default function BilanCompetences() {
           <div className="text-center mb-8 max-w-5xl mx-auto">
             <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] mb-3 leading-tight tracking-tight">
               Bilan de <span className="text-accent-500 font-brittany text-4xl lg:text-5xl">compétences</span>
-              {' '}à Lormont, proche de Bordeaux
-            <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
+              {' '}à Lormont, Bordeaux Métropole
+            <span className="block text-xl lg:text-2xl font-semibold mt-1">rive droite, chez Atipik RH</span>
 </h1>
 <BrandSignals showLeadH2={false} />
             <p className="text-lg text-[#013F63] leading-relaxed font-light mb-8">
