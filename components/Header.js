@@ -276,6 +276,20 @@ export default function Header({ isFixed = false, isHomePage = false }) {
             <Link href="/vae" className="text-[#013F63] hover:text-[#012a4a] font-medium text-sm xl:text-base transition-colors whitespace-nowrap">
               VAE
             </Link>
+            <Link href="/financement" className="text-[#013F63] hover:text-[#012a4a] font-medium text-sm xl:text-base transition-colors whitespace-nowrap">
+              Financement
+            </Link>
+            <Link
+              href="/location-salles-lormont"
+              title="Location de salles et bureaux"
+              aria-label="Location de salles et bureaux"
+              className="text-[#013F63] hover:text-[#012a4a] font-medium text-sm xl:text-base transition-colors whitespace-nowrap"
+            >
+              Salles & bureaux
+            </Link>
+            <Link href="/blog" className="text-[#013F63] hover:text-[#012a4a] font-medium text-sm xl:text-base transition-colors whitespace-nowrap">
+              Blog
+            </Link>
             
             {/* Menu déroulant Qui sommes-nous */}
             <div 
@@ -326,10 +340,6 @@ export default function Header({ isFixed = false, isHomePage = false }) {
                 </div>
               </div>
             </div>
-            
-            <Link href="/financement" className="text-[#013F63] hover:text-[#012a4a] font-medium text-sm xl:text-base transition-colors whitespace-nowrap">
-              Financement
-            </Link>
           </div>
 
           {/* CTA Button */}
@@ -540,6 +550,31 @@ export default function Header({ isFixed = false, isHomePage = false }) {
                   VAE
                 </Link>
 
+                {/* Financement */}
+                <Link 
+                  href="/financement" 
+                  className="flex items-center text-[#013F63] hover:text-[#012a4a] font-medium text-base min-h-11 py-3"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  Financement
+                </Link>
+
+                <Link
+                  href="/location-salles-lormont"
+                  className="flex items-center text-[#013F63] hover:text-[#012a4a] font-medium text-base min-h-11 py-3"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  Location de salles et bureaux
+                </Link>
+
+                <Link
+                  href="/blog"
+                  className="flex items-center text-[#013F63] hover:text-[#012a4a] font-medium text-base min-h-11 py-3"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  Blog
+                </Link>
+
                 {/* Qui sommes-nous */}
                 <div>
                   <button 
@@ -589,15 +624,6 @@ export default function Header({ isFixed = false, isHomePage = false }) {
                     </div>
                   )}
                 </div>
-
-                {/* Financement */}
-                <Link 
-                  href="/financement" 
-                  className="flex items-center text-[#013F63] hover:text-[#012a4a] font-medium text-base min-h-11 py-3"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  Financement
-                </Link>
 
                 {/* Contact */}
                 <Link 

@@ -56,6 +56,7 @@ describe('CTA landings formations courtes', () => {
     assert.match(rappelParams.get('message') || '', /Je souhaite être rappelé/)
     const contactParams = new URLSearchParams(contact.split('?')[1])
     assert.equal(contactParams.get('sujet'), CONTACT_SUJET_COURTE)
+    assert.equal(contactParams.get('formation'), 'developper-relation-entreprise')
     assert.match(contactParams.get('message') || '', /Développer la relation entreprise/)
   })
 
@@ -76,6 +77,7 @@ describe('CTA landings formations courtes', () => {
       const href = getFormationContactHref(slug)
       const params = new URLSearchParams(href.split('?')[1])
       assert.equal(params.get('sujet'), CONTACT_SUJET_COURTE, slug)
+      assert.equal(params.get('formation'), slug)
       assert.doesNotMatch(href, /Demande\+formation/)
       assert.doesNotMatch(href, /utm_/)
     }

@@ -6,6 +6,23 @@ import {
   SERVER_CONFIG_ERROR,
   SEND_EMAIL_ERROR,
 } from '../../lib/brevo'
+import {
+  isEntrepriseRequired,
+  sanitizeEntreprise,
+  CONTACT_FORMATION_COURTE_INCONNUE,
+} from '../../lib/seo/contactSujet'
+import {
+  getProfessionnelleConfigBySlug,
+  resolveFormationCourteSlug,
+} from '../../lib/seo/professionnalisantesConfig'
+
+function labelFormationCourte(slug) {
+  if (!slug) return ''
+  if (slug === CONTACT_FORMATION_COURTE_INCONNUE) {
+    return 'Je ne sais pas encore / plusieurs modules'
+  }
+  return getProfessionnelleConfigBySlug(slug)?.titreMenu || slug
+}
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -33,10 +50,21 @@ export default async function handler(req, res) {
     })
   }
 
-  const { nom, prenom, email, telephone, sujet, message } = req.body
+  const { nom, prenom, email, telephone, sujet, message, entreprise, formationCourte } = req.body
 
   if (!nom || !prenom || !email || !sujet || !message) {
     return res.status(400).json({ message: 'Données manquantes' })
+  }
+
+  const entrepriseNettoyee = sanitizeEntreprise(entreprise)
+  if (isEntrepriseRequired(sujet) && !entrepriseNettoyee) {
+    return res.status(400).json({ message: 'Le nom de l\'entreprise est obligatoire pour cette demande.' })
+  }
+
+  const formationCourteResolue =
+    sujet === 'formation-courte' ? resolveFormationCourteSlug(formationCourte) : ''
+  if (sujet === 'formation-courte' && !formationCourteResolue) {
+    return res.status(400).json({ message: 'Veuillez sélectionner une formation courte.' })
   }
 
   try {
@@ -61,6 +89,8 @@ export default async function handler(req, res) {
     }
 
     const sujetAffiche = sujetsMapping[sujet] || sujet
+    const formationCourteAffichee = labelFormationCourte(formationCourteResolue)
+    const entrepriseAffichee = entrepriseNettoyee || 'Non renseignée'
 
     const emailContent = `NOUVEAU MESSAGE DE CONTACT - SITE WEB ATIPIK RH
 ================================================
@@ -72,9 +102,10 @@ Un nouveau message de contact a été envoyé via le site web Atipik RH.
 📌 INFORMATIONS DU CONTACT :
 - Nom : ${nom}
 - Prénom : ${prenom}
+- Entreprise : ${entrepriseAffichee}
 - Email : ${email}
 - Téléphone : ${telephone || 'Non renseigné'}
-- Sujet : ${sujetAffiche}
+- Sujet : ${sujetAffiche}${formationCourteAffichee ? `\n- Formation courte : ${formationCourteAffichee}` : ''}
 
 💬 MESSAGE :
 ${message}
@@ -87,14 +118,15 @@ Date : ${new Date().toLocaleString('fr-FR')}`
 
 Merci pour votre message !
 
-Nous avons bien reçu votre demande concernant : ${sujetAffiche}
+Nous avons bien reçu votre demande concernant : ${sujetAffiche}${formationCourteAffichee ? ` (${formationCourteAffichee})` : ''}
 
 Notre équipe va étudier votre demande et vous répondra dans les plus brefs délais (généralement sous 24h ouvrées).
 
 En attendant, n'hésitez pas à nous appeler directement au 07 83 01 99 55 si votre demande est urgente.
 
 📝 Récapitulatif de votre message :
-Sujet : ${sujetAffiche}
+Sujet : ${sujetAffiche}${formationCourteAffichee ? `\nFormation courte : ${formationCourteAffichee}` : ''}
+Entreprise : ${entrepriseAffichee}
 Message : ${message}
 
 Nous avons hâte d'échanger avec vous sur votre projet !
@@ -127,7 +159,7 @@ L'équipe Atipik RH
         prenom,
         telephone,
         statut: '',
-        formation: mapSujetToFormation(sujet),
+        formation: mapSujetToFormation(sujet, formationCourteAffichee),
       })
 
       if (!contactSync.ok && !contactSync.missingConfig) {

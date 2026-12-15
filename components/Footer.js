@@ -133,6 +133,11 @@ export default function Footer() {
                   Blog
                 </Link>
               </li>
+              <li>
+                <Link href="/notre-histoire" className="hover:text-white transition-colors cursor-pointer">
+                  Qui sommes-nous
+                </Link>
+              </li>
             </ul>
           </div>
           

@@ -51,6 +51,7 @@ describe('fiche Premiers Secours en Santé Mentale', () => {
     const href = getFormationContactHref('premiers-secours-sante-mentale')
     const params = new URLSearchParams(href.split('?')[1])
     assert.equal(params.get('sujet'), CONTACT_SUJET_COURTE)
+    assert.equal(params.get('formation'), 'premiers-secours-sante-mentale')
     assert.match(params.get('message') || '', /Premiers Secours en Santé Mentale/)
     assert.doesNotMatch(href, /utm_/)
   })

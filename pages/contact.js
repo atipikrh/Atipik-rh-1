@@ -12,7 +12,16 @@ import RecaptchaV3Script from '../components/RecaptchaV3Script'
 import EntityCitationBlock from '../components/EntityCitationBlock'
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle, Calendar, Facebook, Instagram, Linkedin } from 'lucide-react'
 import { getRecaptchaToken } from '../lib/recaptcha'
-import { resolveContactSujet, withLeftoverMessage } from '../lib/seo/contactSujet'
+import {
+  resolveContactSujet,
+  withLeftoverMessage,
+  isEntrepriseRequired,
+  CONTACT_FORMATION_COURTE_INCONNUE,
+} from '../lib/seo/contactSujet'
+import {
+  FORMATION_PRO_LIST,
+  resolveFormationCourteSlug,
+} from '../lib/seo/professionnalisantesConfig'
 import { trackLead } from '../lib/analytics'
 import { SOCIAL_URLS } from '../lib/seo/site'
 
@@ -22,9 +31,11 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
   const [formData, setFormData] = useState({
     prenom: '',
     nom: '',
+    entreprise: '',
     email: '',
     telephone: '',
     sujet: '',
+    formationCourte: '',
     message: ''
   })
   const [honeypot, setHoneypot] = useState('')
@@ -38,10 +49,13 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
   useEffect(() => {
     // Pré-remplir le formulaire en fonction des paramètres d'URL
     if (router.isReady) {
-      const { sujet, formule, message } = router.query
+      const { sujet, formule, message, formation } = router.query
 
       const sujetStr = Array.isArray(sujet) ? sujet[0] : sujet
       const { sujet: resolvedSujet, leftover } = resolveContactSujet(sujetStr)
+
+      const formationStr = Array.isArray(formation) ? formation[0] : formation
+      const resolvedFormation = resolveFormationCourteSlug(formationStr)
 
       const formuleStr = Array.isArray(formule) ? formule[0] : formule
       const messageStr = Array.isArray(message) ? message[0] : message
@@ -54,6 +68,9 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
       setFormData((prev) => ({
         ...prev,
         ...(resolvedSujet ? { sujet: resolvedSujet } : {}),
+        ...(resolvedSujet === 'formation-courte' && resolvedFormation
+          ? { formationCourte: resolvedFormation }
+          : {}),
         ...(nextMessage ? { message: nextMessage } : {}),
       }))
     }
@@ -78,10 +95,13 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
 
   const handleInputChange = (e) => {
     const { name, value } = e.target
-    setFormData(prev => ({
-      ...prev,
-      [name]: value
-    }))
+    setFormData((prev) => {
+      const next = { ...prev, [name]: value }
+      if (name === 'sujet' && value !== 'formation-courte') {
+        next.formationCourte = ''
+      }
+      return next
+    })
   }
 
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -120,7 +140,7 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
       const data = await response.json()
 
       if (response.ok && data.success) {
-        trackLead({ formation: formData.sujet, source: 'contact' })
+        trackLead({ formation: formData.formationCourte || formData.sujet, source: 'contact' })
         setIsSubmitted(true)
       } else {
         throw new Error(data.message || 'Erreur lors de l\'envoi du message')
@@ -315,6 +335,24 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
                     </div>
                     
                     <div>
+                      <label htmlFor="entreprise" className="block text-sm font-medium text-[#013F63] mb-2">
+                        Entreprise{isEntrepriseRequired(formData.sujet) ? ' *' : ''}
+                      </label>
+                      <input
+                        type="text"
+                        id="entreprise"
+                        name="entreprise"
+                        value={formData.entreprise}
+                        onChange={handleInputChange}
+                        required={isEntrepriseRequired(formData.sujet)}
+                        maxLength={120}
+                        autoComplete="organization"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent-500 focus:border-transparent transition-colors text-[#013F63]"
+                        placeholder="Nom de votre structure"
+                      />
+                    </div>
+
+                    <div>
                       <label htmlFor="email" className="block text-sm font-medium text-[#013F63] mb-2">
                         Email *
                       </label>
@@ -368,6 +406,32 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
                         <option value="autre">Autre</option>
                       </select>
                     </div>
+
+                    {formData.sujet === 'formation-courte' && (
+                      <div>
+                        <label htmlFor="formationCourte" className="block text-sm font-medium text-[#013F63] mb-2">
+                          Formation courte souhaitée *
+                        </label>
+                        <select
+                          id="formationCourte"
+                          name="formationCourte"
+                          value={formData.formationCourte}
+                          onChange={handleInputChange}
+                          required
+                          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-accent-500 focus:border-transparent transition-colors text-[#013F63]"
+                        >
+                          <option value="">Sélectionnez une formation</option>
+                          {FORMATION_PRO_LIST.map((formation) => (
+                            <option key={formation.slug} value={formation.slug}>
+                              {formation.titreMenu}
+                            </option>
+                          ))}
+                          <option value={CONTACT_FORMATION_COURTE_INCONNUE}>
+                            Je ne sais pas encore / plusieurs modules
+                          </option>
+                        </select>
+                      </div>
+                    )}
                     
                     <div>
                       <label htmlFor="message" className="block text-sm font-medium text-[#013F63] mb-2">

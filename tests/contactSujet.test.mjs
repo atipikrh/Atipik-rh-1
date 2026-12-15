@@ -4,7 +4,11 @@ import {
   resolveContactSujet,
   rewriteLegacyContactSujet,
   withLeftoverMessage,
+  isEntrepriseRequired,
+  sanitizeEntreprise,
+  CONTACT_FORMATION_COURTE_INCONNUE,
 } from '../lib/seo/contactSujet.js'
+import { resolveFormationCourteSlug } from '../lib/seo/professionnalisantesConfig.js'
 
 const GSC_SUJETS = [
   ['Demande formation — CIP', 'formation-cip'],
@@ -88,5 +92,25 @@ describe('withLeftoverMessage', () => {
       withLeftoverMessage('Bonjour', 'Demande formation — CIP'),
       'Demande formation — CIP\n\nBonjour'
     )
+  })
+})
+
+describe('entreprise et formation courte', () => {
+  it('exige l’entreprise pour les sujets pro', () => {
+    assert.equal(isEntrepriseRequired('formation-courte'), true)
+    assert.equal(isEntrepriseRequired('location-salle'), true)
+    assert.equal(isEntrepriseRequired('formation-cip'), false)
+    assert.equal(isEntrepriseRequired('bilan-competences'), false)
+  })
+
+  it('nettoie le nom d’entreprise', () => {
+    assert.equal(sanitizeEntreprise('  <b>Atipik RH</b>  '), 'Atipik RH')
+    assert.equal(sanitizeEntreprise('a'.repeat(200)).length, 120)
+  })
+
+  it('valide le slug de formation courte', () => {
+    assert.equal(resolveFormationCourteSlug('essentiels-du-numerique'), 'essentiels-du-numerique')
+    assert.equal(resolveFormationCourteSlug(CONTACT_FORMATION_COURTE_INCONNUE), CONTACT_FORMATION_COURTE_INCONNUE)
+    assert.equal(resolveFormationCourteSlug('inconnu'), '')
   })
 })
