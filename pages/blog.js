@@ -13,6 +13,7 @@ import { getFormationContactHref } from '../lib/seo/professionnalisantesConfig';
 import { articlesCaOctobreListing } from '../lib/seo/campagnesCaOctobre2026';
 import { articlesCipCourtesNovListing } from '../lib/seo/articlesCipCourtesNov2026';
 import { articlePssmJan2027Listing } from '../lib/blog/articlePssmJan2027';
+import { articleDynamiserAteliersJan2027Listing } from '../lib/blog/articleDynamiserAteliersJan2027';
 
 export default function Blog() {
   const [selectedCategory, setSelectedCategory] = useState("Tous");
@@ -24,6 +25,7 @@ export default function Blog() {
     ...instagramArticlesListing,
     ...articlesCipCourtesNovListing,
     articlePssmJan2027Listing,
+    articleDynamiserAteliersJan2027Listing,
     ...articlesCaOctobreListing,
     {
       id: 50,

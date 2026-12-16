@@ -97,6 +97,12 @@ describe('isScheduledBlogSlugLive', () => {
     assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-14T05:00:00Z')), true)
   })
 
+  it('publie l’article Dynamiser ses ateliers le 19 janvier 2027 à 6 h Paris', () => {
+    const slug = 'formation-dynamiser-ses-ateliers-lormont'
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-19T04:59:00Z')), false)
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-19T05:00:00Z')), true)
+  })
+
   it('garde masqués les articles du parcours jusqu’à leur jour J', () => {
     const beforeParisMidnight = new Date('2026-09-14T21:59:00Z')
     assert.equal(isScheduledBlogSlugLive('recrutement-sans-discrimination-points-controle', beforeParisMidnight), false)

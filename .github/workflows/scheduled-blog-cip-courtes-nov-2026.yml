@@ -19,6 +19,7 @@ on:
     - cron: '0 5 7 1 *'
     - cron: '0 5 12 1 *'
     - cron: '0 5 14 1 *'
+    - cron: '0 5 19 1 *'
   workflow_dispatch:
 
 permissions:

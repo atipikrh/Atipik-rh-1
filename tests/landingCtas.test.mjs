@@ -72,6 +72,7 @@ describe('CTA landings formations courtes', () => {
       'renforcer-pratique-recrutement-inclusif',
       'renforcer-pratique-recrutement-diversite',
       'premiers-secours-sante-mentale',
+      'dynamiser-ses-ateliers',
     ]
     for (const slug of slugs) {
       const href = getFormationContactHref(slug)

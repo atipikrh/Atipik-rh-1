@@ -91,7 +91,7 @@ export default function FormationQuickAnswers({
 function buildItems({ briefId, variant, slug }) {
   if (variant === 'hub') {
     return [
-      { question: 'Quelle formation ?', answer: '8 formations courtes professionnalisantes (11 h à 21 h).' },
+      { question: 'Quelle formation ?', answer: '9 formations courtes professionnalisantes (11 h à 21 h).' },
       { question: 'Pour quel public ?', answer: "Acteurs de l'accompagnement, de l'insertion et du recrutement." },
       { question: 'Quels prérequis ?', answer: 'Aucun diplôme requis — formation continue professionnelle.' },
       { question: 'Quelle durée ?', answer: '11 h, 14 h ou 21 h selon la fiche.' },
@@ -119,7 +119,7 @@ function buildItems({ briefId, variant, slug }) {
       { question: 'Quelle formation ?', answer: c.titreAffichage },
       { question: 'Pour quel public ?', answer: "Professionnels de l'accompagnement, de l'insertion et du recrutement." },
       { question: 'Quels prérequis ?', answer: 'Aucun diplôme requis — formation continue professionnelle.' },
-      { question: 'Quelle durée ?', answer: libelleDuree(c.timeRequired) },
+      { question: 'Quelle durée ?', answer: c.dureeLabel || libelleDuree(c.timeRequired) },
       { question: 'Où ?', answer: 'Atipik RH — 8 rue du Courant, 33310 Lormont.' },
       { question: 'Quel programme ?', answer: 'Voir le programme détaillé.', href: '#programme' },
       { question: 'Quelle certification ?', answer: 'Attestation de formation (hors titre RNCP).' },

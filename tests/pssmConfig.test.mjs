@@ -5,6 +5,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
   FORMATION_PRO_LIST,
+  PDF_ATELIERS_PROGRAMME,
   PDF_PSSM_PROGRAMME,
   PROFESSIONNALISANTES_SLUGS,
   getFormationContactHref,
@@ -12,6 +13,7 @@ import {
 } from '../lib/seo/professionnalisantesConfig.js'
 import { CONTACT_SUJET_COURTE } from '../lib/seo/professionnalisantesConfig.js'
 import { articlePssmJan2027 } from '../lib/blog/articlePssmJan2027.js'
+import { articleDynamiserAteliersJan2027 } from '../lib/blog/articleDynamiserAteliersJan2027.js'
 import { BLOG_PUBLISH_ISO_BY_SLUG, isScheduledBlogSlugLive } from '../lib/blog/publicationSchedule.js'
 import { FINANCEMENT_DISCLAIMER } from '../lib/tarifs/tarifsCopy.js'
 
@@ -19,9 +21,10 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
 describe('fiche Premiers Secours en Santé Mentale', () => {
   it('place le slug après l’IA, à 250 €, avec les sessions listées', () => {
-    assert.equal(PROFESSIONNALISANTES_SLUGS.at(-1), 'premiers-secours-sante-mentale')
-    assert.equal(PROFESSIONNALISANTES_SLUGS.at(-2), 'intelligence-artificielle-accompagnement')
-    assert.equal(FORMATION_PRO_LIST.length, 8)
+    assert.equal(PROFESSIONNALISANTES_SLUGS.at(-1), 'dynamiser-ses-ateliers')
+    assert.equal(PROFESSIONNALISANTES_SLUGS.at(-2), 'premiers-secours-sante-mentale')
+    assert.equal(PROFESSIONNALISANTES_SLUGS.at(-3), 'intelligence-artificielle-accompagnement')
+    assert.equal(FORMATION_PRO_LIST.length, 9)
     const c = getProfessionnelleConfigBySlug('premiers-secours-sante-mentale')
     assert.equal(c.price, '250')
     assert.equal(c.timeRequired, 'PT14H')
@@ -67,5 +70,44 @@ describe('fiche Premiers Secours en Santé Mentale', () => {
     assert.ok(articlePssmJan2027.content.includes('/formations/professionnalisantes/premiers-secours-sante-mentale'))
     assert.match(articlePssmJan2027.content, /250/)
     assert.equal(articlePssmJan2027.conversion.ctaLabel.includes('devis'), true)
+  })
+})
+
+describe('fiche Dynamiser ses ateliers', () => {
+  it('affiche 910 € TTC et une date à venir, sans session inventée', () => {
+    const c = getProfessionnelleConfigBySlug('dynamiser-ses-ateliers')
+    assert.equal(c.price, '910')
+    assert.equal(c.timeRequired, 'PT14H')
+    assert.equal(c.dureeLabel, "14 heures + retour d'expérience")
+    assert.equal(c.groupeSection, 'ateliers')
+    assert.equal(c.courseCode, 'DYN-ATELIERS')
+    assert.equal(c.sessions, undefined)
+    assert.equal(c.datesFaq, 'Date à venir')
+    const pdfPath = join(root, 'public', PDF_ATELIERS_PROGRAMME.replace(/^\//, ''))
+    assert.equal(existsSync(pdfPath), true)
+  })
+
+  it('préremplit le CTA formation-courte', () => {
+    const href = getFormationContactHref('dynamiser-ses-ateliers')
+    const params = new URLSearchParams(href.split('?')[1])
+    assert.equal(params.get('sujet'), CONTACT_SUJET_COURTE)
+    assert.equal(params.get('formation'), 'dynamiser-ses-ateliers')
+    assert.match(params.get('message') || '', /Dynamiser ses ateliers/)
+  })
+
+  it('planifie l’article le 19 janvier 2027 à 6 h Paris', () => {
+    const slug = 'formation-dynamiser-ses-ateliers-lormont'
+    assert.equal(articleDynamiserAteliersJan2027.slug, slug)
+    assert.equal(articleDynamiserAteliersJan2027.id, 81)
+    assert.equal(BLOG_PUBLISH_ISO_BY_SLUG[slug].iso, '2027-01-19')
+    assert.equal(BLOG_PUBLISH_ISO_BY_SLUG[slug].time, '06:00')
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-19T04:59:00Z')), false)
+    assert.equal(isScheduledBlogSlugLive(slug, new Date('2027-01-19T05:00:00Z')), true)
+    assert.ok(articleDynamiserAteliersJan2027.content.includes(FINANCEMENT_DISCLAIMER))
+    assert.ok(articleDynamiserAteliersJan2027.content.includes('/formations/professionnalisantes/dynamiser-ses-ateliers'))
+    assert.match(articleDynamiserAteliersJan2027.content, /910/)
+    assert.match(articleDynamiserAteliersJan2027.content, /Date à venir/)
+    assert.doesNotMatch(articleDynamiserAteliersJan2027.content, /sur demande|Aucune session|pas de calendrier/)
+    assert.equal(articleDynamiserAteliersJan2027.conversion.ctaLabel.includes('devis'), true)
   })
 })

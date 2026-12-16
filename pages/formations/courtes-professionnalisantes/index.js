@@ -61,7 +61,7 @@ export default function FormationsCourtesProfessionnalisantes() {
     titre: c.titreAffichage,
     sousTitre: c.sousTitreCarte,
     description: c.description,
-    dureeLabel: libelleDureeDepuisTimeRequired(c.timeRequired),
+    dureeLabel: c.dureeLabel || libelleDureeDepuisTimeRequired(c.timeRequired),
     tarifLabel: formatPrixStagiaire(c.price),
   }))
 
@@ -211,7 +211,7 @@ export default function FormationsCourtesProfessionnalisantes() {
               <div className="max-w-7xl mx-auto">
                 <div className="text-center mb-12">
                   <h2 className="text-3xl lg:text-4xl font-bold text-[#013F63] mb-4 leading-tight">
-                    Nos <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">8 formations</span>
+                    Nos <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">9 formations</span>
                   </h2>
                   <p className="text-lg text-gray-600 leading-relaxed max-w-3xl mx-auto">
                     Chaque formation peut être suivie indépendamment. Le détail du programme figure sur la fiche dédiée.
