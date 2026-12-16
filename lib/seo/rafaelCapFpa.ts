@@ -40,9 +40,9 @@ export const RAFAEL_CAP_FPA = {
   titreCourt: 'Formation FPA Lormont — Formateur professionnel d’adultes — Titre niveau 5',
 
   lePlus:
-    'Parcours au plus près du réel : 850 heures à Lormont, avec mises en situation, stage en organisme et accompagnement jusqu’au jury. Tarif public 8 950 € TTC.',
+    'Parcours au plus près du réel : 850 heures à Lormont, avec mises en situation, stage en organisme et accompagnement jusqu’au jury. Tarif public 8 950 €, exonéré de TVA.',
 
-  resume: `ATIPIK RH prépare le titre professionnel Formateur professionnel d’adultes (FPA) à Lormont (33310), rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Niveau 5, RNCP 37275. Durée : 850 heures (532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC.
+  resume: `ATIPIK RH prépare le titre professionnel Formateur professionnel d’adultes (FPA) à Lormont (33310), rive droite de Bordeaux Métropole (Gironde, Nouvelle-Aquitaine). Niveau 5, RNCP 37275. Durée : 850 heures (532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 €, exonéré de TVA.
 
 Quatre blocs capitalisables : concevoir et préparer une formation, animer et évaluer les acquis, accompagner les apprenants, inscrire sa pratique dans une démarche qualité et de responsabilité. Organisme certifié Qualiopi.
 
@@ -89,7 +89,7 @@ Poursuite chez ATIPIK RH : modules CCP, VAE du titre FPA, bilan de compétences.
   motsCles: RAFAEL_CAP_FPA_MOTS_CLES.join(', '),
 
   modalitesEnseignement:
-    'Présentiel — 8 rue du Courant, 33310 Lormont. 850 h : 532 h en centre, 315 h en entreprise, 3 h de certification. Tarif public 8 950 € TTC.',
+    'Présentiel — 8 rue du Courant, 33310 Lormont. 850 h : 532 h en centre, 315 h en entreprise, 3 h de certification. Tarif public 8 950 €, exonéré de TVA.',
 
   conditionsAdmissionIntro:
     'Expertise métier, projet validé par deux enquêtes ou une immersion, aisance informatique et rédactionnelle. Réunion d’information recommandée avant le dossier.',
@@ -114,7 +114,7 @@ Prochaine session : du 4 mai 2027 au 26 novembre 2027.`,
     heuresCertification: 3,
     rncp: '37275',
     niveau: 5,
-    tarifPublic: '8 950 € TTC',
+    tarifPublic: '8 950 €, exonéré de TVA',
     lieu: '8 rue du Courant, 33310 Lormont',
   },
 } as const

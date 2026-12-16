@@ -126,7 +126,7 @@ function buildItems({ briefId, variant, slug }) {
       { question: 'Quels débouchés ?', answer: 'Montée en compétences dans votre pratique professionnelle.' },
       {
         question: 'Quel tarif public ?',
-        answer: `${display.amount} € TTC ${display.suffix}`.trim(),
+        answer: `${display.amount} €, exonéré de TVA ${display.suffix}`.trim(),
         href: '#tarifs',
       },
       {

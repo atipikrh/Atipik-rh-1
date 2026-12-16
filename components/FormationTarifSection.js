@@ -103,8 +103,9 @@ export default function FormationTarifSection({
       <div className="mb-6">
         <div className={`text-4xl font-bold ${styles.publicAmount} mb-2`}>
           {display.amount}
-          <span className="text-2xl"> € TTC</span>
+          <span className="text-2xl"> €</span>
         </div>
+        <p className="text-sm font-semibold text-[#013F63]">Exonéré de TVA</p>
         {display.suffix ? (
           <p className="text-sm text-[#013F63]">{display.suffix}</p>
         ) : null}

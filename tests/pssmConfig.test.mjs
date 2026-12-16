@@ -74,7 +74,7 @@ describe('fiche Premiers Secours en Santé Mentale', () => {
 })
 
 describe('fiche Dynamiser ses ateliers', () => {
-  it('affiche 910 € TTC et une date à venir, sans session inventée', () => {
+  it('affiche 910 €, exonéré de TVA et une date à venir, sans session inventée', () => {
     const c = getProfessionnelleConfigBySlug('dynamiser-ses-ateliers')
     assert.equal(c.price, '910')
     assert.equal(c.timeRequired, 'PT14H')

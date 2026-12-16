@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import { ShoppingCart, FileText, User, Lock, Building2 } from 'lucide-react'
+import { MENTION_EXONERATION_TVA, MENTION_NET_DE_TAXE } from '../lib/tarifs/tarifsCopy'
 
 export default function CGV() {
   return (
@@ -103,7 +104,7 @@ export default function CGV() {
                 <div>
                   <h2 className="text-2xl font-bold text-[#013F63] mb-6">3. Tarifs</h2>
                   <ul className="list-disc pl-6 text-gray-700 space-y-2">
-                    <li>Les tarifs sont exprimés en euros TTC lorsqu&apos;ils sont affichés sur le site (<strong>Tarif public : [montant] € TTC</strong>).</li>
+                    <li>Les prestations de formation (formations, bilan de compétences, VAE) sont exonérées de TVA (<strong>Tarif public : [montant] €, {MENTION_EXONERATION_TVA}</strong>). Les locations de salles sont indiquées {MENTION_NET_DE_TAXE}.</li>
                     <li>Le <strong>tarif selon profil</strong> (salariés, demandeurs d&apos;emploi, travailleurs indépendants, employeurs) fait l&apos;objet d&apos;une étude personnalisée auprès du centre ATIPIK RH.</li>
                     <li>Le prix inclut l&apos;ensemble des prestations pédagogiques prévues (formation, suivi, documents éventuels).</li>
                     <li>Le coût de chaque formation est précisé sur le devis transmis au bénéficiaire ou à l&apos;organisme financeur.</li>

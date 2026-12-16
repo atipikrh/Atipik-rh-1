@@ -77,7 +77,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Formation CIP à Lormont — Conseiller en Insertion Professionnelle',
     metaTitle: 'Formation CIP Bordeaux | session mars 2027 | Atipik RH',
     metaDescription:
-      'Formation CIP Bordeaux, session mars 2027 à Lormont, du 22 mars au 22 octobre. Titre RNCP, 9 100 € TTC. Candidatures ouvertes.',
+      'Formation CIP Bordeaux, session mars 2027 à Lormont, du 22 mars au 22 octobre. Titre RNCP, 9 100 €, exonéré de TVA. Candidatures ouvertes.',
     recommendedSlug: '/formations/cip',
     primaryKeywords: [
       'formation CIP Bordeaux',
@@ -150,7 +150,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Formation FPA à Lormont — Formateur professionnel d’adultes, Nouvelle-Aquitaine',
     metaTitle: 'Formation FPA Nouvelle-Aquitaine | Atipik RH',
     metaDescription:
-      'Formation FPA Nouvelle-Aquitaine à Lormont : 850 h, titre RNCP 37275, 8 950 € TTC. Session du 4 mai au 26 novembre 2027.',
+      'Formation FPA Nouvelle-Aquitaine à Lormont : 850 h, titre RNCP 37275, 8 950 €, exonéré de TVA. Session du 4 mai au 26 novembre 2027.',
     recommendedSlug: '/formations/fpa',
     primaryKeywords: [
       'formation FPA Aquitaine',
@@ -218,7 +218,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Quel est le tarif du CCP1 FPA ?',
-        answer: 'Le tarif public est de 3 560 € TTC. Des tarifs selon profil (salariés, demandeurs d’emploi, etc.) sont possibles — contactez Atipik RH.',
+        answer: 'Le tarif public est de 3 560 €, exonéré de TVA. Des tarifs selon profil (salariés, demandeurs d’emploi, etc.) sont possibles — contactez Atipik RH.',
       },
       {
         question: 'Où se déroule la formation ?',
@@ -262,7 +262,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Quel est le tarif du CCP2 FPA ?',
-        answer: 'Le tarif public est de 2 545 € TTC. Des tarifs selon profil sont possibles — contactez Atipik RH.',
+        answer: 'Le tarif public est de 2 545 €, exonéré de TVA. Des tarifs selon profil sont possibles — contactez Atipik RH.',
       },
       {
         question: 'Où se déroule la formation ?',
@@ -306,7 +306,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Quel est le tarif du CCP3 FPA ?',
-        answer: 'Le tarif public est de 2 228 € TTC. Des tarifs selon profil sont possibles — contactez Atipik RH.',
+        answer: 'Le tarif public est de 2 228 €, exonéré de TVA. Des tarifs selon profil sont possibles — contactez Atipik RH.',
       },
       {
         question: 'Où se déroule la formation ?',
@@ -350,7 +350,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Quel est le tarif du CCP4 FPA ?',
-        answer: 'Le tarif public est de 1 931 € TTC. Des tarifs selon profil sont possibles — contactez Atipik RH.',
+        answer: 'Le tarif public est de 1 931 €, exonéré de TVA. Des tarifs selon profil sont possibles — contactez Atipik RH.',
       },
       {
         question: 'Où se déroule la formation ?',
@@ -930,7 +930,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Les frais de certification sont-ils inclus ?',
-        answer: `Oui. ${MENTION_FRAIS_CERTIFICATION_INCLUS} Tarifs annoncés : 2 850 € TTC (titre FPA) et 2 950 € TTC (titre CIP).`,
+        answer: `Oui. ${MENTION_FRAIS_CERTIFICATION_INCLUS} Tarifs annoncés : 2 850 €, exonéré de TVA (titre FPA) et 2 950 €, exonéré de TVA (titre CIP).`,
       },
     ],
     internalLinks: [
@@ -989,7 +989,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Financer la formation CIP à Bordeaux et Lormont',
     metaTitle: 'Financement formation CIP Bordeaux | Atipik RH',
     metaDescription:
-      'Formation CIP à Lormont : 9 100 € TTC. CPF, France Travail, OPCO ou Transitions Pro. Session du 22 mars au 22 octobre 2027.',
+      'Formation CIP à Lormont : 9 100 €, exonéré de TVA. CPF, France Travail, OPCO ou Transitions Pro. Session du 22 mars au 22 octobre 2027.',
     recommendedSlug: '/formations/cip/financement',
     primaryKeywords: ['financement formation CIP Bordeaux', 'formation CIP CPF'],
     longTailKeywords: ['prix formation CIP Lormont', 'financement France Travail formation CIP', 'OPCO formation CIP'],
@@ -998,7 +998,7 @@ const BRIEFS: ContentBrief[] = [
     faq: [
       {
         question: 'Quel est le tarif public de la formation CIP ?',
-        answer: '9 100 € TTC pour le parcours complet à Lormont, session du 22 mars au 22 octobre 2027.',
+        answer: '9 100 €, exonéré de TVA pour le parcours complet à Lormont, session du 22 mars au 22 octobre 2027.',
       },
       {
         question: 'La formation CIP est-elle finançable avec le CPF ?',
@@ -1064,7 +1064,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Financer la formation FPA à Bordeaux et Lormont',
     metaTitle: 'Financement formation FPA Bordeaux | Atipik RH',
     metaDescription:
-      'Formation FPA à Lormont : 8 950 € TTC, 850 h. CPF, employeur ou France Travail. Session du 4 mai au 26 novembre 2027.',
+      'Formation FPA à Lormont : 8 950 €, exonéré de TVA, 850 h. CPF, employeur ou France Travail. Session du 4 mai au 26 novembre 2027.',
     recommendedSlug: '/formations/fpa/financement',
     primaryKeywords: ['financement formation FPA Bordeaux', 'formation FPA CPF'],
     longTailKeywords: ['prix formation FPA Lormont', 'financement France Travail formation FPA'],
@@ -1074,7 +1074,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quel est le tarif public de la formation FPA ?',
         answer:
-          '8 950 € TTC pour le parcours de 850 h. Prochaine session du 4 mai au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
+          '8 950 €, exonéré de TVA pour le parcours de 850 h. Prochaine session du 4 mai au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
       },
       {
         question: 'Comment financer la formation FPA ?',
@@ -1132,7 +1132,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'VAE du titre CIP à Lormont',
     metaTitle: 'VAE titre CIP à Lormont | 2 950 € | Atipik RH',
     metaDescription:
-      'Accompagnement VAE du titre CIP à Lormont : 2 950 € TTC, frais de certification inclus, jusqu’à 30 h. Atipik RH.',
+      'Accompagnement VAE du titre CIP à Lormont : 2 950 €, exonéré de TVA, frais de certification inclus, jusqu’à 30 h. Atipik RH.',
     recommendedSlug: '/vae/titre-cip',
     primaryKeywords: ['VAE CIP', 'VAE conseiller insertion professionnelle Bordeaux'],
     longTailKeywords: ['VAE titre CIP Lormont', 'accompagnement VAE CIP'],
@@ -1145,11 +1145,11 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Combien coûte l’accompagnement ?',
-        answer: `2 950 € TTC, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
+        answer: `2 950 €, exonéré de TVA, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
       },
       {
         question: 'Et si je n’ai pas l’expérience du métier ?',
-        answer: 'La formation CIP complète (9 100 € TTC) est alors le parcours adapté, plutôt que la VAE.',
+        answer: 'La formation CIP complète (9 100 €, exonéré de TVA) est alors le parcours adapté, plutôt que la VAE.',
       },
     ],
     internalLinks: [
@@ -1169,7 +1169,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'VAE du titre FPA à Lormont',
     metaTitle: 'VAE titre FPA à Lormont | 2 850 € | Atipik RH',
     metaDescription:
-      'Accompagnement VAE du titre formateur d’adultes à Lormont : 2 850 € TTC, frais de certification inclus, jusqu’à 30 h.',
+      'Accompagnement VAE du titre formateur d’adultes à Lormont : 2 850 €, exonéré de TVA, frais de certification inclus, jusqu’à 30 h.',
     recommendedSlug: '/vae/titre-fpa',
     primaryKeywords: ['VAE FPA', 'VAE formateur adultes Bordeaux'],
     longTailKeywords: ['VAE titre FPA Lormont', 'accompagnement VAE formateur adultes'],
@@ -1182,11 +1182,11 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Combien coûte l’accompagnement ?',
-        answer: `2 850 € TTC, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
+        answer: `2 850 €, exonéré de TVA, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
       },
       {
         question: 'Et si je n’ai pas encore exercé comme formateur ?',
-        answer: 'La formation FPA complète (8 950 € TTC) prépare le titre sans passer par la VAE.',
+        answer: 'La formation FPA complète (8 950 €, exonéré de TVA) prépare le titre sans passer par la VAE.',
       },
     ],
     internalLinks: [
@@ -1206,7 +1206,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Financer une formation courte à Lormont',
     metaTitle: 'Financement formation courte Bordeaux | Atipik RH',
     metaDescription:
-      'Formations courtes à Lormont, de 250 € à 1 365 € TTC. OPCO ou plan de développement des compétences, en inter ou en intra.',
+      'Formations courtes à Lormont, de 250 € à 1 365 €, exonéré de TVA. OPCO ou plan de développement des compétences, en inter ou en intra.',
     recommendedSlug: '/formations/courtes-professionnalisantes/financement',
     primaryKeywords: ['financement formation courte Bordeaux', 'formation intra OPCO'],
     longTailKeywords: ['tarif formation courte Lormont', 'plan de développement des compétences formation'],
@@ -1215,7 +1215,7 @@ const BRIEFS: ContentBrief[] = [
     faq: [
       {
         question: 'Quelle est la fourchette de tarifs ?',
-        answer: 'De 250 € à 1 365 € TTC par stagiaire en inter-entreprises, selon le module (11 h à 21 h).',
+        answer: 'De 250 € à 1 365 €, exonéré de TVA par stagiaire en inter-entreprises, selon le module (11 h à 21 h).',
       },
       {
         question: 'Une session intra est-elle possible ?',

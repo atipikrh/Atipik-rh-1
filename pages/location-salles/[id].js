@@ -221,7 +221,8 @@ export default function SalleDetail({ id, salle }) {
                           <span className="font-bold text-[#013F63] text-xl">{salle.weekend}€</span>
                         </div>
                       </div>
-                      <p className="text-xs text-[#013F63] mt-3">
+                      <p className="text-sm font-semibold text-[#013F63] mt-3">Net de taxe</p>
+                      <p className="text-xs text-[#013F63] mt-1">
                         * Tous équipements inclus • Parking gratuit • Café/thé offerts
                       </p>
                     </div>

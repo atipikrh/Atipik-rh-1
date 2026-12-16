@@ -319,7 +319,7 @@ const BLOG_ARTICLES = [
       id: 42,
       slug: "formation-ia-accompagnement-professionnels-bordeaux-2026",
       title: "L'IA au service de l'Accompagnement : intégrer l'intelligence artificielle avec responsabilité — Sessions septembre 2026 à Bordeaux",
-      excerpt: "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 € TTC. Financement OPCO. Organisme Qualiopi.",
+      excerpt: "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
       image: "/images/blog/formation-ia-accompagnement-bordeaux-septembre-2026.png",
       imageAlt: "Formation IA au service de l'Accompagnement — Campagne septembre 2026 — ATIPIK RH Lormont Bordeaux",
       date: "20 juillet 2026",
@@ -330,7 +330,7 @@ const BLOG_ARTICLES = [
       seo: {
         metaTitle: "Formation IA pour professionnels de l'accompagnement à Bordeaux | ATIPIK RH",
         metaDescription:
-          "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 € TTC. Financement OPCO.",
+          "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 €, exonéré de TVA. Financement OPCO.",
         canonicalPath: "/blog/formation-ia-accompagnement-professionnels-bordeaux-2026",
         secondaryKeywords: formationIaAccompagnementBordeaux2026SecondaryKeywords,
       },
@@ -342,7 +342,7 @@ const BLOG_ARTICLES = [
       id: 41,
       slug: "formation-essentiels-numerique-professionnels-accompagnement-bordeaux-2026",
       title: "Les Essentiels du Numérique : structurer votre pratique d'accompagnement — Sessions septembre 2026 à Bordeaux",
-      excerpt: "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 € TTC. Financement OPCO. Organisme Qualiopi.",
+      excerpt: "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
       image: "/images/blog/formation-essentiels-numerique-bordeaux-septembre-2026.png",
       imageAlt: "Formation Les Essentiels du Numérique — Campagne septembre 2026 — ATIPIK RH Lormont Bordeaux",
       date: "16 juillet 2026",
@@ -353,7 +353,7 @@ const BLOG_ARTICLES = [
       seo: {
         metaTitle: "Formation numérique pour professionnels de l'accompagnement à Bordeaux | ATIPIK RH",
         metaDescription:
-          "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 € TTC. Financement OPCO. Organisme Qualiopi.",
+          "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
         canonicalPath: "/blog/formation-essentiels-numerique-professionnels-accompagnement-bordeaux-2026",
         secondaryKeywords: formationEssentielsNumeriqueBordeaux2026SecondaryKeywords,
       },
@@ -3161,8 +3161,8 @@ const BLOG_ARTICLES = [
 
         <h3>Les formations certifiantes</h3>
         <ul>
-          <li><strong>Formation FPA</strong> (Formateur Professionnel d'Adultes) : Titre professionnel de niveau 5 (Bac+2) - <strong>Tarif public : 8 950 € TTC</strong></li>
-          <li><strong>Formation CIP</strong> (Conseiller en Insertion Professionnelle) : Titre professionnel de niveau 5 (Bac+2) - <strong>Tarif public : 9 100 € TTC</strong></li>
+          <li><strong>Formation FPA</strong> (Formateur Professionnel d'Adultes) : Titre professionnel de niveau 5 (Bac+2) - <strong>Tarif public : 8 950 €, exonéré de TVA</strong></li>
+          <li><strong>Formation CIP</strong> (Conseiller en Insertion Professionnelle) : Titre professionnel de niveau 5 (Bac+2) - <strong>Tarif public : 9 100 €, exonéré de TVA</strong></li>
           <li><strong>Formations courtes professionnalisantes</strong> dans différents secteurs</li>
         </ul>
 

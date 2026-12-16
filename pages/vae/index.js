@@ -1007,8 +1007,9 @@ export default function VAE() {
                     <div className="mb-4">
                       <p className="text-sm font-semibold text-[#013F63] mb-1">Tarif public</p>
                       <div className={`text-4xl font-bold mb-2 ${formule.priceClass}`}>
-                        {formule.prix}<span className="text-2xl"> € TTC</span>
+                        {formule.prix}<span className="text-2xl"> €</span>
                       </div>
+                      <p className="text-sm font-semibold text-[#013F63]">Exonéré de TVA</p>
                       <p className="text-sm text-[#013F63] mt-2">({MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE})</p>
                     </div>
 

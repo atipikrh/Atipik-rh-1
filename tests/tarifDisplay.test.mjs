@@ -3,10 +3,10 @@ import assert from 'node:assert/strict'
 import { formatTarifPublic, formatTarifPublicDisplay } from '../lib/tarifs/tarifsCopy.js'
 
 describe('Tarif public formatting', () => {
-  it('affiche les décimales en français pour les montants TTC', () => {
-    assert.equal(formatTarifPublic('2950.20'), '2 950,20 € TTC')
-    assert.equal(formatTarifPublic('2449.56'), '2 449,56 € TTC')
-    assert.equal(formatTarifPublic('3701.16'), '3 701,16 € TTC')
+  it('affiche les décimales en français et l’exonération de TVA', () => {
+    assert.equal(formatTarifPublic('2950.20'), '2 950,20 €, exonéré de TVA')
+    assert.equal(formatTarifPublic('2449.56'), '2 449,56 €, exonéré de TVA')
+    assert.equal(formatTarifPublic('3701.16'), '3 701,16 €, exonéré de TVA')
   })
 
   it('préserve les décimales dans le libellé court', () => {

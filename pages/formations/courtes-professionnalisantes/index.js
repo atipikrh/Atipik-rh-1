@@ -258,7 +258,7 @@ export default function FormationsCourtesProfessionnalisantes() {
                               <span className="inline-flex items-center gap-2">
                                 <Euro className="w-4 h-4 text-[#013F63] flex-shrink-0" />
                                 <span>
-                                  <strong className="text-[#013F63]">{TARIF_INTER_LABEL} :</strong> {formation.tarifLabel} TTC / stagiaire
+                                  <strong className="text-[#013F63]">{TARIF_INTER_LABEL} :</strong> {formation.tarifLabel}, exonéré de TVA / stagiaire
                                 </span>
                               </span>
                             </div>
@@ -293,7 +293,7 @@ export default function FormationsCourtesProfessionnalisantes() {
                     <Euro className="w-12 h-12 text-[#013F63] mx-auto mb-4" />
                     <h3 className="font-bold text-gray-800 mb-2">Tarifs</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">
-                      {TARIF_INTER_LABEL} : de {minTarif} à {maxTarif} TTC / stagiaire selon la formation.
+                      {TARIF_INTER_LABEL} : de {minTarif} à {maxTarif}, exonéré de TVA / stagiaire selon la formation.
                       Détail sur chaque fiche programme.
                     </p>
                     <p className="text-sm text-gray-600 leading-relaxed mt-2">

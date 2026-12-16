@@ -119,7 +119,7 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'formation-cip': {
     includeLead: true,
     definition:
-      'Le titre professionnel Conseiller en Insertion Professionnelle (CIP, niveau 5, RNCP 37274) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise). Tarif public : 9 100 € TTC. Prochaine session du 22 mars 2027 au 22 octobre 2027 (candidatures dès le 3 octobre 2026).',
+      'Le titre professionnel Conseiller en Insertion Professionnelle (CIP, niveau 5, RNCP 37274) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise). Tarif public : 9 100 €, exonéré de TVA. Prochaine session du 22 mars 2027 au 22 octobre 2027 (candidatures dès le 3 octobre 2026).',
     facts: geoFacts('formation-cip'),
     sources: [
       OFFICIAL_SOURCES.rncpCip,
@@ -131,7 +131,7 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'formation-fpa': {
     includeLead: true,
     definition:
-      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 € TTC. Prochaine session du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
+      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 €, exonéré de TVA. Prochaine session du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
     facts: geoFacts('formation-fpa'),
     sources: [
       OFFICIAL_SOURCES.rncpFpa,
@@ -142,21 +142,21 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'bilan-competences-local': {
     includeLead: true,
     definition:
-      'Le bilan de compétences est un accompagnement personnalisé pour faire le point sur son parcours, ses compétences et son projet professionnel. Atipik RH, organisme certifié Qualiopi, le propose à Lormont (Bordeaux Métropole). Formule Essentiel : 1 600 € TTC (16 h) ; formule Horizon : 1 900 € TTC (20 h). Finançable via le CPF selon éligibilité.',
+      'Le bilan de compétences est un accompagnement personnalisé pour faire le point sur son parcours, ses compétences et son projet professionnel. Atipik RH, organisme certifié Qualiopi, le propose à Lormont (Bordeaux Métropole). Formule Essentiel : 1 600 €, exonéré de TVA (16 h) ; formule Horizon : 1 900 €, exonéré de TVA (20 h). Finançable via le CPF selon éligibilité.',
     facts: [
       ...napFacts(),
       { label: 'Accès', value: BILAN_ACCES_REGION },
-      { label: 'Tarifs', value: 'Essentiel 1 600 € TTC (16 h) · Horizon 1 900 € TTC (20 h)' },
+      { label: 'Tarifs', value: 'Essentiel 1 600 €, exonéré de TVA (16 h) · Horizon 1 900 €, exonéré de TVA (20 h)' },
     ],
     sources: [OFFICIAL_SOURCES.monCompteFormation, OFFICIAL_SOURCES.qualiopiPdf],
   },
   vae: {
     includeLead: true,
     definition:
-      'La VAE (Validation des Acquis de l’Expérience) permet d’obtenir une certification reconnue à partir de son expérience professionnelle. Atipik RH accompagne les démarches VAE à Lormont, près de Bordeaux. Formules d’accompagnement : 2 850 € TTC et 2 950 € TTC, frais de certification inclus. Financement CPF, congé VAE ou employeur selon le profil — vérification préalable obligatoire.',
+      'La VAE (Validation des Acquis de l’Expérience) permet d’obtenir une certification reconnue à partir de son expérience professionnelle. Atipik RH accompagne les démarches VAE à Lormont, près de Bordeaux. Formules d’accompagnement : 2 850 €, exonéré de TVA et 2 950 €, exonéré de TVA, frais de certification inclus. Financement CPF, congé VAE ou employeur selon le profil — vérification préalable obligatoire.',
     facts: [
       ...napFacts(),
-      { label: 'Tarifs', value: `2 850 € TTC et 2 950 € TTC selon la formule, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}` },
+      { label: 'Tarifs', value: `2 850 €, exonéré de TVA et 2 950 €, exonéré de TVA selon la formule, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}` },
     ],
     sources: [
       OFFICIAL_SOURCES.franceVae,

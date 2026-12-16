@@ -74,7 +74,7 @@ export default function Blog() {
         {
           question: "Quelle formation ATIPIK RH pour outiller ces pratiques ?",
           answer:
-            "La formation « Renforcer ses pratiques de recrutement, de la diversité à la performance RH » dure 11 heures en mixed learning, à Lormont. Tarif public : 715 € TTC par stagiaire. Tarif selon profil : se rapprocher d'ATIPIK RH pour une étude personnalisée.",
+            "La formation « Renforcer ses pratiques de recrutement, de la diversité à la performance RH » dure 11 heures en mixed learning, à Lormont. Tarif public : 715 €, exonéré de TVA par stagiaire. Tarif selon profil : se rapprocher d'ATIPIK RH pour une étude personnalisée.",
         },
       ],
       internalLinks: [
@@ -250,7 +250,7 @@ export default function Blog() {
         {
           question: "Combien dure la formation ATIPIK RH « Renforcer ses pratiques de recrutement » et comment la financer ?",
           answer:
-            "La formation dure 11 heures en mixed learning, pour des groupes de 4 à 12 participants, à Lormont. Tarif public : 715 € TTC par stagiaire. Une prise en charge OPCO ou FAF peut être étudiée selon votre situation. Tarif selon profil : se rapprocher d'ATIPIK RH pour une étude personnalisée.",
+            "La formation dure 11 heures en mixed learning, pour des groupes de 4 à 12 participants, à Lormont. Tarif public : 715 €, exonéré de TVA par stagiaire. Une prise en charge OPCO ou FAF peut être étudiée selon votre situation. Tarif selon profil : se rapprocher d'ATIPIK RH pour une étude personnalisée.",
         },
       ],
       internalLinks: [
@@ -359,7 +359,7 @@ export default function Blog() {
         {
           question: "Combien dure la formation ATIPIK RH « Prévenir les discriminations dans le recrutement » ?",
           answer:
-            "La formation dure 11 heures, en mixed learning, pour des groupes de 4 à 12 participants, à Lormont. Tarif public : 990 € TTC par stagiaire. Une étude personnalisée est possible selon le profil (salariés, demandeurs d'emploi, indépendants, employeurs).",
+            "La formation dure 11 heures, en mixed learning, pour des groupes de 4 à 12 participants, à Lormont. Tarif public : 990 €, exonéré de TVA par stagiaire. Une étude personnalisée est possible selon le profil (salariés, demandeurs d'emploi, indépendants, employeurs).",
         },
       ],
       internalLinks: [
@@ -411,7 +411,7 @@ export default function Blog() {
         {
           question: "Quel est le tarif de la formation IA pour les CIP ?",
           answer:
-            "Le tarif inter-entreprises est de 1 090 € TTC par participant. Le tarif intra-entreprise est disponible sur devis.",
+            "Le tarif inter-entreprises est de 1 090 €, exonéré de TVA par participant. Le tarif intra-entreprise est disponible sur devis.",
         },
       ],
       internalLinks: [
@@ -464,7 +464,7 @@ export default function Blog() {
         },
         {
           question: "Quel est le tarif de la formation IA d'ATIPIK RH ?",
-          answer: "Le tarif inter-entreprises est de 1 090 € TTC par stagiaire pour 14 heures en présentiel à Lormont.",
+          answer: "Le tarif inter-entreprises est de 1 090 €, exonéré de TVA par stagiaire pour 14 heures en présentiel à Lormont.",
         },
       ],
       internalLinks: [
@@ -486,7 +486,7 @@ export default function Blog() {
       id: 42,
       slug: "formation-ia-accompagnement-professionnels-bordeaux-2026",
       title: "L'IA au service de l'Accompagnement : intégrer l'intelligence artificielle avec responsabilité — Sessions septembre 2026 à Bordeaux",
-      excerpt: "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 € TTC. Financement OPCO. Organisme Qualiopi.",
+      excerpt: "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
       image: "/images/blog/formation-ia-accompagnement-bordeaux-septembre-2026.png",
       imageAlt: "Formation IA au service de l'Accompagnement — Campagne septembre 2026 — ATIPIK RH Lormont Bordeaux",
       date: "20 juillet 2026",
@@ -497,7 +497,7 @@ export default function Blog() {
       seo: {
         metaTitle: "Formation IA pour professionnels de l'accompagnement à Bordeaux | ATIPIK RH",
         metaDescription:
-          "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 € TTC. Financement OPCO.",
+          "Intégrez l'IA dans votre pratique d'accompagnement en 2 jours (14h) à Lormont. Sessions 21-22 et 28-29 sept. 2026. 1 090 €, exonéré de TVA. Financement OPCO.",
         canonicalPath: "/blog/formation-ia-accompagnement-professionnels-bordeaux-2026",
         secondaryKeywords: [
           "formation IA insertion professionnelle",
@@ -510,7 +510,7 @@ export default function Blog() {
       faqItems: [
         {
           question: "Quel est le tarif de la formation IA au service de l'Accompagnement ?",
-          answer: "Le tarif inter-entreprises est de 1 090 € TTC par stagiaire. Le tarif intra-entreprise est disponible sur devis.",
+          answer: "Le tarif inter-entreprises est de 1 090 €, exonéré de TVA par stagiaire. Le tarif intra-entreprise est disponible sur devis.",
         },
         {
           question: "Quelles sont les dates des sessions IA de septembre 2026 ?",
@@ -533,7 +533,7 @@ export default function Blog() {
       id: 41,
       slug: "formation-essentiels-numerique-professionnels-accompagnement-bordeaux-2026",
       title: "Les Essentiels du Numérique : structurer votre pratique d'accompagnement — Sessions septembre 2026 à Bordeaux",
-      excerpt: "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 € TTC. Financement OPCO. Organisme Qualiopi.",
+      excerpt: "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
       image: "/images/blog/formation-essentiels-numerique-bordeaux-septembre-2026.png",
       imageAlt: "Formation Les Essentiels du Numérique — Campagne septembre 2026 — ATIPIK RH Lormont Bordeaux",
       date: "16 juillet 2026",
@@ -544,7 +544,7 @@ export default function Blog() {
       seo: {
         metaTitle: "Formation numérique pour professionnels de l'accompagnement à Bordeaux | ATIPIK RH",
         metaDescription:
-          "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 € TTC. Financement OPCO. Organisme Qualiopi.",
+          "Structurez votre environnement numérique en 2 jours (14h) à Lormont. Sessions 7-8 et 14-15 sept. 2026. 970 €, exonéré de TVA. Financement OPCO. Organisme Qualiopi.",
         canonicalPath: "/blog/formation-essentiels-numerique-professionnels-accompagnement-bordeaux-2026",
         secondaryKeywords: [
           "formation numérique professionnels accompagnement Bordeaux",
@@ -560,7 +560,7 @@ export default function Blog() {
         },
         {
           question: "Quel est le tarif de la formation Les Essentiels du Numérique ?",
-          answer: "Le tarif inter-entreprises est de 970 € TTC par stagiaire. Le tarif intra-entreprise est disponible sur devis.",
+          answer: "Le tarif inter-entreprises est de 970 €, exonéré de TVA par stagiaire. Le tarif intra-entreprise est disponible sur devis.",
         },
         {
           question: "Quelles sont les dates des sessions de septembre 2026 ?",
@@ -614,7 +614,7 @@ export default function Blog() {
         {
           question: "Quel est le tarif de la formation CIP chez Atipik RH ?",
           answer:
-            "Le tarif public affiché est de 9 100 € TTC. Le tarif selon le profil et le financement doit être étudié avec ATIPIK RH.",
+            "Le tarif public affiché est de 9 100 €, exonéré de TVA. Le tarif selon le profil et le financement doit être étudié avec ATIPIK RH.",
         },
       ],
       internalLinks: [

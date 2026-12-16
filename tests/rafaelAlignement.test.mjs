@@ -17,7 +17,7 @@ describe('alignement Rafael', () => {
   })
 
   it('garde le tarif public FPA et refuse 6 500 €', () => {
-    assert.equal(FPA_A_PUBLIER.tarif, '8 950 € TTC')
+    assert.equal(FPA_A_PUBLIER.tarif, '8 950 €, exonéré de TVA')
     assert.equal(FPA_A_PUBLIER.session.includes('4 mai 2027'), true)
     assert.equal(FPA_A_PUBLIER.duree, '850 heures')
     assert.equal(JSON.stringify(RAFAEL_ACTIONS).includes('6 500'), false)
@@ -40,7 +40,7 @@ describe('alignement Rafael', () => {
     assert.equal(RAFAEL_ACTIONS.every((action) => action.lienSite === false), true)
     const partenariat = actionsAGarder().find((action) => action.reference === '202508335385')
     assert.equal(partenariat.titre.startsWith('Renforcer le partenariat'), true)
-    assert.equal(partenariat.tarif, '1 365 € TTC')
+    assert.equal(partenariat.tarif, '1 365 €, exonéré de TVA')
   })
 
   it('reprend les dates déjà publiées sur le site', () => {

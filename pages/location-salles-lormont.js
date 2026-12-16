@@ -237,9 +237,12 @@ export default function LocationEspacesBordeaux() {
                           </p>
                           
                           {/* Tarifs en aperçu */}
-                          <div className="flex justify-between items-center mb-4 p-3 bg-gray-50 rounded-lg">
-                            <span className="text-sm text-gray-700">À partir de</span>
-                            <span className="font-bold text-[#013F63] text-lg">{salle.demiJournee}€</span>
+                          <div className="mb-4 p-3 bg-gray-50 rounded-lg">
+                            <div className="flex justify-between items-center">
+                              <span className="text-sm text-gray-700">À partir de</span>
+                              <span className="font-bold text-[#013F63] text-lg">{salle.demiJournee}€</span>
+                            </div>
+                            <p className="text-xs font-semibold text-[#013F63] text-right mt-1">Net de taxe</p>
                           </div>
 
                           {/* Équipements clés */}

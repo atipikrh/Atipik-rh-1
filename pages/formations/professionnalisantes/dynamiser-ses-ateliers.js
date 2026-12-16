@@ -33,7 +33,11 @@ const SEO_SLUG = 'dynamiser-ses-ateliers'
 const seoFormation = getProfessionnelleConfigBySlug(SEO_SLUG)
 
 export default function DynamiserSesAteliers() {
-  const [openSections, setOpenSections] = useState({})
+  const [openSections, setOpenSections] = useState({
+    prerequis: true,
+    public: true,
+    methodes: true,
+  })
   const [cardsVisible, setCardsVisible] = useState(false)
   const programmeRef = useRef(null)
 
@@ -78,8 +82,7 @@ export default function DynamiserSesAteliers() {
       'Repartir avec un atelier transformé, prêt à être animé.',
     ],
     prerequis: [
-      'Venir avec un atelier que vous animez actuellement.',
-      'Venir avec un ordinateur.',
+      'Venir avec un atelier et un ordinateur.',
       'Aucun diplôme supplémentaire n’est exigé.',
     ],
     duree: '14 heures + retour d’expérience',
