@@ -33,19 +33,12 @@ const SEO_SLUG = 'dynamiser-ses-ateliers'
 const seoFormation = getProfessionnelleConfigBySlug(SEO_SLUG)
 
 export default function DynamiserSesAteliers() {
-  const [openSections, setOpenSections] = useState({
-    prerequis: true,
-    public: true,
-    methodes: true,
-  })
+  const [deroulementOuvert, setDeroulementOuvert] = useState(false)
   const [cardsVisible, setCardsVisible] = useState(false)
   const programmeRef = useRef(null)
 
-  const toggleSection = (sectionId) => {
-    setOpenSections((prev) => ({
-      ...prev,
-      [sectionId]: !prev[sectionId],
-    }))
+  const toggleDeroulement = () => {
+    setDeroulementOuvert((ouvert) => !ouvert)
   }
 
   useEffect(() => {
@@ -82,7 +75,7 @@ export default function DynamiserSesAteliers() {
       'Repartir avec un atelier transformé, prêt à être animé.',
     ],
     prerequis: [
-      'Venir avec un atelier et un ordinateur.',
+      'Venir avec un ordinateur.',
       'Aucun diplôme supplémentaire n’est exigé.',
     ],
     duree: '14 heures + retour d’expérience',
@@ -228,7 +221,7 @@ export default function DynamiserSesAteliers() {
                   <div className="bg-white rounded-xl p-6 shadow-lg border border-muted-blue-200">
                     <p className="font-bold text-accent-500 mb-3 text-center">Le+ de ce programme</p>
                     <p className="text-[#013F63]">
-                      Vous travaillez à partir d’un atelier que vous animez déjà. Attestation nominative en fin de formation. Financement : OPCO, plan de développement des compétences, autofinancement. Tarif inter : {formatTarifPublic(seoFormation.price)} par stagiaire. Intra sur étude.
+                      Vous travaillez à partir d’un atelier que vous animez déjà. Attestation nominative en fin de formation. Financement : OPCO, FAF, plan de développement des compétences, autofinancement. Tarif inter : {formatTarifPublic(seoFormation.price)} par stagiaire. Intra sur étude.
                     </p>
                     <p className="mt-3">
                       <a
@@ -255,46 +248,41 @@ export default function DynamiserSesAteliers() {
                   </div>
 
                   <div className="w-full lg:w-96 flex-shrink-0 space-y-4">
-                    <Accordeon
-                      id="prerequis"
-                      titre="PRÉREQUIS"
-                      ouvert={openSections.prerequis}
-                      onToggle={toggleSection}
-                    >
+                    <Rubrique titre="PRÉREQUIS">
                       <ul className="space-y-2">
                         {formation.prerequis.map((item) => (
                           <Puce key={item}>{item}</Puce>
                         ))}
                       </ul>
-                    </Accordeon>
-                    <Accordeon id="public" titre="PUBLIC VISÉ" ouvert={openSections.public} onToggle={toggleSection}>
+                    </Rubrique>
+                    <Rubrique titre="PUBLIC VISÉ">
                       <p className="text-[#013F63] text-sm">{formation.public}</p>
-                    </Accordeon>
-                    <Accordeon id="modalites" titre="MODALITÉS D'ADMISSION" ouvert={openSections.modalites} onToggle={toggleSection}>
+                    </Rubrique>
+                    <Rubrique titre="MODALITÉS D'ADMISSION">
                       <p className="text-[#013F63] text-sm">{formation.modalitesAdmission}</p>
-                    </Accordeon>
-                    <Accordeon id="methodes" titre="MÉTHODES PÉDAGOGIQUES" ouvert={openSections.methodes} onToggle={toggleSection}>
-                      <div className="space-y-2">
+                    </Rubrique>
+                    <Rubrique titre="MÉTHODES PÉDAGOGIQUES">
+                      <ul className="space-y-2">
                         {formation.methodesPedagogiques.map((item) => (
                           <Puce key={item}>{item}</Puce>
                         ))}
-                      </div>
-                    </Accordeon>
-                    <Accordeon id="objectif" titre="OBJECTIFS PÉDAGOGIQUES" ouvert={openSections.objectif} onToggle={toggleSection}>
-                      <div className="space-y-2">
+                      </ul>
+                    </Rubrique>
+                    <Rubrique titre="OBJECTIFS PÉDAGOGIQUES">
+                      <ul className="space-y-2">
                         {formation.objectifs.map((item) => (
                           <Puce key={item}>{item}</Puce>
                         ))}
-                      </div>
-                    </Accordeon>
-                    <Accordeon id="deroulement" titre="DÉROULEMENT DE LA FORMATION" ouvert={openSections.deroulement} onToggle={toggleSection}>
+                      </ul>
+                    </Rubrique>
+                    <Accordeon id="deroulement" titre="DÉROULEMENT DE LA FORMATION" ouvert={deroulementOuvert} onToggle={toggleDeroulement}>
                       <div className="space-y-3 text-[#013F63] text-sm">
                         <p><strong>Format 1.</strong> 2 jours consécutifs en présentiel (14 h), puis 1 demi-journée de retour d’expérience en visio. 4 à 6 semaines de mise en application dans vos ateliers.</p>
                         <p><strong>Format 2.</strong> 4 demi-journées de 3 h 30 en présentiel, avec un retour d’expérience entre chaque session.</p>
                         <p>Disponible en inter ou en intra.</p>
                       </div>
                     </Accordeon>
-                    <Accordeon id="resultats" titre="RÉSULTATS ATTENDUS" ouvert={openSections.resultats} onToggle={toggleSection}>
+                    <Rubrique titre="RÉSULTATS ATTENDUS">
                       <div className="text-[#013F63] text-sm space-y-3">
                         <p>{formation.resultatsAttendus.introduction}</p>
                         <ul className="space-y-2">
@@ -303,14 +291,14 @@ export default function DynamiserSesAteliers() {
                           ))}
                         </ul>
                       </div>
-                    </Accordeon>
-                    <Accordeon id="evaluation" titre="MODALITÉS D'ÉVALUATION" ouvert={openSections.evaluation} onToggle={toggleSection}>
-                      <div className="space-y-2">
+                    </Rubrique>
+                    <Rubrique titre="MODALITÉS D'ÉVALUATION">
+                      <ul className="space-y-2">
                         <Puce>Positionnement en début de formation</Puce>
                         <Puce>Évaluation des acquis en fin de formation</Puce>
                         <Puce>Satisfaction en fin de formation et à 6 mois</Puce>
-                      </div>
-                    </Accordeon>
+                      </ul>
+                    </Rubrique>
                   </div>
                 </div>
               </div>
@@ -489,6 +477,17 @@ function InfoLigne({ icon: Icon, titre, texte }) {
   )
 }
 
+function Rubrique({ titre, children }) {
+  return (
+    <div className="bg-white rounded-xl shadow-lg overflow-hidden">
+      <div className="w-full p-4 bg-neutral-100">
+        <h3 className="text-base font-bold text-[#013F63]">{titre}</h3>
+      </div>
+      <div className="p-4 border-t border-muted-blue-200">{children}</div>
+    </div>
+  )
+}
+
 function Accordeon({ id, titre, ouvert, onToggle, children }) {
   return (
     <div className="bg-white rounded-xl shadow-lg overflow-hidden">
@@ -507,10 +506,10 @@ function Accordeon({ id, titre, ouvert, onToggle, children }) {
 
 function Puce({ children }) {
   return (
-    <div className="flex items-start gap-3 text-[#013F63] text-sm">
+    <li className="flex items-start gap-3 text-[#013F63] text-sm">
       <CheckCircle className="w-4 h-4 text-accent-500 mt-0.5 flex-shrink-0" />
       <span>{children}</span>
-    </div>
+    </li>
   )
 }
 
