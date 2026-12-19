@@ -15,13 +15,7 @@ import { articlesCipCourtesNovListing } from '../lib/seo/articlesCipCourtesNov20
 import { articlePssmJan2027Listing } from '../lib/blog/articlePssmJan2027';
 import { articleDynamiserAteliersJan2027Listing } from '../lib/blog/articleDynamiserAteliersJan2027';
 
-export default function Blog() {
-  const [selectedCategory, setSelectedCategory] = useState("Tous");
-  const [currentPage, setCurrentPage] = useState(1);
-  const articlesPerPage = 6;
-
-    // Articles exemples - pourront être remplacés par une base de données ou CMS plus tard
-  const articles = [
+const BLOG_ARTICLES = [
     ...instagramArticlesListing,
     ...articlesCipCourtesNovListing,
     articlePssmJan2027Listing,
@@ -1205,6 +1199,35 @@ export default function Blog() {
     }
   ];
 
+function toListingArticle(article) {
+  return {
+    id: article.id,
+    slug: article.slug,
+    title: article.title,
+    excerpt: article.excerpt,
+    image: article.image,
+    imageAlt: article.imageAlt || article.title,
+    date: article.date,
+    readTime: article.readTime,
+    author: article.author,
+    category: article.category,
+    instagramUrl: article.instagramUrl || null,
+  };
+}
+
+export async function getStaticProps() {
+  return {
+    props: {
+      listing: getAllArticles(BLOG_ARTICLES).map(toListingArticle),
+    },
+  };
+}
+
+export default function Blog({ listing }) {
+  const [selectedCategory, setSelectedCategory] = useState("Tous");
+  const [currentPage, setCurrentPage] = useState(1);
+  const articlesPerPage = 6;
+
   const monthMap = {
     janvier: 0,
     fevrier: 1,
@@ -1233,7 +1256,7 @@ export default function Blog() {
     return new Date(Number(year), monthIndex, Number(day));
   };
 
-  const normalizedArticles = getAllArticles(articles);
+  const normalizedArticles = listing;
   const sortedArticles = [...normalizedArticles].sort(
     (a, b) => parseDate(b.date) - parseDate(a.date)
   );
@@ -1305,7 +1328,7 @@ export default function Blog() {
                   alt="Élément décoratif"
                   width={45}
                   height={35}
-                  className="absolute top-1/2 -translate-y-1/2 -right-12 lg:-right-16"
+                  className="absolute top-1/2 -translate-y-1/2 -right-12 hidden sm:block lg:-right-16"
                 />
               </div>
               <BrandSignals keyPoints={[
@@ -1369,6 +1392,7 @@ export default function Blog() {
                                alt={article.title}
                                width={400}
                                height={300}
+                               sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                              />
                              <div className="absolute top-4 left-4">

@@ -2,7 +2,6 @@
 import Image from 'next/image';
 import BrandSignals from '../components/BrandSignals.js';
 import Head from 'next/head';
-import Layout from '../components/Layout';
 import Link from 'next/link'
 import Header from '../components/Header'
 import Footer from '../components/Footer'

@@ -213,6 +213,7 @@ export default function LocationEspacesBordeaux() {
                             src={salle.imageMain}
                             alt={salle.nom}
                             fill
+                            sizes="(max-width: 768px) 85vw, 384px"
                             className="object-cover"
                           />
                           <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm rounded-full px-3 py-1 text-sm font-semibold text-gray-700">

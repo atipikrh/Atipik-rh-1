@@ -9,7 +9,14 @@ export default function Document() {
   return (
     <Html lang="fr" className={fontVariables} data-scroll-behavior="smooth">
       <Head>
-        <link rel="preconnect" href="https://www.googletagmanager.com" />
+        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        <link
+          rel="preload"
+          href="/Fonts/BrittanySignature.ttf"
+          as="font"
+          type="font/ttf"
+          crossOrigin="anonymous"
+        />
         <script dangerouslySetInnerHTML={{ __html: GTM_CONSENT_SCRIPT }} />
         <script dangerouslySetInnerHTML={{ __html: GTM_LOADER_SCRIPT }} />
 

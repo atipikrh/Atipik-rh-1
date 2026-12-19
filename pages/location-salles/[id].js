@@ -106,7 +106,9 @@ export default function SalleDetail({ id, salle }) {
                         src={salle.images[currentImageIndex]}
                         alt={`${salle.nom} - Photo ${currentImageIndex + 1}`}
                         fill
+                        sizes="(max-width: 1024px) 100vw, 50vw"
                         className="object-cover hover:scale-105 transition-transform duration-300"
+                        priority
                       />
                       <div className="absolute bottom-4 left-4 bg-black/70 text-white px-3 py-1 rounded-full text-sm">
                         {currentImageIndex + 1} / {salle.images.length}
@@ -158,6 +160,7 @@ export default function SalleDetail({ id, salle }) {
                             src={image}
                             alt={`${salle.nom} - Miniature ${index + 1}`}
                             fill
+                            sizes="96px"
                             className="object-cover hover:scale-110 transition-transform duration-300"
                           />
                         </button>
@@ -381,6 +384,7 @@ export default function SalleDetail({ id, salle }) {
                   src={salle.images[modalImageIndex]}
                   alt={`${salle.nom} - Photo ${modalImageIndex + 1}`}
                   fill
+                  sizes="(max-width: 1024px) 100vw, 896px"
                   className="object-contain"
                 />
                 
@@ -433,6 +437,7 @@ export default function SalleDetail({ id, salle }) {
                         src={image}
                         alt={`Miniature ${index + 1}`}
                         fill
+                        sizes="96px"
                         className="object-cover"
                       />
                     </button>

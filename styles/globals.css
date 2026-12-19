@@ -32,6 +32,7 @@
 
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
     overflow-x: hidden;
   }
   
@@ -43,14 +44,36 @@
     max-width: 100%;
   }
 
-  /* Réserve la hauteur du CTA fixe des fiches formation */
+  /* Réserve la hauteur du bouton d'appel, et du CTA fixe des fiches formation */
   @media (max-width: 767px) {
+    body {
+      padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+    }
+
     body.has-sticky-cta {
-      padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+      padding-bottom: calc(9.5rem + env(safe-area-inset-bottom, 0px));
     }
 
     body.has-sticky-cta .floating-phone {
       bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Fonds flous animés : coûteux sur mobile, peu visibles */
+    .mix-blend-multiply.filter.blur-xl.animate-pulse {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    .animate-pulse,
+    .animate-fade-in,
+    .animate-fade-in-up,
+    .animate-fade-out-down {
+      animation: none !important;
     }
   }
 
@@ -73,7 +96,6 @@
   h2,
   h3 {
     overflow-wrap: anywhere;
-    overflow-x: clip;
   }
 
   .prose table {
@@ -94,10 +116,12 @@
   h2 .font-brittany,
   h3 .font-brittany {
     font-size: clamp(1.35rem, 7vw, 2.1rem) !important;
-    line-height: 1.15;
+    line-height: 1.25;
     display: block;
     max-width: 100%;
     padding-inline: 0.15rem;
+    padding-bottom: 0.2rem;
+    overflow: visible;
   }
 }
 

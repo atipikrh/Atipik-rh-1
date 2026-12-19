@@ -36,8 +36,8 @@ export default function HomePage() {
       id: 6,
       title: "VAE CIP ou VAE FPA : passez à l'action !",
       subtitle: "Votre expérience mérite d'être reconnue.",
-      description: "Faites reconnaître votre expérience avec ATIPIK RH\nConseiller en insertion professionnelle (CIP)\nFormateur professionnel d'adultes (FPA)\n\nFaites reconnaître votre expérience avec ATIPIK RH",
-      buttonText: "accédez ici",
+      description: "Conseiller en insertion professionnelle (CIP)\nFormateur professionnel d'adultes (FPA)",
+      buttonText: "Accéder",
       buttonLink: "/vae",
       cardScript: "Échangeons",
       cardText: "sur votre projet dès maintenant.",
@@ -116,6 +116,11 @@ export default function HomePage() {
     else prevSlide()
   }
 
+  const isNearbySlide = (index) => {
+    const distance = Math.abs(index - currentSlide)
+    return distance <= 1 || distance === slides.length - 1
+  }
+
   const getMobileDescription = (slide) => {
     const mobileDescriptionsBySlideId = {
       1: "Faites le point sur votre avenir professionnel avec notre quiz guidé en 3 minutes.",
@@ -155,7 +160,7 @@ export default function HomePage() {
           <Header isFixed={true} />
           <main>
         <section
-          className="relative min-h-[620px] sm:min-h-[560px] md:min-h-[520px] lg:h-[500px] overflow-hidden rounded-lg mx-2 max-[375px]:mx-1.5 sm:mx-4 lg:mx-8 mt-24 shadow-2xl touch-pan-y"
+          className="relative min-h-[min(32rem,calc(100svh-6.5rem))] sm:min-h-[540px] md:min-h-[520px] lg:h-[500px] overflow-hidden rounded-lg mx-2 max-[375px]:mx-1.5 sm:mx-4 lg:mx-8 mt-20 sm:mt-24 shadow-2xl touch-pan-y"
           onTouchStart={onTouchStart}
           onTouchEnd={onTouchEnd}
         >
@@ -168,15 +173,18 @@ export default function HomePage() {
               }`}
             >
               {/* Image de fond */}
-              <div className="absolute inset-0">
+              <div className="absolute inset-0 bg-[#013F63]">
+                {isNearbySlide(index) ? (
                 <Image 
                   src={slide.image}
                   alt={slide.title}
                   fill
+                  sizes="100vw"
                   className="object-cover"
                   style={{ objectPosition: '60% center' }}
                   priority={index === 0}
                 />
+                ) : null}
                 {/* Overlay teal foncé pour la bannière réunions */}
                 {slide.isReunion && (
                   <div className="absolute inset-0 bg-[#013F63]/90"></div>
@@ -194,7 +202,7 @@ export default function HomePage() {
               </div>
 
               {/* Contenu - Layout horizontal */}
-              <div className="relative h-full flex items-center max-lg:items-start max-lg:py-4 sm:max-lg:py-6">
+              <div className="relative h-full flex items-center max-lg:items-start max-lg:py-4 max-lg:pb-16 sm:max-lg:py-6 sm:max-lg:pb-16">
                 <div className="container mx-auto px-3 max-[375px]:px-2.5 sm:px-6 lg:pl-16 lg:pr-12">
                   {slide.id === 6 ? (
                     <p className="whitespace-nowrap font-bold leading-none text-white tracking-tight text-[clamp(0.68rem,2.45vw,1.85rem)] mb-3">
@@ -316,7 +324,7 @@ export default function HomePage() {
                             href={slide.buttonLink}
                             className="w-full inline-flex items-center justify-center min-h-11 px-4 py-2.5 bg-gradient-to-r from-accent-500 to-accent-600 text-white font-semibold rounded-lg hover:from-accent-600 hover:to-accent-600 transition-all duration-300 text-sm"
                           >
-                            accédez ici
+                            Accéder
                           </Link>
                         </div>
                       ) : null}
@@ -387,14 +395,14 @@ export default function HomePage() {
                             ) : (
                               <div className="flex items-center justify-center gap-2 mb-6">
                                 <Clock className="w-6 h-6 text-accent-500" />
-                                <span className="text-4xl font-brittany text-accent-500">Incrivez-vous</span>
+                                <span className="text-4xl font-brittany text-accent-500">Inscrivez-vous</span>
                               </div>
                             )}
                             <Link
                               href={slide.buttonLink}
                               className="inline-flex mx-auto w-full max-w-full items-center justify-center px-6 py-3 bg-gradient-to-r from-accent-500 to-accent-600 text-white font-semibold hover:from-accent-600 hover:to-accent-600 transition-all duration-300 shadow-lg rounded-2xl"
                             >
-                              accédez ici
+                              Accéder
                             </Link>
                           </div>
                         </div>
