@@ -29,6 +29,7 @@ describe('articles CIP et formations courtes nov. 2026', () => {
       assert.ok(faqNov(article.slug).length >= 2)
       assert.equal(article.internalLinks.length, 4)
       assert.ok(article.conversion.promise)
+      assert.ok(article.conversion.sujet)
       assert.ok(article.conversion.reassurance.includes('sans engagement'))
       assert.ok(article.content.includes(article.conversion.formationHref))
       assert.ok(article.content.includes('#s1') || article.content.includes('Sommaire'))

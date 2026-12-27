@@ -1,9 +1,11 @@
 import { antiSpamMiddleware } from '../../lib/antiSpam'
 import {
   sendDualBrevoEmails,
+  upsertBrevoContact,
   SERVER_CONFIG_ERROR,
   SEND_EMAIL_ERROR,
 } from '../../lib/brevo'
+import { splitLeadName } from '../../lib/leadName'
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -133,6 +135,22 @@ L'équipe Atipik RH
     }
 
     if (result.ok) {
+      const { prenom, nom } = splitLeadName(userInfo.name)
+      const contactSync = await upsertBrevoContact({
+        email: userInfo.email,
+        nom,
+        prenom,
+        telephone: userInfo.phone || '',
+        statut: '',
+        formation: 'bilan-competences',
+      })
+
+      if (!contactSync.ok && !contactSync.missingConfig) {
+        console.error('[Quiz] Contact non synchronisé dans Brevo', {
+          statusCode: contactSync.statusCode || 'inconnu',
+        })
+      }
+
       return res.status(200).json({
         success: true,
         messageIds: result.messageIds,

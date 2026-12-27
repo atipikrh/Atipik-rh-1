@@ -2,6 +2,7 @@ import Link from 'next/link'
 import BrandSignals from '../../components/BrandSignals.js'
 import ServicePageSeoHead from '../../components/ServicePageSeoHead'
 import FormationFaqSection from '../../components/FormationFaqSection'
+import FormationStickyCta from '../../components/FormationStickyCta'
 import EntityCitationBlock from '../../components/EntityCitationBlock'
 import Image from 'next/image'
 import Header from '../../components/Header'
@@ -46,6 +47,20 @@ export default function FormationsIndex() {
                 <p className="text-lg text-[#013F63] max-w-2xl mx-auto mb-8">
                   Titres certifiants CIP, FPA, modules CCP (CIP et FPA) et formations courtes professionnalisantes — centre Qualiopi à Lormont.
                 </p>
+                <div className="mb-8 flex flex-col sm:flex-row gap-3 justify-center">
+                  <Link
+                    href="/s-inscrire"
+                    className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
+                  >
+                    Réunion d'information CIP / FPA
+                  </Link>
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center justify-center px-6 py-3 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold hover:bg-[#013F63] hover:text-white transition-colors"
+                  >
+                    Nous contacter
+                  </Link>
+                </div>
                 <EntityCitationBlock pageId="formations-hub" />
               </div>
             </div>
@@ -530,6 +545,7 @@ export default function FormationsIndex() {
 
           <FormationFaqSection briefId="formations-hub" />
           <Footer />
+          <FormationStickyCta href="/s-inscrire" label="Réunion d'information CIP / FPA" />
         </div>
 
       </div>

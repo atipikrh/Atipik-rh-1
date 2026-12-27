@@ -1,9 +1,23 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useSyncExternalStore } from 'react'
 import { X, Settings, Check } from 'lucide-react'
 import { initGA, trackPageView, updateGoogleConsent } from '../lib/analytics'
+import {
+  subscribeCookieConsent,
+  getCookieConsentSnapshot,
+  getCookieConsentServerSnapshot,
+  isCookieConsentPending,
+  parseCookieConsent,
+  saveCookieConsent,
+} from '../lib/cookieConsent'
 
 export default function CookieBanner() {
-  const [showBanner, setShowBanner] = useState(false)
+  const rawConsent = useSyncExternalStore(
+    subscribeCookieConsent,
+    getCookieConsentSnapshot,
+    getCookieConsentServerSnapshot
+  )
+  const storedConsent = parseCookieConsent(rawConsent)
+  const showBanner = !isCookieConsentPending(rawConsent) && !storedConsent
   const [showSettings, setShowSettings] = useState(false)
   const [cookies, setCookies] = useState({
     necessary: true, // Toujours activé
@@ -12,23 +26,13 @@ export default function CookieBanner() {
   })
 
   useEffect(() => {
-    const cookieConsent = localStorage.getItem('cookieConsent')
-    if (!cookieConsent) {
-      setShowBanner(true)
-      return
+    const consent = parseCookieConsent(rawConsent)
+    if (!consent) return
+    updateGoogleConsent(consent.analytics === true, consent.marketing === true)
+    if (consent.analytics === true) {
+      initGA()
     }
-
-    try {
-      const consent = JSON.parse(cookieConsent)
-      updateGoogleConsent(consent.analytics === true, consent.marketing === true)
-      if (consent.analytics === true) {
-        initGA()
-      }
-    } catch (error) {
-      console.error('[CookieBanner] Erreur lors de la lecture du consentement:', error)
-      setShowBanner(true)
-    }
-  }, [])
+  }, [rawConsent])
 
   const acceptAll = () => {
     const allCookies = {
@@ -37,24 +41,19 @@ export default function CookieBanner() {
       marketing: true
     }
     setCookies(allCookies)
-    localStorage.setItem('cookieConsent', JSON.stringify(allCookies))
-    
+    saveCookieConsent(allCookies)
+
     updateGoogleConsent(true, true)
     initGA()
     // Suivre la page actuelle
     setTimeout(() => {
       trackPageView(window.location.pathname)
     }, 100)
-    
-    // Déclencher un événement personnalisé pour notifier les autres composants
-    window.dispatchEvent(new Event('cookieConsentChanged'))
-    
-    setShowBanner(false)
   }
 
   const acceptSelected = () => {
-    localStorage.setItem('cookieConsent', JSON.stringify(cookies))
-    
+    saveCookieConsent(cookies)
+
     updateGoogleConsent(cookies.analytics === true, cookies.marketing === true)
     if (cookies.analytics === true) {
       initGA()
@@ -63,11 +62,7 @@ export default function CookieBanner() {
         trackPageView(window.location.pathname)
       }, 100)
     }
-    
-    // Déclencher un événement personnalisé pour notifier les autres composants
-    window.dispatchEvent(new Event('cookieConsentChanged'))
-    
-    setShowBanner(false)
+
     setShowSettings(false)
   }
 
@@ -78,10 +73,9 @@ export default function CookieBanner() {
       marketing: false
     }
     setCookies(onlyNecessary)
-    localStorage.setItem('cookieConsent', JSON.stringify(onlyNecessary))
+    saveCookieConsent(onlyNecessary)
     updateGoogleConsent(false, false)
-    window.dispatchEvent(new Event('cookieConsentChanged'))
-    setShowBanner(false)
+    setShowSettings(false)
   }
 
   const toggleCookie = (type) => {

@@ -83,6 +83,8 @@ Validation centralisée : [`lib/env.ts`](lib/env.ts). Guide Vercel : [`docs/VERC
 
 - Brevo : [`CONFIGURATION_BREVO.md`](CONFIGURATION_BREVO.md)
 - Anti-spam : [`PROTECTION-ANTI-SPAM.md`](PROTECTION-ANTI-SPAM.md)
+- Google Analytics 4 (liste de tâches) : [`docs/GA4_LISTE_TACHES.md`](docs/GA4_LISTE_TACHES.md)
+- Tests Google Analytics : [`TEST_GOOGLE_ANALYTICS.md`](TEST_GOOGLE_ANALYTICS.md)
 
 ## 📝 Branches
 

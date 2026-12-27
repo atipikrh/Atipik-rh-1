@@ -13,68 +13,34 @@ import EntityCitationBlock from '../components/EntityCitationBlock'
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle, Calendar, Facebook, Instagram, Linkedin } from 'lucide-react'
 import { getRecaptchaToken } from '../lib/recaptcha'
 import {
-  resolveContactSujet,
-  withLeftoverMessage,
   isEntrepriseRequired,
   CONTACT_FORMATION_COURTE_INCONNUE,
 } from '../lib/seo/contactSujet'
-import {
-  FORMATION_PRO_LIST,
-  resolveFormationCourteSlug,
-} from '../lib/seo/professionnalisantesConfig'
+import { FORMATION_PRO_LIST } from '../lib/seo/professionnalisantesConfig'
+import { initialContactForm, pickContactQuery } from '../lib/seo/contactPrefill'
+import { createFormTimestamp } from '../lib/formTimestamp'
 import { trackLead } from '../lib/analytics'
 import { SOCIAL_URLS } from '../lib/seo/site'
 
-export default function Contact({ hasQuery: hasQueryFromServer = false }) {
+export default function Contact({
+  hasQuery: hasQueryFromServer = false,
+  initialQuery = {},
+}) {
+  return (
+    <ContactPage
+      key={JSON.stringify(initialQuery)}
+      hasQueryFromServer={hasQueryFromServer}
+      initialQuery={initialQuery}
+    />
+  )
+}
+
+function ContactPage({ hasQueryFromServer, initialQuery }) {
   const router = useRouter()
   const hasQuery = hasQueryFromServer || router.asPath.includes('?')
-  const [formData, setFormData] = useState({
-    prenom: '',
-    nom: '',
-    entreprise: '',
-    email: '',
-    telephone: '',
-    sujet: '',
-    formationCourte: '',
-    message: ''
-  })
+  const [formData, setFormData] = useState(() => initialContactForm(initialQuery))
   const [honeypot, setHoneypot] = useState('')
-  const [formTimestamp, setFormTimestamp] = useState(null)
-
-  useEffect(() => {
-    // Enregistrer le timestamp de chargement du formulaire
-    setFormTimestamp(Date.now())
-  }, [])
-
-  useEffect(() => {
-    // Pré-remplir le formulaire en fonction des paramètres d'URL
-    if (router.isReady) {
-      const { sujet, formule, message, formation } = router.query
-
-      const sujetStr = Array.isArray(sujet) ? sujet[0] : sujet
-      const { sujet: resolvedSujet, leftover } = resolveContactSujet(sujetStr)
-
-      const formationStr = Array.isArray(formation) ? formation[0] : formation
-      const resolvedFormation = resolveFormationCourteSlug(formationStr)
-
-      const formuleStr = Array.isArray(formule) ? formule[0] : formule
-      const messageStr = Array.isArray(message) ? message[0] : message
-      let nextMessage = messageStr || ''
-      if (formuleStr) {
-        nextMessage = `Formule : ${formuleStr}\n\n${nextMessage}`
-      }
-      nextMessage = withLeftoverMessage(nextMessage, leftover)
-
-      setFormData((prev) => ({
-        ...prev,
-        ...(resolvedSujet ? { sujet: resolvedSujet } : {}),
-        ...(resolvedSujet === 'formation-courte' && resolvedFormation
-          ? { formationCourte: resolvedFormation }
-          : {}),
-        ...(nextMessage ? { message: nextMessage } : {}),
-      }))
-    }
-  }, [router.isReady, router.query])
+  const [formTimestamp] = useState(() => createFormTimestamp())
 
   useEffect(() => {
     if (!router.isReady || typeof window === 'undefined') return
@@ -650,6 +616,6 @@ export default function Contact({ hasQuery: hasQueryFromServer = false }) {
 /** SSR : la query n’est pas dans le HTML statique, Google doit voir noindex dès le premier octet. */
 export async function getServerSideProps(context) {
   const hasQuery = (context.resolvedUrl || '').includes('?')
-  return { props: { hasQuery } }
+  return { props: { hasQuery, initialQuery: pickContactQuery(context.query) } }
 }
  

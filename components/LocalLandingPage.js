@@ -8,6 +8,7 @@ import BrandSignals from './BrandSignals'
 import { getBriefById } from '../lib/seo/content-briefs'
 import { ensureBrand } from '../lib/seo/brandMeasures'
 import { isInternalHrefLive } from '../lib/blog/liveInternalLinks.js'
+import FormationStickyCta from './FormationStickyCta'
 import { ArrowRight, CheckCircle } from 'lucide-react'
 
 /**
@@ -33,6 +34,14 @@ export default function LocalLandingPage({ briefId, children }) {
             </h1>
             <BrandSignals showLeadH2={false} />
             <p className="text-lg text-[#013F63]/90 leading-relaxed mb-8">{brief.metaDescription}</p>
+            <div className="mb-8">
+              <Link
+                href="/contact"
+                className="inline-flex px-8 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
+              >
+                Nous contacter
+              </Link>
+            </div>
             {brief.eeatSignals?.length > 0 && (
               <ul className="text-left max-w-2xl mx-auto space-y-2 mb-8">
                 {brief.eeatSignals.map((signal) => (
@@ -64,20 +73,13 @@ export default function LocalLandingPage({ briefId, children }) {
                 ))}
               </nav>
             )}
-            <div className="mt-10">
-              <Link
-                href="/contact"
-                className="inline-flex px-8 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
-              >
-                Nous contacter
-              </Link>
-            </div>
           </div>
         </section>
 
         <FormationFaqSection briefId={briefId} />
         </main>
         <Footer />
+        <FormationStickyCta href="/contact" label="Nous contacter" />
       </div>
     </>
   )

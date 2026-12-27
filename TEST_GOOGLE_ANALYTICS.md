@@ -8,6 +8,8 @@
 - **ID de mesure** : `G-0T6JYZBLQN`
 - **ID de flux** : `3348763659`
 
+Configuration de la propriété (conservation 14 mois, événement clé `generate_lead`, Search Console, filtre interne) : [`docs/GA4_LISTE_TACHES.md`](docs/GA4_LISTE_TACHES.md).
+
 ## Catalogue Digiforma
 
 Dans **Ma Marque → Catalogue en ligne** :

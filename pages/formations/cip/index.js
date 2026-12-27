@@ -452,13 +452,13 @@ export default function FormationCIP() {
                 <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
 <BrandSignals showLeadH2={false} />
-                <p className="text-lg text-[#013F63] leading-relaxed font-light">
+                <p className="text-lg text-[#013F63] leading-relaxed font-light mb-4">
                   Devenez expert de l'<strong>accompagnement vers l'emploi</strong>
                 </p>
               </div>
+              <FormationLandingCtas briefId="formation-cip" />
               <EntityCitationBlock pageId="formation-cip" />
               <FormationQuickAnswers briefId="formation-cip" />
-              <FormationLandingCtas briefId="formation-cip" />
               <SatelliteNav
                 links={[
                   { href: '/formations/cip/financement', label: 'Financer la formation CIP' },

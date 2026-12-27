@@ -10,6 +10,7 @@ import FormationFaqSection from '../../../components/FormationFaqSection'
 import ServicePageSeoHead from '../../../components/ServicePageSeoHead'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
+import FormationStickyCta from '../../../components/FormationStickyCta'
 import SatelliteNav from '../../../components/SatelliteNav'
 import {
   FORMATION_PRO_LIST,
@@ -424,6 +425,7 @@ export default function FormationsCourtesProfessionnalisantes() {
 
           <FormationFaqSection briefId="formations-professionnalisantes-hub" />
           <Footer />
+          <FormationStickyCta href="/contact" label="Demander des informations" />
         </div>
       </div>
     </>

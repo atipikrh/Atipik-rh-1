@@ -8,6 +8,7 @@ import Footer from '../../components/Footer'
 import ServicePageSeoHead from '../../components/ServicePageSeoHead'
 import EntityCitationBlock from '../../components/EntityCitationBlock'
 import FormationFaqSection from '../../components/FormationFaqSection'
+import FormationStickyCta from '../../components/FormationStickyCta'
 import SatelliteNav from '../../components/SatelliteNav'
 import { MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE, TARIF_SELON_PROFIL_COMPLET } from '../../lib/tarifs/tarifsCopy'
 import { 
@@ -415,6 +416,14 @@ export default function VAE() {
               <p className="text-lg text-[#013F63] leading-relaxed font-light max-w-3xl mx-auto mb-8">
                 Valorisez votre expérience professionnelle et obtenez une certification reconnue
                 </p>
+              <div className="mb-8 flex flex-col sm:flex-row gap-3 justify-center">
+                <Link
+                  href="/contact?sujet=vae"
+                  className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
+                >
+                  Premier entretien VAE
+                </Link>
+              </div>
               <EntityCitationBlock pageId="vae" />
               <SatelliteNav
                 links={[
@@ -1528,15 +1537,15 @@ export default function VAE() {
           <FormationFaqSection briefId="vae" />
           <Footer />
 
-          {/* Information sur l'entretien gratuit - Bouton fixe */}
-          <div className="fixed bottom-6 left-6 z-50">
-            <Link href="/contact">
+          <div className="hidden md:block fixed bottom-6 left-6 z-50">
+            <Link href="/contact?sujet=vae">
               <button className="bg-orange-500 hover:bg-[#013F63] text-white font-medium px-4 py-3 rounded-full transition-all duration-300 text-xs shadow-xl hover:shadow-2xl leading-tight text-center">
                 <div>Premier entretien</div>
                 <div>gratuit & sans engagement</div>
               </button>
             </Link>
           </div>
+          <FormationStickyCta href="/contact?sujet=vae" label="Premier entretien VAE gratuit" />
         </div>
       </div>
     </>

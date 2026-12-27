@@ -15,6 +15,8 @@ describe('articles formations courtes octobre 2026', () => {
     assert.equal(articlesCaOctobre2026.length, 8)
     for (const article of articlesCaOctobre2026) {
       assert.ok(article.conversion.promise)
+      assert.equal(article.conversion.sujet, 'formation-courte')
+      assert.ok(article.conversion.formationCourte)
       assert.ok(article.conversion.ctaLabel)
       assert.equal(article.conversion.reassurance.includes('sans engagement'), true)
       assert.equal(article.internalLinks.length, 4)

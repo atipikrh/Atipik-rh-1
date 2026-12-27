@@ -31,6 +31,7 @@ import FormationProfessionnelleSeoHead from '../../../components/FormationProfes
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
+import FormationStickyCta from '../../../components/FormationStickyCta'
 import FormationSessionsGrid from '../../../components/FormationSessionsGrid'
 import {
   getFormationContactHref,
@@ -827,6 +828,7 @@ export default function RenforcerPratiqueRecrutementInclusif() {
           </section>
 
           <Footer />
+          <FormationStickyCta href={getFormationContactHref(SEO_SLUG)} label="Demander des informations" />
         </div>
 
       </div>

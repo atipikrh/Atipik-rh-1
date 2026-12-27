@@ -6,7 +6,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import CookieBanner from '../components/CookieBanner'
 import FloatingPhoneButton from '../components/FloatingPhoneButton'
 import { useGoogleAnalytics } from '../hooks/useGoogleAnalytics'
-import { rememberUtm } from '../lib/analytics'
+import { rememberUtm, trackClickToCall } from '../lib/analytics'
 import { DEFAULT_OG_IMAGE } from '../lib/seo/site'
 import { fontVariables } from '../lib/fonts'
 
@@ -43,6 +43,17 @@ export default function App({ Component, pageProps }) {
       window.dataLayer.push({ event: 'page_utm_context', ...payload })
     }
   }, [router.asPath, router.query])
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined
+    const onClick = (event) => {
+      const link = event.target instanceof Element ? event.target.closest('a[href^="tel:"]') : null
+      if (!link) return
+      trackClickToCall(link.getAttribute('data-phone-button') != null ? 'bouton-flottant' : 'lien')
+    }
+    document.addEventListener('click', onClick)
+    return () => document.removeEventListener('click', onClick)
+  }, [])
 
   return (
     <>

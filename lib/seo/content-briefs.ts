@@ -75,9 +75,9 @@ const BRIEFS: ContentBrief[] = [
     serpSnapshotId: 'serp-formation-cip-bordeaux',
     pageType: 'pilier',
     h1: 'Formation CIP à Lormont — Conseiller en Insertion Professionnelle',
-    metaTitle: 'Formation CIP Bordeaux | session mars 2027 | Atipik RH',
+    metaTitle: 'Formation CIP Bordeaux | réunion et session mars 2027',
     metaDescription:
-      'Formation CIP Bordeaux, session mars 2027 à Lormont, du 22 mars au 22 octobre. Titre RNCP, 9 100 €, exonéré de TVA. Candidatures ouvertes.',
+      'Formation CIP à Bordeaux et Lormont, session du 22 mars au 22 octobre 2027. Réunion d’information, titre RNCP, 9 100 €, candidatures ouvertes.',
     recommendedSlug: '/formations/cip',
     primaryKeywords: [
       'formation CIP Bordeaux',
@@ -550,9 +550,9 @@ const BRIEFS: ContentBrief[] = [
     serpSnapshotId: 'serp-bilan-lormont',
     pageType: 'local',
     h1: 'Bilan de compétences à Lormont, Bordeaux Métropole',
-    metaTitle: 'Bilan de compétences Bordeaux Métropole | Atipik RH',
+    metaTitle: 'Bilan de compétences Bordeaux | quiz et CPF | Atipik RH',
     metaDescription:
-      'Cabinet de bilan de compétences à Lormont, rive droite de Bordeaux Métropole (8 rue du Courant). Présentiel ou visio, dès 1 600 €.',
+      'Bilan de compétences à Lormont, rive droite de Bordeaux. Quiz gratuit, premier entretien, présentiel ou visio, dès 1 600 €, financement CPF.',
     recommendedSlug: '/bilan-de-competences',
     primaryKeywords: [
       'bilan de compétences Bordeaux Métropole',
@@ -903,9 +903,9 @@ const BRIEFS: ContentBrief[] = [
     serpSnapshotId: 'serp-reconversion-bordeaux',
     pageType: 'cluster',
     h1: 'VAE des titres CIP et FPA à Lormont',
-    metaTitle: 'VAE à Lormont | titres CIP et FPA, dès 2 850 €',
+    metaTitle: 'VAE CIP et FPA à Bordeaux | dès 2 850 € | Atipik RH',
     metaDescription:
-      'Faites reconnaître votre expérience : VAE CIP 2 950 € ou FPA 2 850 € à Lormont, frais de certification inclus. De France VAE jusqu’au jury.',
+      'VAE des titres CIP et FPA à Lormont, près de Bordeaux. Premier entretien gratuit, 2 950 € ou 2 850 €, frais de certification inclus.',
     recommendedSlug: '/vae',
     primaryKeywords: ['VAE Lormont', 'validation acquis expérience Bordeaux'],
     longTailKeywords: [],

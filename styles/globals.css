@@ -58,6 +58,20 @@
       bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
     }
 
+    body.has-sticky-cta:has([aria-label='Gestion des cookies']) {
+      padding-bottom: calc(22rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Sticky en bas : le bandeau cookies passe juste au-dessus, sans recouvrir le hero. */
+    body.has-sticky-cta:has([aria-label='Gestion des cookies']) .sticky-cta-bar {
+      bottom: 0;
+    }
+
+    /* Bandeau cookies visible : le bouton Appeler recouvrirait le CTA hero. */
+    body:has([aria-label='Gestion des cookies']) .floating-phone {
+      display: none;
+    }
+
     /* Fonds flous animés : coûteux sur mobile, peu visibles */
     .mix-blend-multiply.filter.blur-xl.animate-pulse {
       display: none;
@@ -81,9 +95,14 @@
     bottom: max(1.25rem, env(safe-area-inset-bottom, 0px));
   }
 
-  /* Le bandeau cookies occupe le bas : le bouton d'appel reste juste au-dessus. */
+  /* Bandeau cookies visible : masquer Appeler, le tel: reste dans la page. */
   body:has([aria-label='Gestion des cookies']) .floating-phone {
-    bottom: calc(18rem + env(safe-area-inset-bottom, 0px));
+    display: none;
+  }
+
+  /* Sticky mobile visible : le bandeau cookies se place juste au-dessus. */
+  body.has-sticky-cta:has([aria-label='Gestion des cookies']) [aria-label='Gestion des cookies'] {
+    bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
   }
 
   img,

@@ -10,6 +10,7 @@ import EntityCitationBlock from '../components/EntityCitationBlock';
 import { TARIF_SELON_PROFIL_COMPLET } from '../lib/tarifs/tarifsCopy';
 import { BILAN_ACCES_REGION } from '../lib/seo/citations';
 import FormationFaqSection from '../components/FormationFaqSection';
+import FormationStickyCta from '../components/FormationStickyCta';
 
 import { 
   Award, 
@@ -97,6 +98,20 @@ export default function BilanCompetences() {
                 {BILAN_ACCES_REGION}
               </span>
             </p>
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+              <Link
+                href="/bilan-de-competences/quiz"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
+              >
+                Démarrer le quiz
+              </Link>
+              <Link
+                href="/contact?sujet=bilan-competences"
+                className="inline-flex items-center justify-center px-6 py-3 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold hover:bg-[#013F63] hover:text-white transition-colors"
+              >
+                Premier entretien gratuit
+              </Link>
+            </div>
           </div>
           
           {/* Définition citables */}
@@ -725,9 +740,8 @@ export default function BilanCompetences() {
               <p className="text-sm md:text-base text-[#013F63] leading-relaxed">{TARIF_SELON_PROFIL_COMPLET}</p>
             </div>
 
-            {/* Information sur l'entretien gratuit - Bouton fixe */}
-            <div className="fixed bottom-6 left-6 z-50">
-              <Link href="/contact">
+            <div className="hidden md:block fixed bottom-6 left-6 z-50">
+              <Link href="/contact?sujet=bilan-competences">
                 <button className="bg-orange-500 hover:bg-[#013F63] text-white font-medium px-4 py-3 rounded-full transition-all duration-300 text-xs shadow-xl hover:shadow-2xl leading-tight text-center">
                   <div>Premier entretien</div>
                   <div>gratuit & sans engagement</div>
@@ -1078,6 +1092,7 @@ export default function BilanCompetences() {
       
 
       <Footer />
+      <FormationStickyCta href="/bilan-de-competences/quiz" label="Démarrer le quiz bilan" />
     </>
   );
 } 

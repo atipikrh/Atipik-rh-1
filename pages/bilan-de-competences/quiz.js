@@ -9,6 +9,7 @@ import FormAlert from '../../components/FormAlert'
 import RecaptchaV3Script from '../../components/RecaptchaV3Script'
 import { CheckCircle, ArrowRight, ArrowLeft, Mail, Phone } from 'lucide-react'
 import { getRecaptchaToken } from '../../lib/recaptcha'
+import { trackLead } from '../../lib/analytics'
 
 export default function QuizBilanCompetences() {
   const [currentStep, setCurrentStep] = useState(0)
@@ -18,6 +19,7 @@ export default function QuizBilanCompetences() {
   const [honeypot, setHoneypot] = useState('')
   const [formTimestamp] = useState(() => Date.now())
   const [submitError, setSubmitError] = useState('')
+  const [isSubmitting, setIsSubmitting] = useState(false)
 
   const questions = [
     {
@@ -126,12 +128,11 @@ export default function QuizBilanCompetences() {
     }
 
     setSubmitError('')
-    
+    setIsSubmitting(true)
+
     try {
-      // reCAPTCHA v3 (optionnel, dégradé silencieux si non configuré)
       const recaptchaToken = await getRecaptchaToken('quiz_bilan')
 
-      // Envoyer les données à notre API route côté serveur (plus fiable)
       const response = await fetch('/api/send-quiz-brevo', {
         method: 'POST',
         headers: {
@@ -147,24 +148,22 @@ export default function QuizBilanCompetences() {
         }),
       })
 
-      if (response.ok) {
-        const result = await response.json()
-        console.log('Email envoyé avec succès via Brevo (serveur):', result)
-      } else {
-        const errorData = await response.json()
-        console.error('Erreur lors de l\'envoi:', errorData)
-        const detail = errorData.message || errorData.error || 'Erreur inconnue'
+      const result = await response.json().catch(() => ({}))
+      if (!response.ok || !result.success) {
+        const detail = result.message || result.error || 'Erreur inconnue'
         setSubmitError(
-          `Erreur d'envoi : ${detail}${errorData.details ? ` — ${errorData.details}` : ''}`
+          `Erreur d'envoi : ${detail}${result.details ? ` — ${result.details}` : ''}`
         )
+        return
       }
+
+      trackLead({ formation: 'bilan-competences', source: 'quiz' })
+      setShowResults(true)
     } catch (error) {
-      console.error('Erreur réseau:', error)
       setSubmitError(`Erreur réseau : ${error.message}`)
+    } finally {
+      setIsSubmitting(false)
     }
-    
-    // Afficher les résultats même en cas d'erreur email
-    setShowResults(true)
   }
 
   const progress = ((currentStep) / (questions.length + 1)) * 100
@@ -311,9 +310,10 @@ export default function QuizBilanCompetences() {
 
                         <button
                           type="submit"
-                          className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-6 rounded-xl transition-colors shadow-lg"
+                          disabled={isSubmitting}
+                          className="w-full bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-6 rounded-xl transition-colors shadow-lg disabled:opacity-50"
                         >
-                          Découvrir mon diagnostic
+                          {isSubmitting ? 'Envoi en cours…' : 'Découvrir mon diagnostic'}
                         </button>
                         
                         <p className="text-xs text-[#013F63] text-center">

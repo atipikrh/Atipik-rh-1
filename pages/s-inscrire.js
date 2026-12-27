@@ -1,8 +1,7 @@
 import Head from 'next/head'
 import BrandSignals from '../components/BrandSignals.js'
 import Link from 'next/link'
-import { useRouter } from 'next/router'
-import { useState, useEffect, useRef } from 'react'
+import { useState, useRef } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import HoneypotField from '../components/HoneypotField'
@@ -12,11 +11,16 @@ import RecaptchaV2Invisible from '../components/RecaptchaV2Invisible'
 import { DATES_CIP, DATES_FPA, getUpcomingReunions } from '../lib/reunions/dates.js'
 import { trackLead } from '../lib/analytics'
 import { SOCIAL_URLS } from '../lib/seo/site'
+import { createFormTimestamp } from '../lib/formTimestamp'
+import { resolveInscriptionFormation } from '../lib/inscriptionPrefill'
 
-export default function SInscrire() {
-  const router = useRouter()
+export default function SInscrire({ initialFormation = '' }) {
+  return <SInscrirePage key={initialFormation} initialFormation={initialFormation} />
+}
+
+function SInscrirePage({ initialFormation }) {
   const [formData, setFormData] = useState({
-    formation: '',
+    formation: initialFormation,
     nom: '',
     prenom: '',
     email: '',
@@ -34,22 +38,8 @@ export default function SInscrire() {
   const [submitError, setSubmitError] = useState('')
   const [showAllDates, setShowAllDates] = useState(false)
   const [honeypot, setHoneypot] = useState('')
-  const [formTimestamp, setFormTimestamp] = useState(null)
+  const [formTimestamp] = useState(() => createFormTimestamp())
   const recaptchaRef = useRef(null)
-
-  useEffect(() => {
-    // Enregistrer le timestamp de chargement du formulaire
-    setFormTimestamp(Date.now())
-  }, [])
-
-  useEffect(() => {
-    if (!router.isReady) return
-    const raw = router.query.formation
-    const value = Array.isArray(raw) ? raw[0] : raw
-    const formation = String(value || '').toUpperCase()
-    if (formation !== 'CIP' && formation !== 'FPA') return
-    setFormData((prev) => (prev.formation ? prev : { ...prev, formation }))
-  }, [router.isReady, router.query.formation])
 
   const getDatesParFormation = () => {
     if (formData.formation === 'FPA') return getUpcomingReunions(DATES_FPA, Infinity)
@@ -597,4 +587,9 @@ export default function SInscrire() {
       </div>
     </>
   )
+}
+
+/** SSR : préremplit CIP/FPA dès le HTML, sans effet client. */
+export async function getServerSideProps({ query }) {
+  return { props: { initialFormation: resolveInscriptionFormation(query.formation) } }
 }

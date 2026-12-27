@@ -10,6 +10,7 @@ import FormationProfessionnelleSeoHead from '../../../components/FormationProfes
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
+import FormationStickyCta from '../../../components/FormationStickyCta'
 import {
   getFormationContactHref,
   getProfessionnelleConfigBySlug,
@@ -459,6 +460,7 @@ export default function DynamiserSesAteliers() {
           </section>
 
           <Footer />
+          <FormationStickyCta href={getFormationContactHref(SEO_SLUG)} label="Demander des informations" />
         </div>
       </div>
     </>

@@ -3,12 +3,18 @@
  * Promesse, bouton, formulaire court, lien formation, échange sans engagement.
  */
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import Link from 'next/link'
 import HoneypotField from '../HoneypotField'
 import FormAlert from '../FormAlert'
 import { getRecaptchaToken } from '../../lib/recaptcha'
 import { trackLead } from '../../lib/analytics'
+import { ENTREPRISE_MAX_LENGTH } from '../../lib/seo/contactSujet'
+import {
+  buildArticleLeadPayload,
+  resolveArticleLeadFields,
+} from '../../lib/seo/articleLead'
+import { createFormTimestamp } from '../../lib/formTimestamp'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const PHONE_RE = /^[0-9+().\s-]{8,20}$/
@@ -85,18 +91,16 @@ export function ArticleConversionFooter({ conversion }) {
 }
 
 function ArticleLeadForm({ conversion }) {
+  const leadFields = resolveArticleLeadFields(conversion)
   const [prenom, setPrenom] = useState('')
   const [email, setEmail] = useState('')
   const [telephone, setTelephone] = useState('')
+  const [entreprise, setEntreprise] = useState('')
   const [honeypot, setHoneypot] = useState('')
-  const [formTimestamp, setFormTimestamp] = useState(null)
+  const [formTimestamp] = useState(() => createFormTimestamp())
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [isSubmitted, setIsSubmitted] = useState(false)
   const [submitError, setSubmitError] = useState('')
-
-  useEffect(() => {
-    setFormTimestamp(Date.now())
-  }, [])
 
   const handleSubmit = async (event) => {
     event.preventDefault()
@@ -105,9 +109,14 @@ function ArticleLeadForm({ conversion }) {
     const prenomPropre = trimField(prenom, 80)
     const emailPropre = trimField(email, 120)
     const telephonePropre = trimField(telephone, 20)
+    const entreprisePropre = trimField(entreprise, ENTREPRISE_MAX_LENGTH)
 
     if (!prenomPropre || !EMAIL_RE.test(emailPropre) || !PHONE_RE.test(telephonePropre)) {
       setSubmitError('Indiquez un prénom, un e-mail valide et un téléphone.')
+      return
+    }
+    if (leadFields.entrepriseRequired && !entreprisePropre) {
+      setSubmitError('Indiquez le nom de votre entreprise.')
       return
     }
 
@@ -119,17 +128,18 @@ function ArticleLeadForm({ conversion }) {
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          prenom: prenomPropre,
-          nom: prenomPropre,
-          email: emailPropre,
-          telephone: telephonePropre,
-          sujet: 'formation-courte',
-          message: conversion.message,
-          honeypot,
-          timestamp: formTimestamp,
-          recaptchaToken,
-        }),
+        body: JSON.stringify(
+          buildArticleLeadPayload({
+            conversion,
+            prenom: prenomPropre,
+            email: emailPropre,
+            telephone: telephonePropre,
+            entreprise: entreprisePropre,
+            honeypot,
+            timestamp: formTimestamp,
+            recaptchaToken,
+          })
+        ),
       })
       const data = await response.json()
       if (!response.ok || !data.success) {
@@ -200,6 +210,24 @@ function ArticleLeadForm({ conversion }) {
           onChange={(event) => setTelephone(event.target.value)}
           className="w-full rounded-lg border border-gray-300 px-3 py-2 text-[#013F63]"
         />
+        {leadFields.entrepriseRequired && (
+          <>
+            <label className="block text-sm font-medium text-[#013F63]" htmlFor="lead-entreprise">
+              Entreprise
+            </label>
+            <input
+              id="lead-entreprise"
+              name="entreprise"
+              type="text"
+              autoComplete="organization"
+              required
+              maxLength={ENTREPRISE_MAX_LENGTH}
+              value={entreprise}
+              onChange={(event) => setEntreprise(event.target.value)}
+              className="w-full rounded-lg border border-gray-300 px-3 py-2 text-[#013F63]"
+            />
+          </>
+        )}
       </div>
       <button
         type="submit"
