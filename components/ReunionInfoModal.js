@@ -139,11 +139,6 @@ export default function ReunionInfoModal() {
                 <ArrowRight className="w-5 h-5 md:w-4 md:h-4 group-hover:translate-x-1 transition-transform duration-300" />
               </span>
             </Link>
-
-            {/* Footer */}
-            <p className="text-xs text-neutral-900 text-center mt-4 md:mt-3 font-sans">
-              Durée : 2h
-            </p>
           </div>
         </div>
       </div>

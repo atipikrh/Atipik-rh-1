@@ -26,7 +26,10 @@ describe('getUpcomingReunions', () => {
   it('expose les réunions CIP et FPA de 2027', () => {
     const now = new Date('2027-01-14T12:00:00Z')
     assert.equal(getUpcomingReunions(DATES_CIP, 1, now)[0].date, '2027-01-28')
-    assert.equal(getUpcomingReunions(DATES_FPA, 1, now)[0].date, '2027-01-15')
+    const fpa = getUpcomingReunions(DATES_FPA, 1, now)[0]
+    assert.equal(fpa.date, '2027-01-15')
+    assert.equal(fpa.heure, '12h30 - 13h15')
+    assert.equal(fpa.modalite, 'distanciel')
   })
 })
 
