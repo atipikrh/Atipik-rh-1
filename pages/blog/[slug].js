@@ -591,7 +591,7 @@ const BLOG_ARTICLES = [
         },
         {
           question: "Combien de temps dure la formation FPA ?",
-          answer: "La formation FPA chez Atipik RH dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Prochaine session du 4 mai au 26 novembre 2027. Groupes de 8 à 15 personnes.",
+          answer: "La formation FPA chez Atipik RH dure 7 mois (850 h : 532 h en salle, dont 516 h de formation et 16 h d'évaluation, 315 h de stage, 3 h de certification). Prochaine session du 4 mai au 26 novembre 2027. Groupes de 6 à 12 personnes.",
         },
         {
           question: "La formation FPA est-elle finançable par le CPF ?",
@@ -888,7 +888,7 @@ const BLOG_ARTICLES = [
         },
         {
           question: "Combien de temps dure la formation CIP ?",
-          answer: "La formation CIP chez Atipik RH dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en format mixte présentiel et distanciel. Elle accueille des groupes de 8 à 15 personnes pour garantir un accompagnement de qualité.",
+          answer: "La formation CIP chez Atipik RH dure 906 heures (518 h en salle, dont 509 h de formation et 9 h d'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification), en format mixte présentiel et distanciel. Elle accueille des groupes de 8 à 15 personnes pour garantir un accompagnement de qualité.",
         },
         {
           question: "La formation CIP est-elle finançable par le CPF ?",
@@ -907,7 +907,7 @@ const BLOG_ARTICLES = [
       ],
       content: `
         <p>Vous envisagez une reconversion professionnelle dans l'accompagnement à l'emploi ? Le métier de <strong>conseiller en insertion professionnelle (CIP)</strong> fait partie des profils les plus recherchés du secteur social en Nouvelle-Aquitaine. À Bordeaux et en Gironde, associations, missions locales et opérateurs de l'emploi recrutent régulièrement des professionnels formés.</p>
-        <p>Atipik RH, organisme certifié Qualiopi basé à Lormont, propose une formation CIP de <strong>906 heures</strong> (518 h en centre, 3 h de certification et 385 h en entreprise) menant à un <strong>titre professionnel niveau 5 (Bac+2)</strong>. Voici l'essentiel pour passer à l'action.</p>
+        <p>Atipik RH, organisme certifié Qualiopi basé à Lormont, propose une formation CIP de <strong>906 heures</strong> (518 h en salle, dont 509 h de formation et 9 h d'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification) menant à un <strong>titre professionnel niveau 5 (Bac+2)</strong>. Voici l'essentiel pour passer à l'action.</p>
 
         <h2>Qu'est-ce qu'un conseiller en insertion professionnelle ?</h2>
         <p>Le CIP accompagne des publics en difficulté d'accès à l'emploi : demandeurs d'emploi, jeunes sans qualification, personnes en situation de handicap, ou encore publics éloignés du marché du travail. Son rôle combine diagnostic, accompagnement humain et activation de dispositifs adaptés.</p>
@@ -951,7 +951,7 @@ const BLOG_ARTICLES = [
         </ul>
         <p>La pédagogie alterne théorie, cas réels, mises en situation et supervision de pratiques pour une montée en compétences opérationnelle.</p>
         <h3>Format et durée</h3>
-        <p>La formation dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en format mixte présentiel/distanciel, avec des groupes de 8 à 15 participants.</p>
+        <p>La formation dure 906 heures (518 h en salle, dont 509 h de formation et 9 h d'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification), en format mixte présentiel/distanciel, avec des groupes de 8 à 15 participants.</p>
         <h3>Public et prérequis</h3>
         <p>La formation est ouverte aux reconvertis, professionnels du social/RH/éducation, demandeurs d'emploi et salariés en transition. Aucun diplôme spécifique n'est exigé à l'entrée ; un entretien permet de valider la cohérence du projet.</p>
 

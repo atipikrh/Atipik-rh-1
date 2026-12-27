@@ -119,7 +119,7 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'formation-cip': {
     includeLead: true,
     definition:
-      'Le titre professionnel Conseiller en Insertion Professionnelle (CIP, niveau 5, RNCP 37274) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise). Tarif public : 9 100 €, exonéré de TVA. Prochaine session du 22 mars 2027 au 22 octobre 2027 (candidatures dès le 3 octobre 2026).',
+      'Le titre professionnel Conseiller en Insertion Professionnelle (CIP, niveau 5, RNCP 37274) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 906 heures (518 h en salle, dont 509 h de formation et 9 h d\'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification). Tarif public : 9 100 €, exonéré de TVA. Prochaine session du 22 mars 2027 au 22 octobre 2027 (candidatures dès le 3 octobre 2026).',
     facts: geoFacts('formation-cip'),
     sources: [
       OFFICIAL_SOURCES.rncpCip,
@@ -131,7 +131,7 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   'formation-fpa': {
     includeLead: true,
     definition:
-      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (850 h : 532 h en centre, 315 h en entreprise, 3 h de certification). Tarif public : 8 950 €, exonéré de TVA. Prochaine session du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
+      'Le titre professionnel Formateur Professionnel pour Adultes (FPA, niveau 5, RNCP 37275) se prépare chez Atipik RH à Lormont, près de Bordeaux. Le parcours dure 7 mois (850 h : 532 h en salle, dont 516 h de formation et 16 h d\'évaluation, 315 h de stage, 3 h de certification). Tarif public : 8 950 €, exonéré de TVA. Prochaine session du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.',
     facts: geoFacts('formation-fpa'),
     sources: [
       OFFICIAL_SOURCES.rncpFpa,

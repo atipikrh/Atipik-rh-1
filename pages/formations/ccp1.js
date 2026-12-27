@@ -518,7 +518,7 @@ export default function FormationCCP1() {
                       <Users className="w-4 h-4 mt-0.5 flex-shrink-0" />
                       <div>
                         <p className="font-semibold mb-0.5 text-sm">Taille du groupe :</p>
-                        <p className="text-neutral-100 text-xs">Entre 10 et 15 personnes</p>
+                        <p className="text-neutral-100 text-xs">Entre 8 et 15 personnes</p>
                       </div>
                     </div>
 
@@ -715,9 +715,9 @@ export default function FormationCCP1() {
                     {openModules['deroulement'] && (
                       <div className="p-3 border-t border-muted-blue-200">
                         <div className="space-y-3 text-[#013F63] text-sm">
-                          <p>• <strong>Durée : 220 heures</strong></p>
+                          <p>• <strong>Durée : 280 heures</strong></p>
                           <div className="ml-4 space-y-1">
-                            <p>◦ <strong>150 heures de formation en centre</strong></p>
+                            <p>◦ <strong>210 heures de formation en centre</strong></p>
                             <p>◦ <strong>70 heures de stage en entreprise</strong></p>
                             <p>◦ <strong>1h de session d'examen</strong></p>
                           </div>

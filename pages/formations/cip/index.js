@@ -792,9 +792,9 @@ export default function FormationCIP() {
                         <div className="space-y-3 text-[#013F63] text-sm">
                           <p>• <strong>Durée : 906 heures</strong></p>
                           <div className="ml-4 space-y-1">
-                            <p>◦ <strong>518 heures en centre</strong></p>
+                            <p>◦ <strong>518 heures en salle</strong>, dont 509 heures de formation et 9 heures d'évaluation</p>
+                            <p>◦ <strong>385 heures de stage</strong>, dont 210 heures puis 175 heures</p>
                             <p>◦ <strong>3 heures de certification</strong></p>
-                            <p>◦ <strong>385 heures en entreprise</strong></p>
                           </div>
                         </div>
                       </div>

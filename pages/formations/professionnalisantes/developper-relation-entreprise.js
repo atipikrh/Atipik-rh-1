@@ -30,6 +30,7 @@ import FormationProfessionnelleSeoHead from '../../../components/FormationProfes
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
+import FormationSessionsGrid from '../../../components/FormationSessionsGrid'
 import {
   getFormationContactHref,
   getProfessionnelleConfigBySlug,
@@ -613,52 +614,7 @@ export default function DevelopperRelationEntreprise() {
                   </p>
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-8 mb-12">
-                  
-                  {/* Session de septembre */}
-                  <div className="bg-white rounded-3xl p-8 shadow-xl border border-muted-blue-200 text-center">
-                    <div className="bg-accent-300 text-[#013F63] rounded-t-2xl -mx-8 -mt-8 p-4 mb-6">
-                      <h3 className="text-2xl font-bold mb-2 text-accent-500">Session de septembre</h3>
-                    </div>
-                    
-                    <div className="mb-6">
-                      <div className="flex items-center gap-2 mb-4">
-                        <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
-                          <span className="text-[#013F63] font-bold text-sm">Présentiel</span>
-                        </div>
-                        <span className="text-[#013F63] font-medium">07 et 08 septembre 2026</span>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
-                          <span className="text-[#013F63] font-bold text-sm">Distanciel</span>
-                        </div>
-                        <span className="text-[#013F63] font-medium">14 septembre 2026</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Session de décembre */}
-                  <div className="bg-white rounded-3xl p-8 shadow-xl border border-muted-blue-200 text-center">
-                    <div className="bg-accent-300 text-[#013F63] rounded-t-2xl -mx-8 -mt-8 p-4 mb-6">
-                      <h3 className="text-2xl font-bold mb-2 text-accent-500">Session de décembre</h3>
-                    </div>
-                    
-                    <div className="mb-6">
-                      <div className="flex items-center gap-2 mb-4">
-                        <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
-                          <span className="text-[#013F63] font-bold text-sm">Présentiel</span>
-                        </div>
-                        <span className="text-[#013F63] font-medium">07 et 08 décembre 2026</span>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <div className="w-auto h-8 bg-muted-blue-200 rounded-full flex items-center justify-center px-3">
-                          <span className="text-[#013F63] font-bold text-sm">Distanciel</span>
-                        </div>
-                        <span className="text-[#013F63] font-medium">14 décembre 2026</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                <FormationSessionsGrid sessions={seoFormation?.sessions} />
               </div>
             </div>
           </section>

@@ -766,8 +766,8 @@ export default function FormationFPA() {
                         <div className="space-y-2 text-[#013F63] text-sm">
                           <p>• <strong>Durée : 850 heures</strong></p>
                           <ul className="list-none ml-4 space-y-1">
-                            <li>◦ 532 heures en centre</li>
-                            <li>◦ 315 heures en entreprise</li>
+                            <li>◦ 532 heures en salle, dont 516 heures de formation et 16 heures d'évaluation</li>
+                            <li>◦ 315 heures de stage</li>
                             <li>◦ 3 heures de session de certification</li>
                           </ul>
                         </div>

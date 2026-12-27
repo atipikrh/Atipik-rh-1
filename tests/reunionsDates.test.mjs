@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
-import { DATES_CIP, DATES_FPA, getUpcomingReunions } from '../lib/reunions/dates.js'
+import { DATES_CIP, DATES_FPA, getUpcomingReunions, getUpcomingSessions } from '../lib/reunions/dates.js'
 
 describe('getUpcomingReunions', () => {
   it('suit le calendrier de Paris, pas le jour UTC', () => {
@@ -21,5 +21,24 @@ describe('getUpcomingReunions', () => {
     const now = new Date('2026-10-15T07:48:00Z')
     assert.equal(getUpcomingReunions(DATES_CIP, 1, now)[0].date, '2026-10-27')
     assert.equal(getUpcomingReunions(DATES_FPA, 1, now)[0].date, '2026-10-24')
+  })
+
+  it('expose les réunions CIP et FPA de 2027', () => {
+    const now = new Date('2027-01-14T12:00:00Z')
+    assert.equal(getUpcomingReunions(DATES_CIP, 1, now)[0].date, '2027-01-28')
+    assert.equal(getUpcomingReunions(DATES_FPA, 1, now)[0].date, '2027-01-15')
+  })
+})
+
+describe('getUpcomingSessions', () => {
+  it('retire une session dont le dernier jour est passé à Paris', () => {
+    const sessions = [
+      { titre: 'Passée', startIso: '2026-09-07', endIso: '2026-09-21' },
+      { titre: 'À venir', startIso: '2027-06-07', endIso: '2027-06-17' },
+    ]
+    const now = new Date('2026-12-27T12:00:00Z')
+    const upcoming = getUpcomingSessions(sessions, now)
+    assert.equal(upcoming.length, 1)
+    assert.equal(upcoming[0].titre, 'À venir')
   })
 })

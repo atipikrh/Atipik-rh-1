@@ -103,7 +103,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle durée pour devenir conseiller en insertion professionnelle ?',
         answer:
-          'Le parcours CIP chez Atipik RH dure 906 heures (518 h en centre, 3 h de certification et 385 h en entreprise), en présentiel et distanciel. Les détails du référentiel sont présentés en réunion d’information.',
+          'Le parcours CIP chez Atipik RH dure 906 heures (518 h en salle, dont 509 h de formation et 9 h d\'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification), en présentiel et distanciel. Les détails du référentiel sont présentés en réunion d’information.',
       },
       {
         question: 'Quels débouchés après le titre CIP ?',
@@ -380,7 +380,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'CCP1 CIP — accueil et diagnostic',
     metaTitle: 'CCP1 CIP — accueil et diagnostic | Atipik RH',
     metaDescription:
-      'Module certifiant CCP1 CIP (220 h) : accueil, analyse de la demande et diagnostic partagé, titre CIP niveau 5. Atipik RH à Lormont. Financement CPF possible.',
+      'Module certifiant CCP1 CIP (280 h) : accueil, analyse de la demande et diagnostic partagé, titre CIP niveau 5. Atipik RH à Lormont. Financement CPF possible.',
     recommendedSlug: '/formations/ccp1',
     primaryKeywords: ['CCP1 CIP', 'formation CCP1', 'conseiller insertion professionnelle certifiant'],
     longTailKeywords: [],
@@ -390,7 +390,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP1 et le parcours CIP complet ?',
         answer:
-          'Le CCP1 est un module de 220 h (150 h centre + 70 h stage) orienté accueil et diagnostic partagé. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP1 est un module de 280 h (210 h centre + 70 h stage) orienté accueil et diagnostic partagé. Le parcours CIP complet (906 h : 518 h en salle, dont 509 h de formation et 9 h d\'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',
@@ -423,7 +423,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'Formation CCP2 — Conseiller en Insertion Professionnelle',
     metaTitle: 'Formation CCP2 — accompagnement de parcours CIP | Atipik RH',
     metaDescription:
-      'Module certifiant CCP2 (435 h) : accompagnement des parcours d’insertion, ateliers et analyse de pratique, titre CIP niveau 5. Atipik RH à Lormont.',
+      'Module certifiant CCP2 (315 h) : accompagnement des parcours d’insertion, ateliers et analyse de pratique, titre CIP niveau 5. Atipik RH à Lormont.',
     recommendedSlug: '/formations/ccp2',
     primaryKeywords: ['formation CCP2', 'conseiller insertion professionnelle certifiant'],
     longTailKeywords: [],
@@ -433,7 +433,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP2 et le parcours CIP complet ?',
         answer:
-          'Le CCP2 est un module de 435 h (175 h centre + 260 h stage) orienté accompagnement de parcours. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP2 est un module de 315 h (140 h centre + 175 h stage) orienté accompagnement de parcours. Le parcours CIP complet (906 h : 518 h en salle, dont 509 h de formation et 9 h d\'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',
@@ -466,7 +466,7 @@ const BRIEFS: ContentBrief[] = [
     h1: 'CCP3 CIP — relation entreprise',
     metaTitle: 'CCP3 CIP — module employeurs | Atipik RH',
     metaDescription:
-      'Module certifiant CCP3 CIP (371 h) : relation entreprise et recrutement, titre CIP niveau 5. Atipik RH à Lormont, près de Bordeaux. Financement CPF possible.',
+      'Module certifiant CCP3 CIP (308 h) : relation entreprise et recrutement, titre CIP niveau 5. Atipik RH à Lormont, près de Bordeaux. Financement CPF possible.',
     recommendedSlug: '/formations/ccp3',
     primaryKeywords: ['CCP3 CIP', 'formation CCP3', 'conseiller insertion professionnelle certifiant'],
     longTailKeywords: [],
@@ -476,7 +476,7 @@ const BRIEFS: ContentBrief[] = [
       {
         question: 'Quelle différence entre CCP3 et le parcours CIP complet ?',
         answer:
-          'Le CCP3 est un module de 371 h orienté relation entreprise et recrutement. Le parcours CIP complet (906 h : 518 h en centre, 3 h de certification et 385 h en entreprise) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
+          'Le CCP3 est un module de 308 h (168 h centre + 140 h stage) orienté relation entreprise et recrutement. Le parcours CIP complet (906 h : 518 h en salle, dont 509 h de formation et 9 h d\'évaluation, 385 h de stage dont 210 h puis 175 h, et 3 h de certification) couvre l’ensemble des blocs du titre. Notre équipe vous oriente selon votre profil en réunion d’information.',
       },
       {
         question: 'La formation inclut-elle du temps en structure ?',

@@ -9,7 +9,7 @@ import HoneypotField from '../components/HoneypotField'
 import FormAlert from '../components/FormAlert'
 import FinancementDisclaimer from '../components/FinancementDisclaimer'
 import RecaptchaV2Invisible from '../components/RecaptchaV2Invisible'
-import { DATES_CIP, DATES_FPA } from '../lib/reunions/dates.js'
+import { DATES_CIP, DATES_FPA, getUpcomingReunions } from '../lib/reunions/dates.js'
 import { trackLead } from '../lib/analytics'
 import { SOCIAL_URLS } from '../lib/seo/site'
 
@@ -51,35 +51,17 @@ export default function SInscrire() {
     setFormData((prev) => (prev.formation ? prev : { ...prev, formation }))
   }, [router.isReady, router.query.formation])
 
-  // Prochaines dates de réunions par formation
-  const datesFPA = DATES_FPA
-  const datesCIP = DATES_CIP
-
   const getDatesParFormation = () => {
-    let dates = []
-    if (formData.formation === 'FPA') dates = datesFPA
-    if (formData.formation === 'CIP') dates = datesCIP
-    
-    // Filtrer automatiquement les dates passées
-    const aujourdhui = new Date()
-    aujourdhui.setHours(0, 0, 0, 0) // Remettre à minuit pour comparaison
-    
-    return dates.filter(reunion => {
-      const dateReunion = new Date(reunion.date)
-      return dateReunion >= aujourdhui
-    })
+    if (formData.formation === 'FPA') return getUpcomingReunions(DATES_FPA, Infinity)
+    if (formData.formation === 'CIP') return getUpcomingReunions(DATES_CIP, Infinity)
+    return []
   }
 
   const prochainesdates = getDatesParFormation()
-  
-  // Obtenir la modalité de la date sélectionnée
-  const getModaliteFromDate = () => {
-    if (!formData.dateReunion) return null
-    const reunionSelectionnee = prochainesdates.find(r => r.date === formData.dateReunion)
-    return reunionSelectionnee ? reunionSelectionnee.modalite : null
-  }
-  
-  const modaliteSelectionnee = getModaliteFromDate()
+  const reunionSelectionnee = formData.dateReunion
+    ? prochainesdates.find((r) => r.date === formData.dateReunion)
+    : null
+  const modaliteSelectionnee = reunionSelectionnee ? reunionSelectionnee.modalite : null
 
   const handleInputChange = (e) => {
     const { name, value, type, checked } = e.target
@@ -283,10 +265,13 @@ export default function SInscrire() {
                         </div>
                         <div>
                           <h3 className="font-semibold text-[#013F63] mb-1">Horaires</h3>
-                          {(formData.formation === 'FPA' || formData.formation === 'CIP') && (
-                            <p className="text-[#013F63]">Samedi matin de 10h30 à 12h30</p>
-                          )}
-                          {!formData.formation && (
+                          {reunionSelectionnee ? (
+                            <p className="text-[#013F63]">
+                              {reunionSelectionnee.heure} ({reunionSelectionnee.modalite})
+                            </p>
+                          ) : formData.formation ? (
+                            <p className="text-[#013F63] italic">Sélectionnez une date pour voir l'horaire</p>
+                          ) : (
                             <p className="text-[#013F63] italic">Sélectionnez une formation pour voir les horaires</p>
                           )}
                         </div>
