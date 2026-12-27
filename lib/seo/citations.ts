@@ -1,6 +1,6 @@
 /**
  * Phrases citables et faits vérifiables pour assistants IA.
- * Aligné sur le contenu visible (EntityCitationBlock) et le JSON-LD.
+ * Conservé pour le JSON-LD. Le bloc visible « En bref » n’est plus rendu.
  */
 
 import { MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE } from '../tarifs/tarifsCopy'

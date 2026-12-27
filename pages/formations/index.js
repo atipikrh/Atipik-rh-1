@@ -2,8 +2,8 @@ import Link from 'next/link'
 import BrandSignals from '../../components/BrandSignals.js'
 import ServicePageSeoHead from '../../components/ServicePageSeoHead'
 import FormationFaqSection from '../../components/FormationFaqSection'
+import TestimonialsProof from '../../components/TestimonialsProof'
 import FormationStickyCta from '../../components/FormationStickyCta'
-import EntityCitationBlock from '../../components/EntityCitationBlock'
 import Image from 'next/image'
 import Header from '../../components/Header'
 import Footer from '../../components/Footer'
@@ -61,7 +61,6 @@ export default function FormationsIndex() {
                     Nous contacter
                   </Link>
                 </div>
-                <EntityCitationBlock pageId="formations-hub" />
               </div>
             </div>
           </section>
@@ -543,6 +542,7 @@ export default function FormationsIndex() {
             </div>
           </section>
 
+          <TestimonialsProof offer="formation" page="formations-hub" />
           <FormationFaqSection briefId="formations-hub" />
           <Footer />
           <FormationStickyCta href="/s-inscrire" label="Réunion d'information CIP / FPA" />

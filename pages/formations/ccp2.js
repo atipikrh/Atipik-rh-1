@@ -3,8 +3,8 @@ import BrandSignals from '../../components/BrandSignals.js'
 import ServicePageSeoHead from '../../components/ServicePageSeoHead'
 import FormationQuickAnswers from '../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../components/FormationLandingCtas'
-import FormationAdequation from '../../components/FormationAdequation'
 import FormationFaqSection from '../../components/FormationFaqSection'
+import TestimonialsProof from '../../components/TestimonialsProof'
 import FormationStickyCta from '../../components/FormationStickyCta'
 import FormationTarifSection from '../../components/FormationTarifSection'
 import { getCertifianteContactHref, getCertifianteReunionHref } from '../../lib/seo/certifiantesConfig'
@@ -1477,8 +1477,6 @@ export default function FormationCCP2() {
                   />
                 </div>
 
-                <FormationAdequation briefId="formation-ccp2" />
-
                 {/* Réunions d'information */}
                 <div className="bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl p-8 shadow-lg border-2 border-gray-300">
                   <div className="text-center">
@@ -1913,6 +1911,7 @@ export default function FormationCCP2() {
 
         </div>
 
+        <TestimonialsProof offer="cip" page="ccp2" />
         <FormationFaqSection briefId="formation-ccp2" />
         <FormationStickyCta href={REUNION_HREF} label="Participer à une réunion d'information" />
 

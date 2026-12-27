@@ -147,7 +147,7 @@ function buildActions({ briefId, variant, slug }) {
     {
       id: 'adequation',
       label: "Vérifier l'adéquation de mon projet",
-      href: '#adequation',
+      href: getCertifianteReunionHref(briefId),
       icon: CheckCircle,
     },
   ]

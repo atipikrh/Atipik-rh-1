@@ -5,7 +5,6 @@ import { useState } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import ServicePageSeoHead from '../components/ServicePageSeoHead'
-import EntityCitationBlock from '../components/EntityCitationBlock'
 import { getBriefById } from '../lib/seo/content-briefs'
 import { ChevronDown, Users, CreditCard, FileText, UserCheck } from 'lucide-react'
 
@@ -387,7 +386,6 @@ export default function Financement() {
                 Chaque situation professionnelle offre des possibilités de financement spécifiques<br className="hidden lg:block"/>
                 <span className="text-orange-500 font-bold">Découvrez celles qui vous correspondent</span>
               </p>
-              <EntityCitationBlock pageId="financement" />
             </div>
           </div>
         </section>

@@ -6,7 +6,6 @@ import { Clock } from 'lucide-react'
 import ServicePageSeoHead from '../components/ServicePageSeoHead'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
-import EntityCitationBlock from '../components/EntityCitationBlock'
 import FormationFaqSection from '../components/FormationFaqSection'
 import ActualitesSite from '../components/ActualitesSite'
 import { VISITE_CENTRE_VIDEO } from '../lib/seo/visiteCentreVideo'
@@ -470,7 +469,6 @@ export default function HomePage() {
                 Organisme certifié Qualiopi
               </a>
             </p>
-            <EntityCitationBlock pageId="accueil" />
           </div>
         </section>
 

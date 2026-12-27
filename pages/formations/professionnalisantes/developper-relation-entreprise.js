@@ -26,6 +26,7 @@ import {
 } from 'lucide-react'
 import Header from '../../../components/Header'
 import Footer from '../../../components/Footer'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import FormationProfessionnelleSeoHead from '../../../components/FormationProfessionnelleSeoHead'
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
@@ -717,6 +718,7 @@ export default function DevelopperRelationEntreprise() {
             </div>
           </section>
 
+          <TestimonialsProof offer="formation" page="courte-developper-relation-entreprise" />
           <Footer />
           <FormationStickyCta href={getFormationContactHref(SEO_SLUG)} label="Demander des informations" />
         </div>

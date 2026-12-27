@@ -3,7 +3,6 @@ import Header from './Header'
 import Footer from './Footer'
 import ServicePageSeoHead from './ServicePageSeoHead'
 import FormationFaqSection from './FormationFaqSection'
-import EntityCitationBlock from './EntityCitationBlock'
 import BrandSignals from './BrandSignals'
 import { getBriefById } from '../lib/seo/content-briefs'
 import { ensureBrand } from '../lib/seo/brandMeasures'
@@ -52,7 +51,6 @@ export default function LocalLandingPage({ briefId, children }) {
                 ))}
               </ul>
             )}
-            <EntityCitationBlock pageId={briefId} className="mb-8" />
             {children}
             {brief.internalLinks?.length > 0 && (
               <nav

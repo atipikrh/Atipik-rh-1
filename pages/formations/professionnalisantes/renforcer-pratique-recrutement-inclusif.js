@@ -26,6 +26,7 @@ import {
 } from 'lucide-react'
 import Header from '../../../components/Header'
 import Footer from '../../../components/Footer'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import GuideLeadCapture from '../../../components/GuideLeadCapture'
 import FormationProfessionnelleSeoHead from '../../../components/FormationProfessionnelleSeoHead'
 import FormationTarifSection from '../../../components/FormationTarifSection'
@@ -827,6 +828,7 @@ export default function RenforcerPratiqueRecrutementInclusif() {
             </div>
           </section>
 
+          <TestimonialsProof offer="formation" page="courte-renforcer-pratique-recrutement-inclusif" />
           <Footer />
           <FormationStickyCta href={getFormationContactHref(SEO_SLUG)} label="Demander des informations" />
         </div>

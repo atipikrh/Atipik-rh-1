@@ -3,8 +3,8 @@ import { CheckCircle, Clock, Phone, Users } from 'lucide-react'
 import ServicePageSeoHead from '../ServicePageSeoHead'
 import FormationQuickAnswers from '../FormationQuickAnswers'
 import FormationLandingCtas from '../FormationLandingCtas'
-import FormationAdequation from '../FormationAdequation'
 import FormationFaqSection from '../FormationFaqSection'
+import TestimonialsProof from '../TestimonialsProof'
 import BrandSignals from '../BrandSignals'
 import FormationStickyCta from '../FormationStickyCta'
 import FormationTarifSection from '../FormationTarifSection'
@@ -198,8 +198,6 @@ export default function FpaCcpPage({ moduleId }) {
             contactHref={contactHref}
           />
 
-          <FormationAdequation briefId={ccpModule.briefId} />
-
           {/* CTA candidature */}
           <section id="dates" className="pt-2 pb-8 scroll-mt-24">
             <div className="container mx-auto px-4">
@@ -248,6 +246,7 @@ export default function FpaCcpPage({ moduleId }) {
           </section>
         </div>
 
+        <TestimonialsProof offer="fpa" page="fpa-ccp" />
         <FormationFaqSection briefId={ccpModule.briefId} />
         <FormationStickyCta href={reunionHref} label="Participer à une réunion d'information" />
 

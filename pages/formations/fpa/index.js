@@ -4,9 +4,8 @@ import ServicePageSeoHead from '../../../components/ServicePageSeoHead'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
 import SatelliteNav from '../../../components/SatelliteNav'
-import FormationAdequation from '../../../components/FormationAdequation'
 import FormationFaqSection from '../../../components/FormationFaqSection'
-import EntityCitationBlock from '../../../components/EntityCitationBlock'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import FormationStickyCta from '../../../components/FormationStickyCta'
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import { getCertifianteContactHref, getCertifianteReunionHref } from '../../../lib/seo/certifiantesConfig'
@@ -454,7 +453,6 @@ export default function FormationFPA() {
                   Devenez <strong>formateur certifié</strong> et accompagnez la montée en compétences
                 </p>
               </div>
-              <EntityCitationBlock pageId="formation-fpa" />
               <FormationQuickAnswers briefId="formation-fpa" />
               <FormationLandingCtas briefId="formation-fpa" />
               <SatelliteNav
@@ -1434,8 +1432,6 @@ export default function FormationFPA() {
                   </div>
                 </div>
 
-                <FormationAdequation briefId="formation-fpa" />
-
                 {/* Réunions d'information */}
                 <div className="bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl p-8 shadow-lg border-2 border-gray-300">
                   <div className="text-center">
@@ -1788,6 +1784,7 @@ export default function FormationFPA() {
 
         </div>
 
+        <TestimonialsProof offer="fpa" page="fpa" />
         <FormationFaqSection briefId="formation-fpa" />
         <FormationStickyCta href={REUNION_HREF} label="Participer à une réunion d'information" />
 

@@ -6,8 +6,8 @@ import { useIsClient, useIsMobile } from '../../hooks/useClientViewport'
 import Header from '../../components/Header'
 import Footer from '../../components/Footer'
 import ServicePageSeoHead from '../../components/ServicePageSeoHead'
-import EntityCitationBlock from '../../components/EntityCitationBlock'
 import FormationFaqSection from '../../components/FormationFaqSection'
+import TestimonialsProof from '../../components/TestimonialsProof'
 import FormationStickyCta from '../../components/FormationStickyCta'
 import SatelliteNav from '../../components/SatelliteNav'
 import { MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE, TARIF_SELON_PROFIL_COMPLET } from '../../lib/tarifs/tarifsCopy'
@@ -424,7 +424,6 @@ export default function VAE() {
                   Premier entretien VAE
                 </Link>
               </div>
-              <EntityCitationBlock pageId="vae" />
               <SatelliteNav
                 links={[
                   { href: '/vae/titre-cip', label: 'VAE du titre CIP' },
@@ -1534,6 +1533,7 @@ export default function VAE() {
             </div>
           </section>
 
+          <TestimonialsProof offer="vae" page="vae" />
           <FormationFaqSection briefId="vae" />
           <Footer />
 

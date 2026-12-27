@@ -9,7 +9,6 @@ import Footer from '../components/Footer'
 import HoneypotField from '../components/HoneypotField'
 import FormAlert from '../components/FormAlert'
 import RecaptchaV3Script from '../components/RecaptchaV3Script'
-import EntityCitationBlock from '../components/EntityCitationBlock'
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle, Calendar, Facebook, Instagram, Linkedin } from 'lucide-react'
 import { getRecaptchaToken } from '../lib/recaptcha'
 import {
@@ -247,9 +246,6 @@ function ContactPage({ hasQueryFromServer, initialQuery }) {
                 {' '}
                 <span className="text-orange-500 font-medium">et découvrir les solutions qui vous correspondent.</span>
               </p>
-              <div className="mt-8">
-                <EntityCitationBlock pageId="contact" />
-              </div>
             </div>
 
             {/* Grille Contact */}

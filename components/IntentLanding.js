@@ -3,6 +3,7 @@ import Header from './Header'
 import Footer from './Footer'
 import ServicePageSeoHead from './ServicePageSeoHead'
 import FormationFaqSection from './FormationFaqSection'
+import TestimonialsProof from './TestimonialsProof'
 import BrandSignals from './BrandSignals'
 import { getBriefById } from '../lib/seo/content-briefs'
 import { ensureBrand } from '../lib/seo/brandMeasures'
@@ -56,6 +57,9 @@ export default function IntentLanding({ briefId }) {
             ) : null}
           </div>
         </main>
+        {briefId === 'vae-titre-cip' || briefId === 'vae-titre-fpa' ? (
+          <TestimonialsProof offer="vae" page={briefId} />
+        ) : null}
         <FormationFaqSection briefId={briefId} />
         <Footer />
       </div>

@@ -5,6 +5,7 @@ import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
 import Header from '../../../components/Header'
 import Footer from '../../../components/Footer'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import GuideLeadCapture from '../../../components/GuideLeadCapture'
 import FormationProfessionnelleSeoHead from '../../../components/FormationProfessionnelleSeoHead'
 import FormationTarifSection from '../../../components/FormationTarifSection'
@@ -799,6 +800,7 @@ export default function IntelligenceArtificielleAccompagnement() {
             </div>
           </section>
 
+          <TestimonialsProof offer="formation" page="courte-intelligence-artificielle-accompagnement" />
           <Footer />
           <FormationStickyCta href={getFormationContactHref(SEO_SLUG)} label="Demander des informations" />
         </div>

@@ -5,8 +5,8 @@ import Image from 'next/image'
 import { useState } from 'react'
 import Header from '../../../components/Header'
 import Footer from '../../../components/Footer'
-import EntityCitationBlock from '../../../components/EntityCitationBlock'
 import FormationFaqSection from '../../../components/FormationFaqSection'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import ServicePageSeoHead from '../../../components/ServicePageSeoHead'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
@@ -136,9 +136,6 @@ export default function FormationsCourtesProfessionnalisantes() {
                   </Link>
                   .
                 </p>
-                <div className="mt-8">
-                  <EntityCitationBlock pageId="formations-professionnalisantes-hub" />
-                </div>
               </div>
               <FormationQuickAnswers variant="hub" />
               <FormationLandingCtas variant="hub" />
@@ -423,6 +420,7 @@ export default function FormationsCourtesProfessionnalisantes() {
             </div>
           </section>
 
+          <TestimonialsProof offer="formation" page="courtes-hub" />
           <FormationFaqSection briefId="formations-professionnalisantes-hub" />
           <Footer />
           <FormationStickyCta href="/contact" label="Demander des informations" />

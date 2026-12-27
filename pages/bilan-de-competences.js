@@ -6,11 +6,11 @@ import Link from 'next/link';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import ServicePageSeoHead from '../components/ServicePageSeoHead';
-import EntityCitationBlock from '../components/EntityCitationBlock';
 import { TARIF_SELON_PROFIL_COMPLET } from '../lib/tarifs/tarifsCopy';
 import { BILAN_ACCES_REGION } from '../lib/seo/citations';
 import FormationFaqSection from '../components/FormationFaqSection';
 import FormationStickyCta from '../components/FormationStickyCta';
+import TestimonialsProof from '../components/TestimonialsProof';
 
 import { 
   Award, 
@@ -18,7 +18,6 @@ import {
   Shield, 
   CheckCircle, 
   ArrowRight,
-  Star,
   ChevronDown,
   ChevronUp,
   MapPin,
@@ -114,11 +113,6 @@ export default function BilanCompetences() {
             </div>
           </div>
           
-          {/* Définition citables */}
-          <div className="max-w-4xl mx-auto mb-12">
-            <EntityCitationBlock pageId="bilan-competences-local" />
-          </div>
-
           {/* Section Programme de Formation */}
           <section className="pt-12 pb-8">
             <div className="container mx-auto px-4">
@@ -855,95 +849,7 @@ export default function BilanCompetences() {
 
 
 
-      {/* Témoignages */}
-        <section className="py-8">
-        <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl lg:text-4xl font-bold text-[#013F63] mb-3 leading-tight">
-                Découvrez <span className="text-orange-500 font-brittany text-4xl lg:text-5xl">les témoignages</span> de ceux qui ont franchi le pas
-              </h2>
-            </div>
-
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="relative group h-full">
-                <div className="absolute -inset-2 bg-gradient-to-r from-blue-200 to-blue-300 rounded-2xl blur-lg opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-                <div className="relative bg-white rounded-2xl p-6 shadow-lg border border-gray-100 group-hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
-                  <div className="flex gap-1 mb-3">
-                    {[1,2,3,4,5].map((star) => (
-                      <Star key={star} className="w-4 h-4 text-orange-500 fill-current" />
-                    ))}
-                  </div>
-                  <p className="text-[#013F63] mb-4 italic text-sm leading-relaxed flex-grow">
-                    "Excellent accompagnement en bilan de compétences. Vanessa est une 
-                    personne très humaine et à l'écoute. Ma reconversion est en cours grâce à 
-                    ses conseils et sa connaissance des différents dispositifs possibles. 
-                    Je recommande ses services et y reviendrai moi-même au besoin."
-                  </p>
-                  <div className="flex items-center mt-auto">
-                    <div className="w-10 h-10 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm">
-                      A
-                    </div>
-                    <div className="ml-3">
-                      <div className="font-semibold text-[#013F63] text-sm">Anissa Bouderbal</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative group h-full">
-                <div className="absolute -inset-2 bg-gradient-to-r from-blue-200 to-blue-300 rounded-2xl blur-lg opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-                <div className="relative bg-white rounded-2xl p-6 shadow-lg border border-gray-100 group-hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
-                  <div className="flex gap-1 mb-3">
-                    {[1,2,3,4,5].map((star) => (
-                      <Star key={star} className="w-4 h-4 text-orange-500 fill-current" />
-                    ))}
-                  </div>
-                  <p className="text-[#013F63] mb-4 italic text-sm leading-relaxed flex-grow">
-                    "J'ai fait un bilan de compétences avec Vanessa, je suis très satisfaite de ce 
-                    bilan qui m'a énormément aidé. Vanessa est à l'écoute et disponible, elle sait 
-                    valoriser les parcours et les personnes et guider sans rien imposer. Je 
-                    recommande les yeux fermés."
-                  </p>
-                  <div className="flex items-center mt-auto">
-                    <div className="w-10 h-10 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm">
-                      A
-                    </div>
-                    <div className="ml-3">
-                      <div className="font-semibold text-[#013F63] text-sm">Anastasia Roch</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="relative group h-full">
-                <div className="absolute -inset-2 bg-gradient-to-r from-blue-200 to-blue-300 rounded-2xl blur-lg opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-                <div className="relative bg-white rounded-2xl p-6 shadow-lg border border-gray-100 group-hover:shadow-xl transition-shadow duration-300 h-full flex flex-col">
-                  <div className="flex gap-1 mb-3">
-                    {[1,2,3,4,5].map((star) => (
-                      <Star key={star} className="w-4 h-4 text-orange-500 fill-current" />
-                    ))}
-                  </div>
-                  <p className="text-[#013F63] mb-4 italic text-sm leading-relaxed flex-grow">
-                    "Une superbe expérience, un bilan de compétences réalisé avec beaucoup de 
-                    patience et d'empathie de la part de Vanessa. Elle m'a aidé à ouvrir les yeux 
-                    sur mes compétence, mes axes d'amélioration, à trouver le métier idéal et qui 
-                    me correspond pour ma reconversion. Je recommande ce cabinet à 200%"
-                  </p>
-                  <div className="flex items-center mt-auto">
-                    <div className="w-10 h-10 bg-gradient-to-r from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold text-sm">
-                      M
-                    </div>
-                    <div className="ml-3">
-                      <div className="font-semibold text-[#013F63] text-sm">Mathilde Mahé</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <TestimonialsProof offer="bilan" page="bilan" />
 
       {/* Données ATIPIK RH */}
       <section className="py-16">

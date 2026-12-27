@@ -3,9 +3,8 @@ import BrandSignals from '../../../components/BrandSignals.js'
 import ServicePageSeoHead from '../../../components/ServicePageSeoHead'
 import FormationQuickAnswers from '../../../components/FormationQuickAnswers'
 import FormationLandingCtas from '../../../components/FormationLandingCtas'
-import FormationAdequation from '../../../components/FormationAdequation'
 import FormationFaqSection from '../../../components/FormationFaqSection'
-import EntityCitationBlock from '../../../components/EntityCitationBlock'
+import TestimonialsProof from '../../../components/TestimonialsProof'
 import FormationStickyCta from '../../../components/FormationStickyCta'
 import FormationTarifSection from '../../../components/FormationTarifSection'
 import { getCertifianteContactHref, getCertifianteReunionHref } from '../../../lib/seo/certifiantesConfig'
@@ -457,7 +456,6 @@ export default function FormationCIP() {
                 </p>
               </div>
               <FormationLandingCtas briefId="formation-cip" />
-              <EntityCitationBlock pageId="formation-cip" />
               <FormationQuickAnswers briefId="formation-cip" />
               <SatelliteNav
                 links={[
@@ -1612,8 +1610,6 @@ export default function FormationCIP() {
                   </a>
                 </div>
 
-                <FormationAdequation briefId="formation-cip" />
-
                 {/* Réunions d'information */}
                 <div className="bg-gradient-to-r from-blue-50 to-orange-50 rounded-2xl p-8 shadow-lg border-2 border-gray-300">
                   <div className="text-center">
@@ -2048,6 +2044,7 @@ export default function FormationCIP() {
 
         </div>
 
+        <TestimonialsProof offer="cip" page="cip" />
         <FormationFaqSection briefId="formation-cip" />
         <FormationStickyCta href={REUNION_HREF} label="Participer à une réunion d'information" />
 
