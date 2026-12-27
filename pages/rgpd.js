@@ -152,7 +152,7 @@ export default function RGPD() {
                   <ul className="list-disc pl-6 text-gray-700 mb-3">
                     <li><strong>Brevo</strong> : plateforme d'emailing et de gestion des formulaires (données hébergées au sein de l'Union européenne) ;</li>
                     <li><strong>Make</strong> : outil d'automatisation des flux de données ;</li>
-                    <li><strong>Google Workspace</strong> : solution utilisée pour l'hébergement de certaines données internes et la gestion des e-mails.</li>
+                    <li><strong>Microsoft 365</strong> : solution utilisée pour l'hébergement de certaines données internes et la gestion des e-mails.</li>
                   </ul>
                   <p className="text-gray-700">
                     Ces prestataires mettent en œuvre des mesures de sécurité appropriées et s'engagent à respecter les exigences du Règlement Général sur la Protection des Données (RGPD).
