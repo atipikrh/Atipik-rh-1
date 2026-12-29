@@ -13,6 +13,8 @@ import { getCertifianteGeoByBrief } from '../lib/seo/certifiantesConfig.js'
 import { RAFAEL_CAP_FPA } from '../lib/seo/rafaelCapFpa'
 import { ORGANIZATION, SIRET } from '../lib/seo/site'
 import { ENTITY_CITATION, getCitationByPage } from '../lib/seo/citations'
+import { VAE_H1, VAE_OFFRE_CIP, VAE_OFFRE_FPA } from '../lib/seo/vaeOffre.js'
+import { VAE_SUPPORT_CIP, VAE_SUPPORT_FPA } from '../lib/seo/vaeSupports.js'
 
 const PROSPECT_SAMPLES = [
   'je veux devenir conseiller insertion',
@@ -150,8 +152,14 @@ function main() {
   if (RAFAEL_CAP_FPA.resume.includes('6 500')) {
     errors.push('La fiche FPA Rafael ne doit pas reprendre 6 500 €')
   }
-  if (!RAFAEL_CAP_FPA.session.libelle.includes('en cours')) {
-    errors.push('La session FPA Rafael doit indiquer que la date est en cours')
+  if (
+    !RAFAEL_CAP_FPA.session.libelle.includes('4 mai 2027') ||
+    !RAFAEL_CAP_FPA.session.libelle.includes('26 novembre 2027')
+  ) {
+    errors.push('La session FPA Rafael doit reprendre les dates publiées du 4 mai au 26 novembre 2027')
+  }
+  if (RAFAEL_CAP_FPA.session.libelle.includes('en cours')) {
+    errors.push('La session FPA Rafael ne doit plus indiquer une date en cours de finalisation')
   }
   if (RAFAEL_CAP_FPA.resume.includes('avril 2027')) {
     errors.push('La fiche FPA Rafael ne doit pas figer avril 2027')
@@ -183,6 +191,19 @@ function main() {
   }
   if (!getBriefById('accueil')) {
     errors.push('Brief accueil manquant')
+  }
+
+  const briefVae = getBriefById('vae')
+  const briefVaeCip = getBriefById('vae-titre-cip')
+  const briefVaeFpa = getBriefById('vae-titre-fpa')
+  if (briefVae?.h1 !== VAE_H1) {
+    errors.push('Le H1 VAE doit venir de vaeOffre.js')
+  }
+  if (briefVaeCip?.metaTitle !== VAE_OFFRE_CIP.metaTitle || briefVaeFpa?.metaTitle !== VAE_OFFRE_FPA.metaTitle) {
+    errors.push('Les metaTitle VAE satellites doivent reprendre les tarifs de vaeOffre.js')
+  }
+  if (VAE_SUPPORT_CIP.tarif !== VAE_OFFRE_CIP.tarifPublic || VAE_SUPPORT_FPA.tarif !== VAE_OFFRE_FPA.tarifPublic) {
+    errors.push('Les supports VAE doivent reprendre les tarifs de vaeOffre.js')
   }
 
   if (errors.length) {

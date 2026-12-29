@@ -18,6 +18,15 @@ describe('préremplissage contact', () => {
     assert.equal(prefill.formationCourte, '')
   })
 
+  it('préremplit le message de faisabilité VAE', () => {
+    const prefill = buildContactPrefill({
+      sujet: 'vae',
+      message: 'Je souhaite vérifier la faisabilité de ma VAE.',
+    })
+    assert.equal(prefill.sujet, 'vae')
+    assert.equal(prefill.message, 'Je souhaite vérifier la faisabilité de ma VAE.')
+  })
+
   it('mappe une formation courte et le message', () => {
     const form = initialContactForm({
       sujet: 'formation-courte',

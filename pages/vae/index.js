@@ -11,6 +11,19 @@ import TestimonialsProof from '../../components/TestimonialsProof'
 import FormationStickyCta from '../../components/FormationStickyCta'
 import SatelliteNav from '../../components/SatelliteNav'
 import { MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE, TARIF_SELON_PROFIL_COMPLET } from '../../lib/tarifs/tarifsCopy'
+import {
+  VAE_CTA_PRINCIPAL,
+  getVaeContactHref,
+  getVaeFaisabiliteHref,
+  getVaeRappelHref,
+} from '../../lib/seo/vaeCtas'
+import {
+  VAE_DUREE,
+  VAE_H1,
+  VAE_OFFRE_CIP,
+  VAE_OFFRE_FPA,
+  VAE_PROMESSE,
+} from '../../lib/seo/vaeOffre'
 import { 
   Users, 
   Target, 
@@ -271,10 +284,21 @@ export default function VAE() {
     setCurrentStatIndex((prev) => Math.max(prev - 1, 0))
   }
 
+  const etapesParcours = [
+    "Analyse de votre situation et de votre projet professionnel",
+    "Vérification de la faisabilité de votre démarche VAE",
+    "Choix ou confirmation de la certification visée (CIP ou FPA)",
+    "Constitution du dossier de faisabilité",
+    "Accompagnement dans la rédaction du dossier de validation",
+    "Préparation à l’entretien et au passage devant le jury",
+    "Analyse des suites en cas de validation partielle",
+    "Orientation vers une formation complémentaire lorsque cela est nécessaire",
+  ]
+
   const etapesAccompagnement = [
     {
       id: 1,
-      titre: "Accueil et contractualisation",
+      titre: "Analyse de votre situation et de votre projet",
       sousTitre: "Définir votre projet VAE",
       duree: "Étape préliminaire",
       objectifs: [
@@ -293,8 +317,8 @@ export default function VAE() {
     },
     {
       id: 2,
-      titre: "Élaboration du dossier de faisabilité",
-      sousTitre: "Identifier vos compétences acquises",
+      titre: "Dossier de faisabilité",
+      sousTitre: "Vérifier la faisabilité et identifier vos compétences",
       duree: "Phase d'analyse",
       objectifs: [
         "Explorer les expériences du candidat (exploration du CV)",
@@ -310,7 +334,7 @@ export default function VAE() {
     },
     {
       id: 3,
-      titre: "Élaboration du dossier de validation",
+      titre: "Dossier de validation",
       sousTitre: "Construire votre dossier professionnel",
       duree: "Phase de rédaction intensive",
       objectifs: [
@@ -329,8 +353,8 @@ export default function VAE() {
     },
     {
       id: 4,
-      titre: "Préparation à l'entretien devant le jury",
-      sousTitre: "Se préparer à la soutenance",
+      titre: "Préparation au jury",
+      sousTitre: "Se préparer à l’entretien et à la soutenance",
       duree: "Phase de préparation finale",
       objectifs: [
         "Aider à la construction d'un argumentaire",
@@ -345,8 +369,8 @@ export default function VAE() {
     },
     {
       id: 5,
-      titre: "Entretien post jury",
-      sousTitre: "Accompagnement après la décision",
+      titre: "Validation partielle et suites du parcours",
+      sousTitre: "Analyser la décision du jury et préparer la suite",
       duree: "Suivi personnalisé",
       objectifs: [
         "Aider à la compréhension du Procès-Verbal ou relevé de décisions et définition du parcours post-jury en cas de validation partielle ou de non-validation (identification d'autres expériences professionnelles ou modules de formation)"
@@ -364,7 +388,7 @@ export default function VAE() {
     {
       id: 'fpa',
       titreCertif: 'Titre Professionnel FPA',
-      prix: '2 850',
+      prix: VAE_OFFRE_FPA.prixAffiche,
       headerWrapperClass: 'bg-accent-300 text-[#013F63]',
       niveauClass: 'text-accent-500',
       niveauLigneClass: 'text-[#013F63]',
@@ -375,7 +399,7 @@ export default function VAE() {
     {
       id: 'cip',
       titreCertif: 'Titre Professionnel CIP',
-      prix: '2 950',
+      prix: VAE_OFFRE_CIP.prixAffiche,
       headerWrapperClass: 'bg-[#013F63]',
       niveauClass: 'text-white',
       niveauLigneClass: 'text-accent-500',
@@ -408,21 +432,50 @@ export default function VAE() {
             <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] mb-4 leading-tight tracking-tight text-center">
-                <span className="font-brittany text-3xl lg:text-5xl text-accent-500">VAE</span>
-                {' '}— titres CIP et FPA à Lormont
-                <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
-</h1>
+                {VAE_H1}
+              </h1>
+              <p className="text-base lg:text-lg font-semibold text-[#013F63] mb-4">
+                Titres CIP (RNCP 37274) et FPA (RNCP 37275) à Lormont, près de Bordeaux
+              </p>
 <BrandSignals showLeadH2={false} />
-              <p className="text-lg text-[#013F63] leading-relaxed font-light max-w-3xl mx-auto mb-8">
-                Valorisez votre expérience professionnelle et obtenez une certification reconnue
+              <p className="text-lg text-[#013F63] leading-relaxed font-medium max-w-3xl mx-auto mb-4">
+                {VAE_PROMESSE}
+              </p>
+              <div className="space-y-3 text-base lg:text-lg text-[#013F63] leading-relaxed font-light max-w-3xl mx-auto mb-8">
+                <p>
+                  Vous souhaitez faire reconnaître votre expérience professionnelle par une certification ? ATIPIK RH vous accompagne dans votre démarche de Validation des acquis de l’expérience — VAE, de l’analyse de votre projet jusqu’à l’entretien devant le jury.
                 </p>
-              <div className="mb-8 flex flex-col sm:flex-row gap-3 justify-center">
+                <p>
+                  Notre accompagnement permet de vérifier la faisabilité de votre démarche, de choisir ou confirmer la certification adaptée — titre CIP ou titre FPA —, puis de construire progressivement votre dossier de faisabilité et votre dossier de validation.
+                </p>
+              </div>
+              <div className="mb-4 flex flex-col sm:flex-row gap-3 justify-center">
                 <Link
-                  href="/contact?sujet=vae"
+                  href={getVaeContactHref()}
                   className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-[#013F63] text-white font-semibold hover:bg-[#012a4a] transition-colors"
                 >
-                  Premier entretien VAE
+                  {VAE_CTA_PRINCIPAL}
                 </Link>
+              </div>
+              <div className="mb-8 flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
+                <Link
+                  href={getVaeFaisabiliteHref()}
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold hover:bg-[#013F63] hover:text-white transition-colors"
+                >
+                  Vérifier la faisabilité de ma VAE
+                </Link>
+                <Link
+                  href={getVaeRappelHref()}
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold hover:bg-[#013F63] hover:text-white transition-colors"
+                >
+                  Être rappelé par un conseiller
+                </Link>
+                <a
+                  href="#etapes"
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full border-2 border-orange-500 text-orange-600 font-semibold hover:bg-orange-500 hover:text-white transition-colors"
+                >
+                  Découvrir l’accompagnement VAE
+                </a>
               </div>
               <SatelliteNav
                 links={[
@@ -434,7 +487,7 @@ export default function VAE() {
           </div>
         </section>
 
-        {/* Section Contexte - Style carte */}
+        {/* Proposition de valeur */}
         <section className="py-2">
             <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
@@ -442,7 +495,7 @@ export default function VAE() {
               <div className="bg-white rounded-3xl p-8 shadow-xl border-2 border-[#013F63]">
                 <div className="space-y-4 text-[#013F63] text-lg leading-relaxed text-center">
                   <p>
-                    Dans un contexte de valorisation de l'expérience professionnelle et de reconnaissance des compétences, la VAE (Validation des Acquis de l'Expérience) représente une opportunité unique pour transformer votre parcours en certification officielle. Un accompagnement structuré maximise vos chances de réussite et vous guide dans cette démarche administrative et personnelle complexe.
+                    ATIPIK RH ne vous accompagne pas uniquement dans la rédaction d’un dossier. Nous vous aidons à construire un parcours VAE cohérent, depuis la définition du projet jusqu’aux suites de la décision du jury.
                   </p>
                 </div>
                 
@@ -453,13 +506,42 @@ export default function VAE() {
                 
                 <div className="text-accent-500 font-bold text-xl leading-relaxed text-center">
                   <p>
-                    La VAE constitue un outil de valorisation de l'expérience, qui transforme votre parcours en certification officielle !
+                    {VAE_PROMESSE}
                   </p>
                 </div>
               </div>
               </div>
             </div>
           </section>
+
+        {/* Les étapes de l’accompagnement — visibles dès le haut de page */}
+        <section className="py-12" id="etapes">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="text-center mb-8">
+                <h2 className="text-2xl lg:text-3xl font-bold text-[#013F63] mb-4 leading-tight">
+                  Les étapes de l’accompagnement
+                </h2>
+                <p className="text-lg text-[#013F63] leading-relaxed font-light max-w-3xl mx-auto">
+                  Un accompagnement VAE complet, du projet jusqu’à la préparation au jury et aux suites d’une validation partielle.
+                </p>
+              </div>
+              <ol className="grid gap-3 sm:grid-cols-2">
+                {etapesParcours.map((etape, index) => (
+                  <li
+                    key={etape}
+                    className="flex items-start gap-3 bg-white rounded-2xl p-4 shadow-md border border-muted-blue-200"
+                  >
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-[#013F63] text-white text-sm font-bold flex items-center justify-center">
+                      {index + 1}
+                    </span>
+                    <span className="text-[#013F63] text-sm lg:text-base leading-relaxed pt-1">{etape}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </section>
 
         {/* Section Programme de Formation */}
         <section className="py-12">
@@ -501,7 +583,7 @@ export default function VAE() {
                         <p className="font-semibold mb-0.5 text-base">Durée :</p>
                         <div className="text-neutral-100 text-sm space-y-1.5">
                           <p>
-                            <span className="font-semibold text-white">Jusqu'à 30 heures</span>
+                            <span className="font-semibold text-white">{VAE_DUREE.replace(' de face à face', '')}</span>
                           </p>
                           <p className="text-neutral-100 text-xs pt-0.5">
                             (hors dossier de faisabilité et acte formatif type SST ou AFGSU)
@@ -547,7 +629,7 @@ export default function VAE() {
                     {openEtapes['public'] && (
                       <div className="p-4 border-t border-muted-blue-200">
                         <p className="text-[#013F63] text-sm leading-relaxed">
-                          Notre accompagnement VAE est exclusiement dédié aux professionels de l'insertion et de la formation : Quelle que soit votre situation ( salarié, demandeur d'emploi, indépendant ou bénévole), nous vous accompagnons pour faire reconnaître officiellement  vos compétences terrain.
+                          Notre accompagnement VAE est exclusivement dédié aux professionnels de l'insertion et de la formation. Quelle que soit votre situation (salarié, demandeur d'emploi, indépendant ou bénévole), nous vous accompagnons pour faire reconnaître officiellement vos compétences terrain.
                         </p>
                               </div>
                             )}
@@ -896,7 +978,7 @@ export default function VAE() {
                                 </div>
                                 <div className="flex-1">
                                   <p className="text-[#013F63] text-sm leading-relaxed font-medium">
-                                    Entretien post jury
+                                    Suites du jury, y compris en cas de validation partielle
                                   </p>
                                 </div>
                               </div>
@@ -1023,7 +1105,7 @@ export default function VAE() {
 
                     <div className="flex items-center justify-center gap-2 mb-4">
                       <Clock className="w-5 h-5 text-[#013F63]" />
-                      <span className="text-[#013F63] font-medium">Jusqu&apos;à 30 heures de face à face</span>
+                      <span className="text-[#013F63] font-medium">{VAE_DUREE}</span>
                     </div>
 
                     <Link
@@ -1069,14 +1151,14 @@ export default function VAE() {
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link
-                      href="/contact"
+                      href={getVaeContactHref()}
                       className="inline-flex items-center gap-2 px-6 py-3 bg-[#013F63] hover:bg-[#012a4a] text-white font-semibold rounded-full transition-colors"
                     >
                       <Mail className="w-4 h-4" />
-                      Nous contacter
+                      {VAE_CTA_PRINCIPAL}
                     </Link>
                     <a
-                      href="https://vae.gouv.fr/espace-candidat/" 
+                      href="https://www.francevae.fr"
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-6 py-3 border-2 border-[#013F63] text-[#013F63] hover:bg-[#013F63] hover:text-white font-semibold rounded-full transition-colors"
@@ -1091,17 +1173,17 @@ export default function VAE() {
             </div>
           </section>
 
-        {/* Section Étapes de l'accompagnement */}
-        <section className="py-16" id="etapes">
+        {/* Détail des 5 phases d'accompagnement */}
+        <section className="py-16" id="detail-accompagnement">
           <div className="container mx-auto px-4">
             <div className="max-w-7xl mx-auto">
               
               <div className="text-center mb-12">
                 <h2 className="text-3xl lg:text-4xl font-bold text-[#013F63] mb-4 leading-tight">
-                  Les étapes de notre <span className="text-accent-500 font-brittany text-5xl lg:text-6xl">accompagnement</span>
+                  Le détail de notre <span className="text-accent-500 font-brittany text-5xl lg:text-6xl">accompagnement</span>
                 </h2>
                 <p className="text-lg text-[#013F63] leading-relaxed font-light max-w-3xl mx-auto">
-                  Un parcours structuré en 5 étapes pour maximiser vos chances de réussite
+                  Dossier de faisabilité, dossier de validation, préparation au jury et suites en cas de validation partielle
                 </p>
               </div>
 
@@ -1429,12 +1511,12 @@ export default function VAE() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/contact" className="inline-flex px-8 py-4 rounded-full bg-[#013F63] hover:bg-[#012a4a] text-white font-semibold shadow-lg transition text-lg hover:scale-105">
-                  Nous contacter
+                <Link href={getVaeContactHref()} className="inline-flex px-8 py-4 rounded-full bg-[#013F63] hover:bg-[#012a4a] text-white font-semibold shadow-lg transition text-lg hover:scale-105">
+                  {VAE_CTA_PRINCIPAL}
                 </Link>
-                <a href="tel:0783019955" className="inline-flex px-8 py-4 rounded-full border-2 border-[#013F63] text-[#013F63] hover:bg-[#013F63] hover:text-white font-semibold transition text-lg">
-                  07 83 01 99 55
-                </a>
+                <Link href={getVaeRappelHref()} className="inline-flex px-8 py-4 rounded-full border-2 border-[#013F63] text-[#013F63] hover:bg-[#013F63] hover:text-white font-semibold transition text-lg">
+                  Être rappelé par un conseiller
+                </Link>
                 </div>
               </div>
             </div>
@@ -1538,14 +1620,14 @@ export default function VAE() {
           <Footer />
 
           <div className="hidden md:block fixed bottom-6 left-6 z-50">
-            <Link href="/contact?sujet=vae">
+            <Link href={getVaeContactHref()}>
               <button className="bg-orange-500 hover:bg-[#013F63] text-white font-medium px-4 py-3 rounded-full transition-all duration-300 text-xs shadow-xl hover:shadow-2xl leading-tight text-center">
-                <div>Premier entretien</div>
-                <div>gratuit & sans engagement</div>
+                <div>Parler de mon</div>
+                <div>projet VAE</div>
               </button>
             </Link>
           </div>
-          <FormationStickyCta href="/contact?sujet=vae" label="Premier entretien VAE gratuit" />
+          <FormationStickyCta href={getVaeContactHref()} label={VAE_CTA_PRINCIPAL} />
         </div>
       </div>
     </>

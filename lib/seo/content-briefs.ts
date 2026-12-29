@@ -6,6 +6,12 @@ import {
 } from '../tarifs/tarifsCopy'
 import type { ContentBrief } from './types'
 import { BILAN_ACCES_REGION } from './citations'
+import {
+  VAE_DUREE,
+  VAE_H1,
+  VAE_OFFRE_CIP,
+  VAE_OFFRE_FPA,
+} from './vaeOffre.js'
 
 /** Ajoute la mention légale financement aux réponses FAQ concernées. */
 function faqFinancement(answer: string): string {
@@ -902,13 +908,20 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'reconversion-bordeaux',
     serpSnapshotId: 'serp-reconversion-bordeaux',
     pageType: 'cluster',
-    h1: 'VAE des titres CIP et FPA à Lormont',
-    metaTitle: 'VAE CIP et FPA à Bordeaux | dès 2 850 € | Atipik RH',
+    h1: VAE_H1,
+    metaTitle: 'Accompagnement VAE à Lormont | ATIPIK RH',
     metaDescription:
-      'VAE des titres CIP et FPA à Lormont, près de Bordeaux. Premier entretien gratuit, 2 950 € ou 2 850 €, frais de certification inclus.',
+      'ATIPIK RH vous accompagne dans votre parcours VAE : faisabilité, certification, dossiers, préparation au jury et suites de votre parcours.',
     recommendedSlug: '/vae',
-    primaryKeywords: ['VAE Lormont', 'validation acquis expérience Bordeaux'],
-    longTailKeywords: [],
+    primaryKeywords: ['accompagnement VAE', 'VAE Lormont'],
+    longTailKeywords: [
+      'dossier de faisabilité VAE',
+      'dossier de validation VAE',
+      'préparation au jury VAE',
+      'validation partielle VAE',
+      'accompagnement VAE CIP',
+      'accompagnement VAE FPA',
+    ],
     intent: 'commercial',
     personas: ['reconversion-40plus', 'salarie-evolution'],
     faq: [
@@ -922,7 +935,18 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Atipik RH accompagne-t-il la VAE ?',
-        answer: 'Oui — renseignez-vous sur les certifications concernées et le calendrier.',
+        answer:
+          'Oui. ATIPIK RH propose un accompagnement VAE complet à Lormont pour les titres CIP (RNCP 37274) et FPA (RNCP 37275) : faisabilité, dossiers, préparation au jury et suites du parcours.',
+      },
+      {
+        question: 'Comment se déroule le dossier de faisabilité VAE ?',
+        answer:
+          'Le dossier de faisabilité sert à vérifier que votre expérience correspond au titre visé. ATIPIK RH vous aide à l’analyser, à le constituer, puis à préparer le dossier de validation.',
+      },
+      {
+        question: 'Que se passe-t-il en cas de validation partielle ?',
+        answer:
+          'En cas de validation partielle, le jury valide seulement certains blocs. L’accompagnement prévoit l’analyse des suites, puis une orientation vers une formation complémentaire si besoin.',
       },
       {
         question: 'Comment financer la VAE ?',
@@ -930,7 +954,7 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Les frais de certification sont-ils inclus ?',
-        answer: `Oui. ${MENTION_FRAIS_CERTIFICATION_INCLUS} Tarifs annoncés : 2 850 €, exonéré de TVA (titre FPA) et 2 950 €, exonéré de TVA (titre CIP).`,
+        answer: `Oui. ${MENTION_FRAIS_CERTIFICATION_INCLUS} Tarifs annoncés : ${VAE_OFFRE_FPA.tarifPublic} (titre FPA) et ${VAE_OFFRE_CIP.tarifPublic} (titre CIP).`,
       },
     ],
     internalLinks: [
@@ -1129,13 +1153,12 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'reconversion-bordeaux',
     serpSnapshotId: 'serp-reconversion-bordeaux',
     pageType: 'cluster',
-    h1: 'VAE du titre CIP à Lormont',
-    metaTitle: 'VAE titre CIP à Lormont | 2 950 € | Atipik RH',
-    metaDescription:
-      'Accompagnement VAE du titre CIP à Lormont : 2 950 €, exonéré de TVA, frais de certification inclus, jusqu’à 30 h. Atipik RH.',
+    h1: VAE_OFFRE_CIP.h1,
+    metaTitle: VAE_OFFRE_CIP.metaTitle,
+    metaDescription: VAE_OFFRE_CIP.metaDescription,
     recommendedSlug: '/vae/titre-cip',
-    primaryKeywords: ['VAE CIP', 'VAE conseiller insertion professionnelle Bordeaux'],
-    longTailKeywords: ['VAE titre CIP Lormont', 'accompagnement VAE CIP'],
+    primaryKeywords: ['VAE CIP', 'accompagnement VAE CIP', 'VAE conseiller insertion professionnelle Bordeaux'],
+    longTailKeywords: ['VAE titre CIP Lormont', 'dossier de faisabilité VAE CIP', 'obtenir titre CIP par VAE'],
     intent: 'transactional',
     personas: ['reconversion-40plus', 'salarie-evolution'],
     faq: [
@@ -1145,14 +1168,20 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Combien coûte l’accompagnement ?',
-        answer: `2 950 €, exonéré de TVA, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
+        answer: `${VAE_OFFRE_CIP.tarifPublic}, ${VAE_DUREE.toLowerCase()}, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
       },
       {
         question: 'Et si je n’ai pas l’expérience du métier ?',
         answer: 'La formation CIP complète (9 100 €, exonéré de TVA) est alors le parcours adapté, plutôt que la VAE.',
       },
+      {
+        question: 'L’accompagnement CIP couvre-t-il le dossier et le jury ?',
+        answer:
+          'Oui. ATIPIK RH accompagne la faisabilité, le dossier de faisabilité, le dossier de validation, la préparation au jury et les suites en cas de validation partielle.',
+      },
     ],
     internalLinks: [
+      { label: 'Parler de mon projet VAE', href: '/contact?sujet=vae', anchorIntent: 'conversion' },
       { label: 'Toutes les VAE', href: '/vae', anchorIntent: 'pilier' },
       { label: 'Formation CIP', href: '/formations/cip', anchorIntent: 'alternative formation' },
       { label: 'VAE titre FPA', href: '/vae/titre-fpa', anchorIntent: 'autre titre' },
@@ -1166,13 +1195,12 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'reconversion-bordeaux',
     serpSnapshotId: 'serp-reconversion-bordeaux',
     pageType: 'cluster',
-    h1: 'VAE du titre FPA à Lormont',
-    metaTitle: 'VAE titre FPA à Lormont | 2 850 € | Atipik RH',
-    metaDescription:
-      'Accompagnement VAE du titre formateur d’adultes à Lormont : 2 850 €, exonéré de TVA, frais de certification inclus, jusqu’à 30 h.',
+    h1: VAE_OFFRE_FPA.h1,
+    metaTitle: VAE_OFFRE_FPA.metaTitle,
+    metaDescription: VAE_OFFRE_FPA.metaDescription,
     recommendedSlug: '/vae/titre-fpa',
-    primaryKeywords: ['VAE FPA', 'VAE formateur adultes Bordeaux'],
-    longTailKeywords: ['VAE titre FPA Lormont', 'accompagnement VAE formateur adultes'],
+    primaryKeywords: ['VAE FPA', 'accompagnement VAE FPA', 'VAE formateur adultes Bordeaux'],
+    longTailKeywords: ['VAE titre FPA Lormont', 'dossier de faisabilité VAE FPA', 'obtenir titre FPA par VAE'],
     intent: 'transactional',
     personas: ['reconversion-40plus', 'professionnel-insertion'],
     faq: [
@@ -1182,14 +1210,20 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Combien coûte l’accompagnement ?',
-        answer: `2 850 €, exonéré de TVA, jusqu’à 30 heures de face à face, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
+        answer: `${VAE_OFFRE_FPA.tarifPublic}, ${VAE_DUREE.toLowerCase()}, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}.`,
       },
       {
         question: 'Et si je n’ai pas encore exercé comme formateur ?',
         answer: 'La formation FPA complète (8 950 €, exonéré de TVA) prépare le titre sans passer par la VAE.',
       },
+      {
+        question: 'L’accompagnement FPA couvre-t-il le dossier et le jury ?',
+        answer:
+          'Oui. ATIPIK RH accompagne la faisabilité, le dossier de faisabilité, le dossier de validation, la préparation au jury et les suites en cas de validation partielle.',
+      },
     ],
     internalLinks: [
+      { label: 'Parler de mon projet VAE', href: '/contact?sujet=vae', anchorIntent: 'conversion' },
       { label: 'Toutes les VAE', href: '/vae', anchorIntent: 'pilier' },
       { label: 'Formation FPA', href: '/formations/fpa', anchorIntent: 'alternative formation' },
       { label: 'VAE titre CIP', href: '/vae/titre-cip', anchorIntent: 'autre titre' },

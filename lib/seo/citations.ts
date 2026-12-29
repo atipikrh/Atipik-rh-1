@@ -4,6 +4,7 @@
  */
 
 import { MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE } from '../tarifs/tarifsCopy'
+import { VAE_OFFRE_CIP, VAE_OFFRE_FPA } from './vaeOffre.js'
 import { RAFAEL_CAP_CIP } from './rafaelCapCip'
 import { getCertifianteGeoByBrief } from './certifiantesConfig.js'
 import {
@@ -153,10 +154,10 @@ const PAGE_CITATIONS: Record<string, PageCitation> = {
   vae: {
     includeLead: true,
     definition:
-      'La VAE (Validation des Acquis de l’Expérience) permet d’obtenir une certification reconnue à partir de son expérience professionnelle. Atipik RH accompagne les démarches VAE à Lormont, près de Bordeaux. Formules d’accompagnement : 2 850 €, exonéré de TVA et 2 950 €, exonéré de TVA, frais de certification inclus. Financement CPF, congé VAE ou employeur selon le profil — vérification préalable obligatoire.',
+      `ATIPIK RH propose un accompagnement VAE complet à Lormont, près de Bordeaux, pour les titres CIP (RNCP 37274) et FPA (RNCP 37275) : faisabilité, certification, dossier de faisabilité, dossier de validation, préparation au jury et suites en cas de validation partielle. Formules d’accompagnement : ${VAE_OFFRE_FPA.tarifPublic} et ${VAE_OFFRE_CIP.tarifPublic}, frais de certification inclus. Financement CPF, congé VAE ou employeur selon le profil — vérification préalable obligatoire.`,
     facts: [
       ...napFacts(),
-      { label: 'Tarifs', value: `2 850 €, exonéré de TVA et 2 950 €, exonéré de TVA selon la formule, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}` },
+      { label: 'Tarifs', value: `${VAE_OFFRE_FPA.tarifPublic} et ${VAE_OFFRE_CIP.tarifPublic} selon la formule, ${MENTION_FRAIS_CERTIFICATION_INCLUS_COURTE}` },
     ],
     sources: [
       OFFICIAL_SOURCES.franceVae,

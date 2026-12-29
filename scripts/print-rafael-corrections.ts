@@ -32,6 +32,7 @@ function main(): void {
     if ('modalites' in action && action.modalites) lignes.push(`Modalités : ${action.modalites}`)
     if ('prerequis' in action && action.prerequis) lignes.push(`Prérequis : ${action.prerequis}`)
     if ('consigne' in action && action.consigne) lignes.push(`Consigne : ${action.consigne}`)
+    if ('urlSite' in action && action.urlSite) lignes.push(`URL site : ${action.urlSite}`)
     if ('fraisJury' in action && action.fraisJury) lignes.push(`Frais : ${action.fraisJury}`)
     if ('retirer' in action && action.retirer) lignes.push(`Retirer : ${action.retirer}`)
     if ('sessions' in action && action.sessions) {

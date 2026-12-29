@@ -28,6 +28,14 @@ Uniquement après mise en place d’un **proxy inverse** (ex. `https://formation
 
 Doc Digiforma : [intégrer le catalogue sur un domaine personnalisé](https://help.digiforma.com/fr/articles/4318995-comment-integrer-le-catalogue-en-ligne-sur-un-domaine-personnalise).
 
+## Fiches VAE CIP et FPA
+
+Les textes à coller (accompagnement complet, tarif exonéré de TVA, adresse Lormont, URL du site) sont dans [`docs/VAE_SUPPORTS.md`](./VAE_SUPPORTS.md).
+
+```bash
+npm run seo:vae-supports
+```
+
 ## Contrôle
 
 Après enregistrement dans Digiforma :

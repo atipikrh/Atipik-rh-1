@@ -25,6 +25,7 @@
     "seo:rafael-cip": "tsx scripts/print-rafael-cap-cip.ts",
     "seo:rafael-fpa": "tsx scripts/print-rafael-cap-fpa.ts",
     "seo:rafael-corrections": "tsx scripts/print-rafael-corrections.ts",
+    "seo:vae-supports": "tsx scripts/print-vae-supports.ts",
     "seo:post-deploy": "node scripts/post-deploy-seo.mjs",
     "seo:audit-pages": "tsx scripts/audit-seo-pages.mjs",
     "seo:audit-tech": "node scripts/audit-seo-tech.mjs",

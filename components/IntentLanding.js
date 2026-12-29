@@ -8,6 +8,13 @@ import BrandSignals from './BrandSignals'
 import { getBriefById } from '../lib/seo/content-briefs'
 import { ensureBrand } from '../lib/seo/brandMeasures'
 import { getIntentFacts } from '../lib/seo/intentLandings'
+import FormationStickyCta from './FormationStickyCta'
+import {
+  VAE_CTA_PRINCIPAL,
+  getVaeContactHref,
+  getVaeFaisabiliteHref,
+  getVaeRappelHref,
+} from '../lib/seo/vaeCtas'
 
 function FactList({ facts }) {
   return (
@@ -32,6 +39,7 @@ export default function IntentLanding({ briefId }) {
 
   const cta = brief.internalLinks.find((link) => link.anchorIntent === 'conversion')
   const pillar = brief.internalLinks.find((link) => link.anchorIntent === 'pilier')
+  const isVae = briefId === 'vae-titre-cip' || briefId === 'vae-titre-fpa'
 
   return (
     <>
@@ -45,7 +53,19 @@ export default function IntentLanding({ briefId }) {
           <p className="text-lg text-[#013F63] mb-8">{brief.metaDescription}</p>
           <FactList facts={getIntentFacts(briefId)} />
           <div className="mt-8 flex flex-wrap gap-3">
-            {cta ? (
+            {isVae ? (
+              <>
+                <Link href={getVaeContactHref()} className="inline-flex px-5 py-3 rounded-full bg-[#FE6400] text-white font-semibold">
+                  {VAE_CTA_PRINCIPAL}
+                </Link>
+                <Link href={getVaeFaisabiliteHref()} className="inline-flex px-5 py-3 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold">
+                  Vérifier la faisabilité de ma VAE
+                </Link>
+                <Link href={getVaeRappelHref()} className="inline-flex px-5 py-3 rounded-full border-2 border-[#013F63] text-[#013F63] font-semibold">
+                  Être rappelé par un conseiller
+                </Link>
+              </>
+            ) : cta ? (
               <Link href={cta.href} className="inline-flex px-5 py-3 rounded-full bg-[#FE6400] text-white font-semibold">
                 {cta.label}
               </Link>
@@ -57,11 +77,12 @@ export default function IntentLanding({ briefId }) {
             ) : null}
           </div>
         </main>
-        {briefId === 'vae-titre-cip' || briefId === 'vae-titre-fpa' ? (
+        {isVae ? (
           <TestimonialsProof offer="vae" page={briefId} />
         ) : null}
         <FormationFaqSection briefId={briefId} />
         <Footer />
+        {isVae ? <FormationStickyCta href={getVaeContactHref()} label={VAE_CTA_PRINCIPAL} /> : null}
       </div>
     </>
   )

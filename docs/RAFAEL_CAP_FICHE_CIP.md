@@ -81,4 +81,4 @@ npm run seo:rafael-fpa
 npm run seo:rafael-fpa -- --copy resume
 ```
 
-La date de la prochaine session est en cours de finalisation : ne pas saisir de début ni de fin. Les candidatures sont ouvertes depuis septembre 2026. Tarif public déjà publié : 8 950 € TTC, 934 h, RNCP 37275. Dès que CMaFormation donne l’URL de la fiche, l’ajouter dans `rafaelCap` du brief `formation-fpa` (`lib/seo/certifiantesConfig.js`), comme pour le CIP.
+La prochaine session se déroule du 4 mai 2027 au 26 novembre 2027. Les candidatures sont ouvertes depuis septembre 2026. Tarif public déjà publié : 8 950 €, exonéré de TVA, 850 h, RNCP 37275. Dès que CMaFormation donne l’URL de la fiche, l’ajouter dans `rafaelCap` du brief `formation-fpa` (`lib/seo/certifiantesConfig.js`), comme pour le CIP.

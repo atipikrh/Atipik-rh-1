@@ -11,6 +11,7 @@ import ActualitesSite from '../components/ActualitesSite'
 import { VISITE_CENTRE_VIDEO } from '../lib/seo/visiteCentreVideo'
 import { OFFICIAL_SOURCES } from '../lib/seo/citations'
 import { DATES_CIP, DATES_FPA, getUpcomingReunions } from '../lib/reunions/dates.js'
+import { VAE_PROMESSE_COURTE } from '../lib/seo/vaeOffre'
 
 export default function HomePage() {
   const [currentSlide, setCurrentSlide] = useState(0)
@@ -34,7 +35,7 @@ export default function HomePage() {
     {
       id: 6,
       title: "VAE CIP ou VAE FPA : passez à l'action !",
-      subtitle: "Votre expérience mérite d'être reconnue.",
+      subtitle: VAE_PROMESSE_COURTE,
       description: "Conseiller en insertion professionnelle (CIP)\nFormateur professionnel d'adultes (FPA)",
       buttonText: "Accéder",
       buttonLink: "/vae",
@@ -562,19 +563,19 @@ export default function HomePage() {
                 <div className="relative h-48">
                   <Image 
                     src="/images/hero/vae.jpg"
-                    alt="VAE"
+                    alt="Accompagnement VAE des titres CIP et FPA à Lormont"
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover"
                   />
                   <div className="absolute inset-0 bg-black/20"></div>
                   <div className="absolute bottom-4 left-4 text-white">
-                    <h3 className="text-xl font-bold">VAE</h3>
+                    <h3 className="text-xl font-bold">VAE CIP et FPA</h3>
                   </div>
                 </div>
                 <div className="p-6 flex flex-col flex-1">
                   <p className="text-[#013F63] leading-relaxed flex-1 mb-6">
-                    Transformez votre expérience professionnelle en diplôme officiel reconnu par l'État.
+                    Accompagnement VAE complet des titres CIP et FPA : faisabilité, dossiers, jury et suites du parcours.
                   </p>
                   <div className="mt-auto">
                     <div className="flex items-center justify-between mb-4">
@@ -584,7 +585,7 @@ export default function HomePage() {
                       href="/vae"
                       className="inline-flex items-center w-full justify-center px-4 py-3 bg-[#013F63] text-white font-semibold rounded-lg hover:bg-[#012a4a] transition-colors duration-300"
                     >
-                      Découvrir la VAE
+                      Découvrir l’accompagnement VAE
                       <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                     </svg>
