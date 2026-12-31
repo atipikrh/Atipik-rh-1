@@ -131,14 +131,14 @@ Critères d'admission : dossier, tests, entretien.`,
 
   sessions: [
     {
-      carif: '00620710',
-      dateDebut: '2026-02-09',
-      dateFin: '2026-10-23',
-      libelleSession: 'Rentrée fév. 2026 — Lormont, éligible CPF',
+      carif: '00671150',
+      dateDebut: '2026-09-21',
+      dateFin: '2027-04-23',
+      libelleSession: 'Session en cours — Lormont, éligible CPF',
       adresse: '8 rue du Courant, 33310 Lormont',
     },
     {
-      carif: '00671150',
+      carif: '00777737',
       dateDebut: '2027-03-22',
       dateFin: '2027-10-22',
       libelleSession: 'Rentrée mars 2027 — Lormont, éligible CPF',

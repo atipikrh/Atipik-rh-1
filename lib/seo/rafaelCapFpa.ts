@@ -1,6 +1,6 @@
 /**
  * Textes à coller dans Rafael Cap / CMaFormation pour la fiche FPA.
- * Pas d’URL publique : la fiche n’est pas encore en ligne.
+ * Fiche publique : https://www.cmaformation-na.fr/formations/view/202609425794
  */
 
 export const RAFAEL_CAP_FPA_MOTS_CLES = [
@@ -29,9 +29,9 @@ export const FPA_SESSION_LIBELLE =
   'Prochaine session : du 4 mai 2027 au 26 novembre 2027. Candidatures ouvertes depuis septembre 2026.'
 
 export const RAFAEL_CAP_FPA = {
-  /** Action back-office. La page publique n’existe pas encore : ne pas lier. */
+  /** Action publique CMaFormation. Session live : 04/05/2027–26/11/2028 (dates verrouillées). */
   reference: '202609425794',
-  ficheUrl: '',
+  ficheUrl: 'https://www.cmaformation-na.fr/formations/view/202609425794',
   organismeSiteUrl:
     'https://www.atipikrh.com/formations/fpa?utm_source=cmaformation&utm_medium=referral&utm_campaign=formation_fpa',
 

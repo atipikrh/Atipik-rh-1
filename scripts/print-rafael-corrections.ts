@@ -8,6 +8,7 @@ import {
   actionsACloturer,
   actionsAGarder,
 } from '../lib/seo/rafaelAlignement.js'
+import { RAFAEL_FICHES_MANQUANTES } from '../lib/seo/rafaelFichesManquantes.js'
 
 function bloc(titre: string, lignes: string[]): void {
   console.log(`\n${titre}`)
@@ -15,12 +16,13 @@ function bloc(titre: string, lignes: string[]): void {
 }
 
 function main(): void {
-  bloc('Fiche FPA à publier — ne pas lier tant que la page publique est absente', [
+  bloc('Fiche FPA publique — lien site autorisé', [
     `Action ${FPA_A_PUBLIER.reference}`,
+    `Fiche : ${FPA_A_PUBLIER.ficheUrl}`,
     `Tarif ${FPA_A_PUBLIER.tarif} — ${FPA_A_PUBLIER.duree} — ${FPA_A_PUBLIER.modalites}`,
     FPA_A_PUBLIER.session,
     `Ne pas reprendre l’action ${FPA_A_PUBLIER.nePasReprendre} (6 500 € HT).`,
-    `URL site : vide (référence dépôt : ${RAFAEL_CAP_FPA.reference}).`,
+    `Référence dépôt : ${RAFAEL_CAP_FPA.reference}.`,
   ])
 
   console.log('\nActions à garder, textes à coller')
@@ -45,6 +47,22 @@ function main(): void {
   console.log('\nActions à clôturer')
   for (const action of actionsACloturer()) {
     bloc(action.reference, [`${action.offre}`, 'motif' in action && action.motif ? action.motif : ''])
+  }
+
+  console.log('\nFiches CCP et courtes — site source unique')
+  for (const fiche of RAFAEL_FICHES_MANQUANTES) {
+    const lignes = [
+      fiche.titre,
+      `Tarif : ${fiche.tarif}`,
+      `Durée : ${fiche.duree}`,
+      `Modalités : ${fiche.modalites}`,
+      `Sessions : ${Array.isArray(fiche.sessions) ? fiche.sessions.join(' ; ') || 'Aucune session à venir' : fiche.sessions}`,
+      `URL site : ${fiche.urlSite}`,
+    ]
+    if ('reference' in fiche && fiche.reference) lignes.push(`Référence Rafael : ${fiche.reference}`)
+    if ('etat' in fiche && fiche.etat) lignes.push(`État : ${fiche.etat}`)
+    lignes.push(fiche.creer ? 'Créer la fiche.' : fiche.motif || 'Ne pas créer.')
+    bloc(fiche.offre, lignes)
   }
 }
 

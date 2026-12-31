@@ -140,11 +140,11 @@ function main() {
   if (!ORGANIZATION.telephone.startsWith('+33') || ORGANIZATION.telephone.includes('000000')) {
     errors.push(`Téléphone NAP invalide: ${ORGANIZATION.telephone}`)
   }
-  if (getCertifianteGeoByBrief('formation-fpa')?.rafaelCap) {
-    errors.push('Ne pas lier Rafael sur la page FPA tant que l’action n’est pas publiée')
+  if (!getCertifianteGeoByBrief('formation-fpa')?.rafaelCap?.ficheUrl) {
+    errors.push('La page FPA doit lier la fiche Rafael publique 202609425794')
   }
-  if (RAFAEL_CAP_FPA.ficheUrl) {
-    errors.push('La fiche FPA Rafael ne doit pas être liée tant que la page publique est absente')
+  if (RAFAEL_CAP_FPA.ficheUrl !== 'https://www.cmaformation-na.fr/formations/view/202609425794') {
+    errors.push('La fiche FPA Rafael doit pointer vers l’URL publique 202609425794')
   }
   if (RAFAEL_CAP_FPA.reference !== '202609425794') {
     errors.push('La référence FPA Rafael doit rester l’action 202609425794')

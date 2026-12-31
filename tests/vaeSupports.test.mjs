@@ -49,7 +49,7 @@ describe('textes supports VAE', () => {
     assert.match(corrections, /TTC/)
     assert.match(corrections, /Sans objet/)
     assert.match(corrections, /3 ans/)
-    assert.match(corrections, /lienSite/)
+    assert.match(corrections, /Lien site/)
     assert.match(corrections, /atipikrh.com\/vae\/titre-cip/)
   })
 })

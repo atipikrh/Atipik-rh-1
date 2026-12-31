@@ -11,8 +11,8 @@ Contrôle production + correctifs code. Déploiement Vercel requis pour que le s
 | Search Console API | Auth OK — 67 URLs avec impressions | `seo:gsc-sync` seulement après sitemap 200 |
 | Doublons blog | Canoniques + exclusion sitemap | Vérifier impressions GSC après déploiement |
 | Titres / H1 / meta piliers | Alignés sur les briefs | Contrôle live après déploiement |
-| Rafael CIP | Sessions locales à jour (2 sessions) | Recoller textes + modalités dans le back-office |
-| Fiche FPA Rafael | Absente | Création organisme |
+| Rafael CIP | Sessions live 00671150 et 00777737, contact@ | Dates FPA encore verrouillées jusqu’au 26/11/2028 |
+| Fiche FPA Rafael | Publique 202609425794 | Lien site branché |
 | Google Business Profile | NAP / schema corrigés dans le code | Checklist dashboard propriétaire |
 
 ## 1. Search Console
@@ -112,7 +112,7 @@ Contrôle live : `npm run seo:audit-pages`.
 ## 6. Pages CIP, FPA, VAE, courtes, bilan
 
 - CIP : 200, lien Rafael Cap, FAQ, GEO, JSON-LD Course/FAQ via brief.
-- FPA : 200, stats internes « À venir » (normal si 1re session), **pas de fiche Rafael**.
+- FPA : 200, fiche Rafael [202609425794](https://www.cmaformation-na.fr/formations/view/202609425794).
 - CCP CIP/FPA : briefs + `ServicePageSeoHead`.
 - Courtes : hub + 7 slugs `PROFESSIONNALISANTES_SLUGS`.
 - Bilan : brief `bilan-competences-local`. Quiz indexable.
@@ -121,17 +121,27 @@ Contrôle live : `npm run seo:audit-pages`.
 
 ## 7. Rafael / Cap Métiers
 
+Contrôle live du 31 déc. 2026. 13 actions publiées, onglet Modifiées vide. Campagne SEA toujours éteinte (`diffusionPayante: false`).
+
 Fiche CIP live : [CMaFormation 202208149548](https://www.cmaformation-na.fr/formations/view/202208149548)
 
-Sessions live = code (fév. 2026 Carif `00620710`, sept. 2026 `00671150`). Session sept. 2025 retirée du code.
+Sessions live = code : `00671150` (21/09/2026–23/04/2027) et `00777737` (22/03/2027–22/10/2027). Heures session : 518 centre + 385 entreprise = 903 (les 3 h de certification restent dans le texte 906 h). Contact session : `contact@`.
 
-Écarts back-office à recoller (`npm run seo:rafael-cip`) :
+Fiche **FPA** : publique, `rafaelCap` branché dans `certifiantesConfig.js`. Session live encore jusqu’au 26/11/2028 (dates verrouillées). Demande de changement de dates : `offre@cap-metiers.pro`.
 
-- « Le + » : typo live « rivière droite » → texte source `lePlus`
-- Modalités live « Sans objet » → `modalitesEnseignement`
-- Emails sessions (administratif vs contact) : harmoniser `contact@atipikrh.com`
+Autres actions conservées : VAE CIP `202607396706`, VAE FPA `202609425810`, Essentiels `202609425852`, IA `202607396705`, Discriminations `202606396350`, Recruter `202508335387`, Partenariat `202508335385`, Développer `202508335384`, CCP3 CIP `202507335326` (session 22/03/2027–22/10/2027), Bilan Essentiel `202306163392`, Bilan Horizon `202306163391`.
 
-Fiche **FPA** : à créer côté organisme, puis brancher `rafaelCap` dans `certifiantesConfig.js`.
+Archivées (404 public) : `202607396707`, `202607396704`, `202508335386`, `202507335325`.
+
+CMaFormation affiche encore « Modalités d'enseignement : Sans objet ». Les textes de fiche indiquent déjà présentiel, mixte ou distanciel.
+
+Fiche PSSM créée le 31 déc. 2026 : `202612442632`, session `00797036` du 11/01/2027 au 11/03/2027. Publication CMaFormation sous 5 jours ouvrés. Lien site : `/formations/professionnalisantes/premiers-secours-sante-mentale`.
+
+Fiches CCP créées le 31 déc. 2026, tarifs et dates repris du site, état « Attente de validation par les gestionnaires » : CCP1 CIP `202612442633`, CCP2 CIP `202612442634`, CCP1 FPA `202612442635`, CCP2 FPA `202612442636`, CCP3 FPA `202612442637`, CCP4 FPA `202612442638`. Pages CMaFormation encore 404. Aucun lien site tant que la fiche publique n’existe pas.
+
+Fiches volontairement non créées : renforcer ses pratiques de recrutement (sessions 2026 closes) et dynamiser ses ateliers (dates à venir). Ne pas inventer de dates 2027. Textes : `npm run seo:rafael-corrections` (`lib/seo/rafaelFichesManquantes.js`).
+
+SEA : les fiches Rafael restent des vitrines organiques. Aucune campagne n’est activée depuis le dépôt.
 
 ## 8. Google Business Profile
 
@@ -173,4 +183,4 @@ npm run seo:post-deploy
 2. Vérifier `https://www.atipikrh.com/sitemap.xml` → 200, ≥ 60 URL.
 3. Auth GSC + resoumission sitemap.
 4. Dashboard GBP.
-5. Mise à jour fiche Rafael CIP + création FPA.
+5. Demander à Cap Métiers le recalage des dates de session encore verrouillées (FPA jusqu’au 26/11/2028, fenêtres ouvertes des formations courtes).
