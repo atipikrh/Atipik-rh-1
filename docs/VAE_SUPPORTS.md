@@ -31,7 +31,7 @@ Les fiches publiques CIP et FPA sont alignées sur `lib/seo/vaeOffre.js` :
 
 Le bloc pédagogique partagé (id `506766`) sert les deux programmes. Toute modification s’applique aux deux fiches.
 
-## Rafael / CMaFormation (contrôle du 29 déc. 2026)
+## Rafael / CMaFormation (contrôle du 31 déc. 2026)
 
 Les fiches publiques CIP et FPA ont été mises à jour dans RafaelPro :
 
@@ -40,10 +40,10 @@ Les fiches publiques CIP et FPA ont été mises à jour dans RafaelPro :
 
 CMaFormation affiche encore « Modalités d'enseignement : Sans objet ». C’est un libellé fréquent sur ce portail ; les textes de fiche indiquent déjà présentiel à Lormont ou distanciel. La session FPA est déjà en mixte dans Rafael.
 
-Restent ouverts, sans clôture automatique :
+Clôturés le 31 déc. 2026 :
 
-- [VAE FPA doublon 202607396707](https://www.cmaformation-na.fr/formations/view/202607396707)
-- les deux sessions CIP qui se chevauchent (`00723230` et `00756013`)
+- le doublon VAE FPA `202607396707` est archivé ; la fiche publique n’est plus publiée
+- la session CIP `00756013` est supprimée ; il reste la session `00723230` du 10/08/2026 au 31/12/2028
 
 ## Textes à coller
 
