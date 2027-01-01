@@ -23,7 +23,9 @@ export function proxy(request: NextRequest) {
   // Canonique www (vercel.json couvre aussi l’apex, y compris /documents hors matcher).
   const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host') ?? ''
   if (hostnameWithoutPort(host) === 'atipikrh.com') {
+    url.protocol = 'https:'
     url.hostname = 'www.atipikrh.com'
+    url.port = ''
     changed = true
   }
 
@@ -53,7 +55,11 @@ export function proxy(request: NextRequest) {
   }
 
   if (changed) {
-    return NextResponse.redirect(url, 301)
+    // NextURL.href peut conserver le slash même après mutation de pathname.
+    const path =
+      url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') : url.pathname
+    const dest = new URL(`${path}${url.search}`, `${url.protocol}//${url.host}`)
+    return NextResponse.redirect(dest, 301)
   }
 
   if (pathname === '/contact' && url.search) {

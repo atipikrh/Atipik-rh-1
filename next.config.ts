@@ -5,6 +5,8 @@ assertEnvForBuild()
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Le proxy retire le slash et l’apex dans le même saut.
+  skipTrailingSlashRedirect: true,
   turbopack: {
     root: process.cwd(),
   },
