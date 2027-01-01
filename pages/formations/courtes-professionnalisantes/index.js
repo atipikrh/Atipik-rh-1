@@ -108,7 +108,7 @@ export default function FormationsCourtesProfessionnalisantes() {
                   <span className="text-orange-500 font-brittany text-5xl lg:text-6xl">à Bordeaux</span>
                 <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
-<BrandSignals published="2026-05-13" showLeadH2={false} />
+<BrandSignals published="2026-05-13" updated="2027-01-01" showLeadH2={false} />
                 <h2 className="text-xl lg:text-2xl font-semibold text-[#013F63] mb-4">
                   Formations courtes, de 250 € à 1 365 €
                 </h2>

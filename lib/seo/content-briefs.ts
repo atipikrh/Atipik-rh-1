@@ -179,7 +179,8 @@ const BRIEFS: ContentBrief[] = [
       },
       {
         question: 'Quels prérequis pour la formation FPA ?',
-        answer: 'Un niveau d’études et une expérience professionnelle sont requis — vérifiez votre éligibilité avec notre équipe.',
+        answer:
+          'Une expertise technique dans un domaine spécifique, un projet de formation validé par au minimum deux enquêtes métiers et/ou une immersion, et une connaissance des outils informatiques et des techniques rédactionnelles.',
       },
       {
         question: 'Comment financer la formation FPA ?',
@@ -524,7 +525,8 @@ const BRIEFS: ContentBrief[] = [
     faq: [
       {
         question: 'Quelles formations certifiantes propose Atipik RH ?',
-        answer: 'CIP, FPA, CCP1, CCP2, CCP3 et bilans de compétences — voir chaque fiche dédiée.',
+        answer:
+          'Titres CIP et FPA, modules CCP CIP (1 à 3) et FPA (1 à 4), et formations courtes professionnalisantes — voir chaque fiche dédiée.',
       },
       {
         question: 'Où est situé le centre de formation ?',

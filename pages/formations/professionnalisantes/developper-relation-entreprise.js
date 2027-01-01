@@ -164,7 +164,7 @@ export default function DevelopperRelationEntreprise() {
                 <h1 className="text-2xl lg:text-4xl font-bold text-[#013F63] mb-4 leading-tight tracking-tight">
                   {ensureBrand(seoFormation?.titreAffichage)}
                 </h1>
-<BrandSignals published="2026-05-13" showLeadH2={false} />
+<BrandSignals published="2026-05-13" updated="2027-01-01" showLeadH2={false} />
                 <p className="text-lg lg:text-xl text-[#013F63] mb-4 font-medium">
                   {formation.sousTitre}
                 </p>

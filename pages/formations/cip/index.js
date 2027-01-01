@@ -574,7 +574,7 @@ export default function FormationCIP() {
                       <BookOpen className="w-5 h-5 mt-0.5 flex-shrink-0" />
                       <div>
                         <p className="font-semibold mb-0.5 text-base">Modalité :</p>
-                        <p className="text-neutral-100 text-sm">En présentiel</p>
+                        <p className="text-neutral-100 text-sm">Présentiel à Lormont, avec des temps en distanciel selon les modules</p>
                       </div>
                     </div>
                   </div>
@@ -1698,7 +1698,7 @@ export default function FormationCIP() {
                         <div key={index} className="w-full md:w-1/3 flex-shrink-0 px-3">
                           <div className="bg-white rounded-2xl p-4 text-center shadow-lg border border-gray-100 h-28 flex flex-col justify-center">
                             <div className="text-2xl lg:text-3xl font-bold text-[#013F63] mb-2">
-                        {animatedStats[index] || '0'}
+                        {animatedStats[index] || stat.value}
                       </div>
                             <p className="text-[#013F63] text-xs lg:text-sm font-medium">
                         {stat.label}
@@ -1790,7 +1790,7 @@ export default function FormationCIP() {
                         <div key={index} className="w-full flex-shrink-0 px-2">
                           <div className="bg-white rounded-2xl p-6 text-center shadow-lg border border-gray-100 h-32 flex flex-col justify-center">
                             <div className="text-3xl font-bold text-[#013F63] mb-2">
-                              {animatedFranceStats[index] || '0'}
+                              {animatedFranceStats[index] || stat.value}
                             </div>
                             <p className="text-[#013F63] text-sm font-medium">
                               {stat.label}
@@ -1809,7 +1809,7 @@ export default function FormationCIP() {
                         <div key={index} className="w-1/3 flex-shrink-0 px-3">
                           <div className="bg-white rounded-2xl p-4 text-center shadow-lg border border-gray-100 h-28 flex flex-col justify-center">
                             <div className="text-2xl lg:text-3xl font-bold text-[#013F63] mb-2">
-                        {animatedFranceStats[index] || '0'}
+                        {animatedFranceStats[index] || stat.value}
                       </div>
                             <p className="text-[#013F63] text-xs lg:text-sm font-medium">
                         {stat.label}
