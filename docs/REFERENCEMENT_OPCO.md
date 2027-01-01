@@ -1,6 +1,6 @@
 # Référencement OPCO — Atipik RH
 
-Document interne. Vérification du 2 janvier 2027.  
+Document interne. Vérification du 2 janvier 2027, recontrôle le même jour.  
 Aucune inscription newsletter, aucun dépôt d’offre et aucune modification du site n’ont été faits.
 
 Deux notions à séparer :
@@ -8,7 +8,10 @@ Deux notions à séparer :
 - **Financement individuel** : l’employeur dépose une demande. Qualiopi + NDA suffisent en règle générale.
 - **Référencement catalogue** : l’OPCO sélectionne l’organisme, souvent par appel d’offres. C’est l’objet de ce dossier.
 
-Suivi des consultations : [`docs/veille-opco.csv`](veille-opco.csv).
+Suivi des consultations : [`docs/veille-opco.csv`](veille-opco.csv).  
+Inventaire du marché ESAT : § 7.
+
+L’avis officiel et le DCE publié sur la plateforme de l’acheteur font foi.
 
 ---
 
@@ -26,7 +29,7 @@ Contrôle avant toute candidature.
 | Situation RCS | Entreprise active | Pappers, mise à jour 01/01/2027 |
 | Procédure collective | Redressement judiciaire ouvert le 08/09/2026, dossier 2026J01405. BODACC du 17/09/2026. Mandataire : SELARL Philae. Période d’observation maintenue jusqu’au **08/03/2027**. Audience le **02/03/2027**. | [Jugement du 03/11/2026](https://justicelibre.org/decision/dila/6b06cf9d6c2e1778121fa14d) |
 
-La liste publique officielle (`liste-organismes-formation.travail.gouv.fr`) était indisponible le 2 janvier 2027. Le NDA et Qualiopi restent confirmés par le certificat, Carif-Oref et les fiches qui citent la liste publique.
+La liste publique officielle (`liste-organismes-formation.travail.gouv.fr`) était indisponible le 2 janvier 2027 (erreur 500), y compris au recontrôle. Le NDA et Qualiopi restent confirmés par le certificat et par [Carif-Oref](https://www.intercariforef.org/outils/recherche-quiforme/etablissements/84890745700024) : actions de formation, bilans, VAE ; pas d’apprentissage.
 
 ### Point bloquant pour les marchés publics
 
@@ -35,6 +38,8 @@ Une procédure de redressement judiciaire est en cours. Les dossiers de candidat
 1. Obtenir un Kbis à jour et l’attestation du mandataire sur la poursuite d’activité.
 2. Vérifier dans le règlement de consultation si la procédure collective est un motif d’exclusion ou une pièce à produire.
 3. Ne pas déposer d’offre tant que cette lecture n’est pas faite.
+
+Pour le marché OPCO Santé 2026.DMC.034, le RC § 8.1 exige, en cas de redressement, la copie du ou des jugements. Le CCAP § 17.2 prévoit ensuite, en cours d’exécution, une mise en demeure à l’administrateur ou au titulaire pour savoir s’il entend poursuivre le marché.
 
 ### Dossier type à préparer
 
@@ -110,7 +115,25 @@ Newsletters utiles, inscription manuelle uniquement :
 
 ---
 
-## 3. Ciblage prioritaire
+## 3. Présence et ciblage
+
+Au 2 janvier 2027, Atipik RH n’apparaît dans aucun catalogue d’actions collectives des 11 OPCO. Qualiopi permet le financement individuel. Le référencement catalogue passe par appel d’offres, habilitation ou annuaire selon l’OPCO.
+
+| OPCO | Présence catalogue / annuaire | Voie de référencement | Constat au 2 janvier 2027 |
+|------|-------------------------------|------------------------|---------------------------|
+| Uniformation | Non constatée | Appel d’offres catalogue | Seul l’AAP CFA investissement 2027 est ouvert |
+| AKTO | Non constatée | Appel d’offres | Tous les AO listés sont terminés |
+| OPCO Santé | Non constatée | Habilitation ou marché | Aucune habilitation ouverte ; marché ESAT ouvert, non déposé |
+| Afdas | Absente de l’annuaire | Premier financement accepté | Recherche « Atipik RH » sans résultat |
+| Atlas | Non constatée | Appel d’offres campusAtlas | Consultations ouvertes hors offre |
+| Opco EP | Non constatée | Appel d’offres | Pas de marché formation ouvert |
+| OPCO 2i | Non constatée | Appel d’offres | Site injoignable ; pas d’AO formation ouvert au BOAMP |
+| L’Opcommerce | Non constatée | Click&Form | Deux catalogues ouverts, lots peu alignés |
+| Ocapiat | Non constatée | SAD POEC / CQP | SAD POEC ouvert, hors offre actuelle |
+| OPCO Mobilités | Non constatée | Appel d’offres | POEC DROM hors offre |
+| Constructys | Absente du répertoire numérique | Déclaration + Qualiopi | Offre actuelle hors construction |
+
+### Ciblage prioritaire
 
 Au 2 janvier 2027, aucun appel catalogue aligné n’est ouvert pour Uniformation, AKTO ou une habilitation OPCO Santé.
 
@@ -118,7 +141,7 @@ Au 2 janvier 2027, aucun appel catalogue aligné n’est ouvert pour Uniformatio
 
 OPCO le plus proche du champ insertion / cohésion sociale / formation.
 
-- Page AO : seul l’appel à propositions CFA investissement 2027 est affiché. Hors sujet pour Atipik RH, qui n’est pas certifié apprentissage.
+- Page AO : seul l’appel à propositions CFA investissement 2027 est affiché, limite 05/02/2027. Hors sujet pour Atipik RH, qui n’est pas certifié apprentissage.
 - Catalogues « Cartes en main » et catalogues de branche : clos fin 2026. À surveiller pour 2027.
 - Action : veille hebdomadaire + newsletter. Répondre seulement à un catalogue insertion, RH, formation de formateurs ou Nouvelle-Aquitaine.
 
@@ -134,7 +157,10 @@ OPCO de la branche des organismes de formation.
 ### OPCO Santé
 
 - Page habilitation : « Aucun appel d’offres en cours. »
-- Marché ESAT « préparation à l’emploi et insertion professionnelle » : limite 4 janvier 2027, lots surtout hors Nouvelle-Aquitaine. Non déposé, conformément au périmètre.
+- Marché ESAT « préparation à l’emploi et insertion professionnelle », réf. 2026.DMC.034, BOAMP 26-113072, PLACE 3108452. **Le lot 6 est la Nouvelle-Aquitaine.** Détail au § 7. Non déposé.
+- PLACE était encore en maintenance au recontrôle du 2 janvier 2027. Le DCE a été lu à partir d’une copie tierce du dossier 3108452, téléchargée depuis PLACE le 24/11/2026. Relire le DCE officiel dès que PLACE est de nouveau accessible.
+- Écart de dates : le RC copié et la page OPCO Santé affichent encore le 23/12/2026. L’avis BOAMP 26-113072, l’avis TED 812315-2026 et la fiche PLACE indiquent le **04/01/2027 à 12:00**. L’avis officiel fait foi.
+- Recherche BOAMP « OPCO Santé ESAT », avis en cours : seul 26-113072 est ouvert. Le marché ESAT « Favoriser le pouvoir d’agir » est clos depuis le 30/11/2026.
 - Action : créer le compte PLACE. Surveiller habilitations insertion, ESAT, social / médico-social, numérique de base, recrutement.
 
 ### Afdas
@@ -143,9 +169,9 @@ Voir § 4. Priorité = premier financement individuel, puis contrôle de l’ann
 
 ### Priorité moyenne
 
-- **Opco EP** : TPE / proximité, parfois Nouvelle-Aquitaine. Marchés sur marches-publics.info.
+- **Opco EP** : TPE / proximité, parfois Nouvelle-Aquitaine. Marchés sur marches-publics.info. Au 2 janvier 2027, pas de marché formation ouvert.
 - **Constructys** : répertoire numérique déclaratif, voir § 5.
-- **Atlas** : campusAtlas via appel d’offres. Lots RH / recrutement / PSSM / IA recrutement déjà vus en 2026. Le lot DevOps ouvert jusqu’au 4 janvier 2027 est hors offre.
+- **Atlas** : page [appels d’offres](https://www.opco-atlas.fr/appels-offres.html) relue le 2 janvier 2027. Trois consultations en cours, toutes hors offre : campusAtlas DevOps (04/01/2027), application mobile métiers de l’événementiel (29/01/2027), nettoyage des locaux Atlas Bordeaux (13/01/2027). L’appel à projets CFA/OFA 2027 ouvre le 04/01/2027 ; Atipik n’est pas certifié apprentissage.
 
 ### Priorité plus faible pour un catalogue
 
@@ -155,11 +181,13 @@ Consultations ouvertes notées, non déposées :
 
 | Acheteur | Objet | Limite | Adéquation |
 |----------|--------|--------|------------|
-| L’Opcommerce | Click&Form catalogue branches alimentaires | 04/01/2027 12:00 | Faible |
-| L’Opcommerce | Click&Form catalogue transverse, dont IA à distance | 07/01/2027 12:00 | Faible, sauf lot IA si le RC le permet |
+| L’Opcommerce | Click&Form, formations de branches alimentaires (2026-045) | 04/01/2027 12:00 | Faible |
+| L’Opcommerce | Click&Form catalogue, dont lots IA 4 (distance) et 12 (présentiel) (2026-043) | 07/01/2027 12:00 | Faible : IA commerce / data, pas IA d’accompagnement. Questions closes le 28/12/2026 |
 | Atlas | campusAtlas DevOps & Cloud Native | 04/01/2027 12:00 | Hors offre |
-| OPCO Santé | ESAT insertion professionnelle | 04/01/2027 12:00 | Thème proche, lots surtout hors NA |
-| Afdas | Management des dirigeants culturels | 25/01/2027 | Faible |
+| Atlas | Application mobile métiers de l’événementiel | 29/01/2027 12:00 | Hors offre : développement logiciel |
+| Atlas | Nettoyage des locaux Atlas Bordeaux | 13/01/2027 12:00 | Hors offre |
+| OPCO Santé | ESAT insertion professionnelle, lot 6 Nouvelle-Aquitaine | 04/01/2027 12:00 | Thème proche, pièces et références insuffisantes |
+| Afdas | Management des dirigeants culturels | 25/01/2027 12:00 | Faible |
 | Constructys | RPS collaborateurs Constructys | 11/01/2027 12:00 | Hors catalogue entreprises |
 
 ---
@@ -179,7 +207,7 @@ Sources : [FAQ référencement](https://www.afdas.com/faq/prestataire/referencer
 
 - Absent de la liste 2024 des organismes bénéficiaires Afdas.
 - Absent de la liste 2025 des organismes bénéficiaires Afdas.
-- Le moteur formations.afdas.com n’a pas renvoyé de fiche Atipik lors du contrôle. L’annuaire n’affiche que les organismes déjà financés.
+- Contrôle et recontrôle du 2 janvier 2027 : [recherche formations.afdas.com « Atipik RH »](https://formations.afdas.com/@@search?SearchableText=Atipik+RH) — « La recherche n'a donné aucun résultat. »
 
 Le premier financement **n’est pas obtenu**. Il dépend d’un client Afdas réel.
 
@@ -206,12 +234,12 @@ Les catalogues Afdas passent par appel d’offres sur achatpublic.com. Compte en
 - SIRET, NDA et intitulé de formation doivent être exacts. Depuis le 31/07/2026, une déclaration incomplète ou hors périmètre n’est pas validée.
 - Apparition quelques semaines après dépôt. Validité 1 an.
 - Formulaire : [Microsoft Forms — recensement transition numérique](https://forms.office.com/Pages/ResponsePage.aspx?id=LR1JWOhgok2QzE-nJGJbrqcswqtvHHNCjhwGZugFsGtUQVhIQjc1SzdSNU1PQVBRQk1FQzNaSUM3WC4u)
-- Répertoire au 30/11/2026 : [Repertoire-OF_Transition-numerique.xlsx](https://www.constructys.fr/wp-content/uploads/Repertoire-OF_Transition-numerique.xlsx)
+- Répertoire : [Repertoire-OF_Transition-numerique.xlsx](https://www.constructys.fr/wp-content/uploads/Repertoire-OF_Transition-numerique.xlsx)
 - Page source : [répertoires thématiques](https://www.constructys.fr/des-repertoires-thematiques-pour-identifier-les-formations-adaptees-a-vos-besoins/)
 
 ### Constat
 
-Atipik RH est absent du répertoire transition numérique mis à jour le 30 novembre 2026.
+Atipik RH est absent du répertoire transition numérique relu le 2 janvier 2027.
 
 Le formulaire vise la **transition numérique appliquée à la Construction**. Les colonnes du répertoire couvrent notamment bureautique, IA générative, sécurité / RGPD.
 
@@ -240,3 +268,97 @@ Les répertoires transition écologique et tuteurs ne correspondent pas à l’o
 4. Chercher un premier client Afdas.
 5. Relancer Qualiopi avant le 11/04/2027.
 6. Après le 08/03/2027, mettre à jour le statut juridique dans ce dossier.
+7. Relire le DCE officiel OPCO Santé sur PLACE dès la fin de la maintenance, avant toute décision ultérieure.
+8. Surveiller la relance OPCO 2i « orientation industrie / publics scolaires », déclarée sans suite le 29/11/2026.
+
+---
+
+## 7. Marché OPCO Santé 2026.DMC.034 — inventaire et go / no-go
+
+Lecture du 2 janvier 2027. Aucune offre n’a été déposée.
+
+### Identification
+
+| Élément | Valeur |
+|---------|--------|
+| Acheteur | OPCO Santé, coordonnateur du groupement avec l’ANFH |
+| Référence | 2026.DMC.034 |
+| BOAMP | 26-113072 |
+| PLACE | consultation 3108452 |
+| Objet | Formation collective ESAT « Préparation à l’emploi et à l’insertion professionnelle » |
+| Forme | Accord-cadre à bons de commande, multi-attributaire, MAPA |
+| Durée | 4 ans fermes |
+| Plafond total | 773 200 € HT, reconduction comprise |
+| Lot visé | **Lot 6 Nouvelle-Aquitaine**, 2 attributaires max, plafond **38 400 € HT** |
+| Lieu d’exécution BOAMP lot 6 | Gironde |
+| Limite officielle | **04/01/2027 12:00** (BOAMP, TED 812315-2026 et PLACE) |
+| Dépôt | PLACE uniquement |
+
+Le RC lu indique encore le 23/12/2026. Cette date est écartée au profit de l’avis BOAMP et de la fiche PLACE.
+
+### Attendus techniques lus dans le CCTP et le RC
+
+- Public : travailleurs en situation de handicap exerçant en ESAT.
+- Format : 2 jours, 100 % présentiel, groupes de 6 à 10.
+- Supports : FALC exigé.
+- Prix : plafond 1 200 € TTC par jour de groupe, hors location de salle et restauration.
+- Intervenants : expérience travail protégé, thématique insertion, animation auprès de personnes handicapées. CV validés par l’OPCO Santé.
+- Couverture : tout le périmètre du lot. Locaux ERP, PMR, lumière naturelle, proches des transports.
+- Démarrage : calendrier prévisionnel dès mars 2027.
+
+Critères d’attribution :
+
+| Critère | Pondération |
+|---------|-------------|
+| Valeur technique | 50 |
+| Valeur financière | 40 |
+| Environnement (sobriété numérique) | 10 |
+
+Toute offre dont la note technique est inférieure à **14/20** avant pondération est éliminée. Le cadre de réponse et ses annexes sont limités à 30 pages.
+
+Capacités professionnelles exigées au RC § 4.1 : **au moins 3 références similaires sur 3 ans** auprès de publics en situation de handicap ou d’ESAT, plus Qualiopi en cours de validité.
+
+### Inventaire des pièces
+
+Pièces déjà disponibles dans le dépôt ou le site :
+
+| Pièce | État |
+|-------|------|
+| Certificat Qualiopi | Présent : `public/documents/certifications/certificat-qualiopi.pdf` |
+| NDA / SIRET | Connus, repris sur le certificat |
+| Fiche accessibilité | Présente : `public/documents/certifications/Atipikrh-fiche-complete-accessibilite.pdf` |
+| Programmes CIP / FPA et formations courtes | Présents sur le site. Public = professionnels de l’accompagnement, pas travailleurs d’ESAT |
+| CV d’équipe | Pages `pages/equipe/`. Insertion et handicap mentionnés pour certains profils. Aucune référence ESAT documentée |
+
+Pièces manquantes ou non trouvées dans le dépôt :
+
+| Pièce | Motif |
+|-------|--------|
+| DC1 / DC2 ou DUME | Non préparés |
+| Kbis de moins de 3 mois | Absent du dépôt |
+| Jugements de redressement et attestation du mandataire | Absents du dépôt. Exigés par le RC § 8.1 |
+| Attestations URSSAF et fiscale | Absentes du dépôt |
+| Assurance RC professionnelle | Absente du dépôt |
+| Certificat obligation d’emploi TH | Absent du dépôt |
+| 3 références ESAT ou handicap sur 3 ans | Non documentées |
+| Programme 2 jours FALC pour travailleurs d’ESAT | Non existant |
+| CRT, AE, BPU lot 6, annexe RGPD | Non remplis |
+| Compte PLACE opérationnel | PLACE en maintenance le 02/01/2027 |
+| Estimation empreinte carbone des supports | Non préparée |
+
+### Go / no-go
+
+**No-go.** Ne pas déposer d’offre sur le lot 6, ni sur un autre lot.
+
+Motifs, dans l’ordre :
+
+1. Redressement judiciaire en cours. Kbis, jugements et attestation du mandataire absents.
+2. Trois références similaires ESAT ou handicap non documentées.
+3. Offre actuelle tournée vers les professionnels de l’insertion, pas vers une formation FALC de 2 jours pour travailleurs d’ESAT.
+4. Dossier de candidature et d’offre incomplets. Délai officiel : lendemain 12:00.
+5. PLACE encore en maintenance au recontrôle. Dépôt impossible au moment du contrôle.
+6. Questions complémentaires closes 10 jours avant la limite.
+
+Le thème insertion est proche. Le territoire du lot 6 correspond à l’implantation d’Atipik RH. Ces deux points ne suffisent pas à lever les motifs ci-dessus.
+
+Si une consultation ESAT ou handicap est rouverte plus tard : constituer d’abord les 3 références, le programme FALC, les pièces juridiques, puis relire le DCE officiel.
