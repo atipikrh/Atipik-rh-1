@@ -1,0 +1,18 @@
+date_veille,opco,source,type,objet,date_limite,adequation,statut,prochaine_action,commentaire
+2027-01-02,Uniformation,https://www.uniformation.fr/partenaire-prestataire/appels-doffre,veille,Aucun catalogue formation ouvert; seul AAP CFA investissement 2027,2027-02-05,faible,a_surveiller,Relire la page AO chaque semaine,Hors sujet apprentissage; Atipik non certifie apprentissage
+2027-01-02,AKTO,https://www.akto.fr/appels-d-offres/,veille,Aucun appel ouvert,/,haute,a_surveiller,Relire akto.fr et achatpublic,Presence evenementielle Pessac 06/10/2025 seulement
+2027-01-02,OPCO Sante,https://www.opco-sante.fr/prestataire/demarche-d-habilitation/,habilitation,Aucun appel d habilitation en cours,/,haute,a_surveiller,Surveiller PLACE et page habilitation,Referencement catalogue = marche public
+2027-01-02,OPCO Sante,https://www.marches-publics.gouv.fr/entreprise/consultation/3108452?orgAcronyme=h8j,appel_offres,ESAT preparation a l emploi et insertion professionnelle,2027-01-04,moyenne,non_depose,Ne pas deposer; lots surtout hors NA,Limite 12h00; depot hors perimetre de cette mise en place
+2027-01-02,Afdas,https://www.afdas.com/faq/prestataire/referencer-mon-organisme-ou-mon-cfa.html,annuaire,Premier financement requis pour apparaitre dans l annuaire,/,haute,en_attente_client,Identifier un adherent Afdas,Absent des listes beneficiaires 2024 et 2025
+2027-01-02,Afdas,https://www.afdas.com/lafdas/nos-appels-doffres.html,appel_offres,Programme Management des dirigeants culturels,2027-01-25,faible,non_depose,Surveiller achatpublic Afdas,Catalogue separe du financement individuel
+2027-01-02,Atlas,https://www.opco-atlas.fr/abonnement/ao,appel_offres,campusAtlas Ingenierie DevOps et Cloud Native,2027-01-04,faible,non_depose,Activer alerte Atlas; ignorer ce lot,Hors offre CIP FPA
+2027-01-02,L Opcommerce,BOAMP / Click&Form,appel_offres,Catalogue branches alimentaires,2027-01-04,faible,non_depose,Ne pas deposer,Lots peu alignes
+2027-01-02,L Opcommerce,BOAMP / Click&Form,appel_offres,Catalogue transverse dont IA a distance,2027-01-07,faible,non_depose,Ne pas deposer sauf lecture RC lot IA,Delai trop court; redressement judiciaire a verifier
+2027-01-02,Constructys,https://www.constructys.fr/des-repertoires-thematiques-pour-identifier-les-formations-adaptees-a-vos-besoins/,repertoire,Transition numerique declarative,/,moyenne,non_declare,Ne declarer que si offre adaptee construction,Absent du repertoire au 30/11/2026
+2027-01-02,Constructys,TED,appel_offres,RPS collaborateurs Constructys,2027-01-11,faible,non_depose,Ignorer,Marche interne OPCO
+2027-01-02,OPCO 2i,https://www.opco2i.fr/creez-votre-alerte-appel-doffres/,veille,Aucun catalogue formation ouvert,/,faible,a_surveiller,Creer alerte AO OPCO 2i,Financement individuel toujours possible
+2027-01-02,Ocapiat,https://www.ocapiat.fr/procedures-de-marches-publics-ami/,veille,SAD POEC ouvert; autres marches hors formation,2027-04-28,faible,a_surveiller,Creer compte ocapiat.achatpublic.com,Habilitation seulement pour CQP de branche
+2027-01-02,Opco EP,https://www.opcoep.fr/marches-publics,veille,Aucun marche formation ouvert,/,moyenne,a_surveiller,Veille marches-publics.info,Lots NA parfois publies
+2027-01-02,OPCO Mobilites,https://ao-formation.jalonel.com/acheteur/opco/,appel_offres,POEC DROM metiers automobile et transport,2027-01-25,faible,non_depose,Ignorer,AAP M-Campus clos depuis 30/06/2026
+2027-01-02,BOAMP,https://www.boamp.fr/pages/entreprise-service-dalerte/,alerte,Compte et alertes a creer manuellement,/,haute,a_faire,Creer compte et alertes OPCO + formation,Inscription non automatique
+2027-01-02,achatpublic,https://www.achatpublic.com/,alerte,Compte entreprise a creer manuellement,/,haute,a_faire,Creer compte profils Afdas AKTO Ocapiat,Inscription non automatique
