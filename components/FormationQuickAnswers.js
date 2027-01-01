@@ -1,25 +1,8 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { getCertifianteGeoByBrief } from '../lib/seo/certifiantesConfig'
-import {
-  getProfessionnelleConfigBySlug,
-  PROFESSIONNALISANTE_PRICE_SUFFIX,
-} from '../lib/seo/professionnalisantesConfig'
+import { getCourteQuickAnswers } from '../lib/seo/professionnalisantesConfig'
 import { TELEPHONE_DISPLAY, TELEPHONE_E164 } from '../lib/seo/site'
-import { formatTarifPublicDisplay } from '../lib/tarifs/tarifsCopy'
-
-/**
- * @param {string} timeRequired
- */
-function libelleDuree(timeRequired) {
-  const m = /^PT(\d+)H$/i.exec(timeRequired || '')
-  if (!m) return 'Durée indiquée sur la fiche'
-  const h = parseInt(m[1], 10)
-  if (h === 11) return '11 h (mixed learning)'
-  if (h === 14) return '14 h (présentiel)'
-  if (h === 21) return '21 h (mixed learning)'
-  return `${h} h`
-}
 
 /**
  * 12 réponses immédiates sous le H1 (certifiantes) ou variante courte.
@@ -112,36 +95,7 @@ function buildItems({ briefId, variant, slug }) {
   }
 
   if (variant === 'courte') {
-    const c = getProfessionnelleConfigBySlug(slug)
-    if (!c) return []
-    const display = formatTarifPublicDisplay(c.price, { suffix: PROFESSIONNALISANTE_PRICE_SUFFIX })
-    return [
-      { question: 'Quelle formation ?', answer: c.titreAffichage },
-      { question: 'Pour quel public ?', answer: "Professionnels de l'accompagnement, de l'insertion et du recrutement." },
-      { question: 'Quels prérequis ?', answer: 'Aucun diplôme requis — formation continue professionnelle.' },
-      { question: 'Quelle durée ?', answer: c.dureeLabel || libelleDuree(c.timeRequired) },
-      { question: 'Où ?', answer: 'Atipik RH — 8 rue du Courant, 33310 Lormont.' },
-      { question: 'Quel programme ?', answer: 'Voir le programme détaillé.', href: '#programme' },
-      { question: 'Quelle certification ?', answer: 'Attestation de formation (hors titre RNCP).' },
-      { question: 'Quels débouchés ?', answer: 'Montée en compétences dans votre pratique professionnelle.' },
-      {
-        question: 'Quel tarif public ?',
-        answer: `${display.amount} €, exonéré de TVA ${display.suffix}`.trim(),
-        href: '#tarifs',
-      },
-      {
-        question: 'Quelles dates ?',
-        answer: c.datesFaq || 'Sessions inter-entreprises',
-        href: c.sessions?.length ? '#dates' : undefined,
-      },
-      { question: 'Comment candidater ?', answer: 'Contactez-nous — pas de dossier titre CIP/FPA.' },
-      {
-        question: 'Comment nous joindre ?',
-        answer: `${TELEPHONE_DISPLAY} ou formulaire contact.`,
-        href: `tel:${TELEPHONE_E164}`,
-        external: true,
-      },
-    ]
+    return getCourteQuickAnswers(slug)
   }
 
   const geo = getCertifianteGeoByBrief(briefId)

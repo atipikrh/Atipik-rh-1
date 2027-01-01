@@ -5,10 +5,14 @@ import { fontVariables } from '../lib/fonts'
 
 export default function Document() {
   const schemaData = buildOrganizationJsonLd()
+  const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
 
   return (
     <Html lang="fr" className={fontVariables} data-scroll-behavior="smooth">
       <Head>
+        {googleSiteVerification ? (
+          <meta name="google-site-verification" content={googleSiteVerification} />
+        ) : null}
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link
           rel="preload"

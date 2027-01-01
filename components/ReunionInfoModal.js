@@ -1,17 +1,31 @@
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { X, ArrowRight } from 'lucide-react'
+import {
+  getCookieConsentSnapshot,
+  parseCookieConsent,
+  subscribeCookieConsent,
+} from '../lib/cookieConsent'
 
 export default function ReunionInfoModal() {
   const [isVisible, setIsVisible] = useState(false)
   const [isClosing, setIsClosing] = useState(false)
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsVisible(true)
-    }, 2000)
-
-    return () => clearTimeout(timer)
+    let timer
+    const maybeShow = () => {
+      if (!parseCookieConsent(getCookieConsentSnapshot())) return
+      if (timer) return
+      timer = setTimeout(() => {
+        setIsVisible(true)
+      }, 2000)
+    }
+    maybeShow()
+    const unsubscribe = subscribeCookieConsent(maybeShow)
+    return () => {
+      unsubscribe()
+      if (timer) clearTimeout(timer)
+    }
   }, [])
 
   const handleClose = (e) => {

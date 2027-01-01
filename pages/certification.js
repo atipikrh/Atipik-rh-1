@@ -38,7 +38,7 @@ export default function Certification() {
                   Nos <span className="text-orange-500 font-brittany font-black">Certifications</span>
                 <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
-<BrandSignals showLeadH2={false} />
+<BrandSignals />
                 <p className="text-lg lg:text-xl text-[#013F63] leading-relaxed font-light">
                   La qualité et la reconnaissance officielle<br className="hidden lg:block"/>
                   <span className="text-orange-500 font-medium">au service de votre formation</span>

@@ -239,7 +239,7 @@ function ContactPage({ hasQueryFromServer, initialQuery }) {
               <span className="text-[#013F63]">Parlons de votre</span> <span className="text-orange-500 font-brittany text-4xl lg:text-5xl">projet</span>
             <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
-<BrandSignals showLeadH2={false} />
+<BrandSignals />
               <p className="text-lg text-[#013F63] leading-normal font-light max-w-2xl mx-auto">
                 Un premier échange pour clarifier vos objectifs
                 <br className="hidden lg:block" />

@@ -4,6 +4,7 @@ import {
   BASE_URL,
   getProfessionnelleConfigBySlug,
   buildJsonLdCourse,
+  buildCourteFaqJsonLd,
 } from '../lib/seo/professionnalisantesConfig'
 
 /**
@@ -16,6 +17,7 @@ export default function FormationProfessionnelleSeoHead({ slug }) {
 
   const canonical = `${BASE_URL}${c.path}`
   const jsonLd = buildJsonLdCourse(c)
+  const faqLd = buildCourteFaqJsonLd(slug)
 
   return (
     <Head>
@@ -43,6 +45,14 @@ export default function FormationProfessionnelleSeoHead({ slug }) {
           __html: JSON.stringify(jsonLd),
         }}
       />
+      {faqLd ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqLd),
+          }}
+        />
+      ) : null}
     </Head>
   )
 }

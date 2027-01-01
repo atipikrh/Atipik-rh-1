@@ -24,7 +24,7 @@ describe('source unique offre VAE', () => {
     assert.equal(VAE_OFFRE_CIP.tarifPublic, '2 950 €, exonéré de TVA')
     assert.equal(VAE_OFFRE_FPA.tarifPublic, '2 850 €, exonéré de TVA')
     assert.equal(VAE_TARIF_DES, '2 850 €')
-    assert.equal(VAE_H1, 'Accompagnement VAE complet, de la faisabilité au jury')
+    assert.equal(VAE_H1, 'Accompagnement VAE complet, de la faisabilité au jury, chez Atipik RH')
   })
 })
 

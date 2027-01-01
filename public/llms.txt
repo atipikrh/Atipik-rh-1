@@ -1,0 +1,32 @@
+# Atipik RH
+
+> Centre de formation à Lormont (33310), près de Bordeaux. Titres CIP et FPA, bilan de compétences, VAE et formations courtes. Organisme certifié Qualiopi.
+
+Site : https://www.atipikrh.com
+Adresse : 8 Rue du Courant, 33310 Lormont
+Téléphone : 07 83 01 99 55
+E-mail : contact@atipikrh.com
+
+## Offres
+
+- [Formation CIP](https://www.atipikrh.com/formations/cip) : titre RNCP 37274, présentiel à Lormont avec des temps en distanciel selon les modules. Session du 22 mars au 22 octobre 2027. 9 100 €, exonéré de TVA.
+- [Formation FPA](https://www.atipikrh.com/formations/fpa) : titre RNCP 37275, en présentiel à Lormont. Session du 4 mai au 26 novembre 2027. 8 950 €, exonéré de TVA.
+- [Formations](https://www.atipikrh.com/formations) : titres, modules CCP et formations courtes.
+- [Formations courtes](https://www.atipikrh.com/formations/courtes-professionnalisantes) : 11 h à 21 h, attestation de formation.
+- [Bilan de compétences](https://www.atipikrh.com/bilan-de-competences)
+- [VAE](https://www.atipikrh.com/vae) : accompagnement des titres CIP et FPA, de la faisabilité au jury.
+- [Financement](https://www.atipikrh.com/financement)
+- [Réunions d’information](https://www.atipikrh.com/s-inscrire)
+- [Contact](https://www.atipikrh.com/contact)
+
+## Faits utiles
+
+- CIP : présentiel à Lormont, avec des temps en distanciel selon les modules. Ce n’est pas une formation 100 % à distance.
+- FPA : en présentiel à Lormont.
+- Prérequis FPA : expertise technique dans un domaine, projet validé par au moins deux enquêtes métiers et/ou une immersion, connaissance des outils informatiques et des techniques rédactionnelles.
+- Zone SEA prévue : 40 km autour de Lormont. Aucune campagne payante n’est pilotée depuis ce fichier.
+
+## Optional
+
+- [Plan du site](https://www.atipikrh.com/sitemap.xml)
+- [Version longue](https://www.atipikrh.com/llms-full.txt)

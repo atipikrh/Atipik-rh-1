@@ -1,7 +1,9 @@
 import { describe, it } from 'node:test'
 import assert from 'node:assert/strict'
 import {
+  buildCourteFaqJsonLd,
   formatCourteDatesFaq,
+  getCourteQuickAnswers,
   getProfessionnelleConfigBySlug,
 } from '../lib/seo/professionnalisantesConfig.js'
 
@@ -35,5 +37,20 @@ describe('dates GEO des fiches courtes', () => {
   it('conserve Date à venir pour Dynamiser ses ateliers', () => {
     const ateliers = getProfessionnelleConfigBySlug('dynamiser-ses-ateliers')
     assert.equal(ateliers.datesFaq, 'Date à venir')
+  })
+})
+
+describe('FAQ JSON-LD des fiches courtes', () => {
+  it('reprend les dates visibles dans le FAQPage', () => {
+    const faq = buildCourteFaqJsonLd('essentiels-du-numerique')
+    const dates = getCourteQuickAnswers('essentiels-du-numerique').find(
+      (item) => item.question === 'Quelles dates ?'
+    )
+    assert.equal(faq['@type'], 'FAQPage')
+    assert.equal(faq.mainEntity.length, 12)
+    assert.equal(
+      faq.mainEntity.find((item) => item.name === 'Quelles dates ?').acceptedAnswer.text,
+      dates.answer
+    )
   })
 })

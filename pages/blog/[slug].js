@@ -869,9 +869,9 @@ const BLOG_ARTICLES = [
       category: "Formations",
       keywords: "formation CIP Lormont, devenir CIP reconversion, formation CIP financement CPF, conseiller insertion professionnelle débouchés, formation CIP niveau 5 Gironde, formation CIP Bordeaux financement CPF, devenir conseiller insertion professionnelle reconversion, titre professionnel CIP niveau 5 Bordeaux, où faire formation CIP Bordeaux Métropole",
       seo: {
-        metaTitle: "Formation CIP à Bordeaux : parcours, débouchés & financement | Atipik RH",
+        metaTitle: "Formation CIP Bordeaux : parcours et financement | Atipik RH",
         metaDescription:
-          "Devenez conseiller en insertion professionnelle à Bordeaux. Formation CIP niveau 5, 906 h chez Atipik RH à Lormont : programme, financement CPF, débouchés et prochaines sessions.",
+          "Formation CIP niveau 5 à Bordeaux, chez Atipik RH à Lormont : 906 h, CPF, débouchés et prochaines sessions 2027.",
         canonicalPath: "/blog/formation-cip-bordeaux-conseiller-insertion-professionnelle",
         secondaryKeywords: [
           "formation CIP Lormont",

@@ -153,7 +153,7 @@ const BRIEFS: ContentBrief[] = [
     clusterId: 'formation-fpa-nouvelle-aquitaine',
     serpSnapshotId: 'serp-fpa-na',
     pageType: 'pilier',
-    h1: 'Formation FPA à Lormont — Formateur professionnel d’adultes, Nouvelle-Aquitaine',
+    h1: 'Formation FPA à Lormont — Formateur professionnel d’adultes, Nouvelle-Aquitaine, chez Atipik RH',
     metaTitle: 'Formation FPA Nouvelle-Aquitaine | Atipik RH',
     metaDescription:
       'Formation FPA Nouvelle-Aquitaine à Lormont : 850 h, titre RNCP 37275, 8 950 €, exonéré de TVA. Session du 4 mai au 26 novembre 2027.',

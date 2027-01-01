@@ -381,7 +381,7 @@ export default function Financement() {
                 selon votre <span className="text-orange-500 font-brittany text-3xl sm:text-4xl lg:text-5xl">statut</span>
               <span className="block text-xl lg:text-2xl font-semibold mt-1">chez Atipik RH</span>
 </h1>
-<BrandSignals showLeadH2={false} />
+<BrandSignals />
               <p className="text-base sm:text-lg text-[#013F63] leading-relaxed font-light mb-6 px-2 sm:px-0">
                 Chaque situation professionnelle offre des possibilités de financement spécifiques<br className="hidden lg:block"/>
                 <span className="text-orange-500 font-bold">Découvrez celles qui vous correspondent</span>

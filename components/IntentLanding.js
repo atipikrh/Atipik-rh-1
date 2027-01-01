@@ -49,7 +49,7 @@ export default function IntentLanding({ briefId }) {
         <div className="h-20" />
         <main className="container mx-auto px-4 py-10 max-w-3xl">
           <h1 className="text-3xl lg:text-4xl font-bold text-[#013F63] mb-6">{ensureBrand(brief.h1)}</h1>
-          <BrandSignals showLeadH2={false} />
+          <BrandSignals />
           <p className="text-lg text-[#013F63] mb-8">{brief.metaDescription}</p>
           <FactList facts={getIntentFacts(briefId)} />
           <div className="mt-8 flex flex-wrap gap-3">
@@ -76,11 +76,11 @@ export default function IntentLanding({ briefId }) {
               </Link>
             ) : null}
           </div>
+          {isVae ? (
+            <TestimonialsProof offer="vae" page={briefId} />
+          ) : null}
+          <FormationFaqSection briefId={briefId} />
         </main>
-        {isVae ? (
-          <TestimonialsProof offer="vae" page={briefId} />
-        ) : null}
-        <FormationFaqSection briefId={briefId} />
         <Footer />
         {isVae ? <FormationStickyCta href={getVaeContactHref()} label={VAE_CTA_PRINCIPAL} /> : null}
       </div>
