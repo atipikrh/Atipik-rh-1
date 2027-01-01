@@ -16,11 +16,23 @@ function hostnameWithoutPort(host: string) {
   return host.split(':')[0].toLowerCase()
 }
 
+/** Construit une URL de redirection sans réutiliser NextURL.href. */
+function redirectTo(request: NextRequest, path: string, search = '') {
+  const url = request.nextUrl.clone()
+  const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host') ?? ''
+  if (hostnameWithoutPort(host) === 'atipikrh.com') {
+    url.protocol = 'https:'
+    url.hostname = 'www.atipikrh.com'
+    url.port = ''
+  }
+  return NextResponse.redirect(new URL(`${path}${search}`, `${url.protocol}//${url.host}`), 301)
+}
+
 export function proxy(request: NextRequest) {
   const url = request.nextUrl.clone()
   let changed = false
 
-  // Canonique www (vercel.json couvre aussi l’apex, y compris /documents hors matcher).
+  // Canonique www (vercel.json couvre aussi l’apex en filet de sécurité).
   const host = request.headers.get('x-forwarded-host') ?? request.headers.get('host') ?? ''
   if (hostnameWithoutPort(host) === 'atipikrh.com') {
     url.protocol = 'https:'
@@ -30,13 +42,13 @@ export function proxy(request: NextRequest) {
   }
 
   const pathname = url.pathname
-  const specificRedirect = WP_CONTENT_REDIRECTS[pathname]
+  const specificRedirect = WP_CONTENT_REDIRECTS[pathname.replace(/\/+$/, '') || '/']
   if (specificRedirect) {
-    return NextResponse.redirect(new URL(specificRedirect, request.url), 301)
+    return redirectTo(request, specificRedirect)
   }
 
   if (pathname.startsWith('/wp-content/')) {
-    return NextResponse.redirect(new URL('/', request.url), 301)
+    return redirectTo(request, '/')
   }
 
   if (pathname.length > 1 && pathname.endsWith('/')) {
@@ -72,8 +84,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // sitemap.xml et robots.txt restent hors proxy : une réécriture ou une
-  // exception ici renvoyait 500 sur la route metadata, alors que le CDN
-  // servait encore l’ancien fichier.
-  matcher: ['/((?!_next|api|images|documents|fonts|sitemap\\.xml|robots\\.txt).*)'],
+  // Inclure images, documents et fichiers publics : skipTrailingSlashRedirect
+  // ne retire plus le slash tout seul. _next et api restent hors proxy.
+  matcher: ['/((?!_next|api).*)'],
 }

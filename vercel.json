@@ -1,24 +1,54 @@
 {
   "redirects": [
     {
+      "source": "/sitemap.xml/",
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
+      "destination": "https://www.atipikrh.com/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt/",
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
+      "destination": "https://www.atipikrh.com/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml/",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/robots.txt/",
+      "destination": "/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Cadre-legal-du-Bilan-de-competences.pdf",
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
+      "destination": "https://www.atipikrh.com/documents/Cadre-legal-du-Bilan-de-competences.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2022/02/Programme-de-formation-VAE-ATIPIK-RH.pdf",
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
+      "destination": "https://www.atipikrh.com/vae",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/2025/09/Plaquette-location-de-salles.pdf",
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
+      "destination": "https://www.atipikrh.com/location-salles-lormont",
+      "permanent": true
+    },
+    {
       "source": "/(.*)/",
-      "has": [
-        {
-          "type": "host",
-          "value": "atipikrh.com"
-        }
-      ],
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
       "destination": "https://www.atipikrh.com/$1",
       "permanent": true
     },
     {
       "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "atipikrh.com"
-        }
-      ],
+      "has": [{ "type": "host", "value": "atipikrh.com" }],
       "destination": "https://www.atipikrh.com/$1",
       "permanent": true
     }
